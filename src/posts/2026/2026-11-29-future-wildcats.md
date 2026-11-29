@@ -1,0 +1,70 @@
+---
+title: 'Future Wildcats: Come Experience High School Hockey'
+description: 'Current 10U, 12U and 14U players zoned for Plano Senior High and its feeder schools are invited to join a Plano Wildcats practice on Monday, December 21 and experience high school hockey firsthand.'
+date: 2026-11-29
+tags: ['varsity','scholastic']
+image: '/assets/images/2026-12-21-future-wildcats-cover.jpg'
+alt: 'Two Plano Wildcats players in maroon jerseys bump fists on the ice, next to the words Future Wildcats, come experience high school hockey, Monday December 21'
+---
+
+**Come experience high school hockey!** On Monday, December 21, current 10U, 12U and 14U players are invited to join a real Plano Wildcats practice. Skate alongside our high school players, meet the coaches, and see what being part of our teams is all about.
+
+High school hockey might be a few years away for you, and that's the point. Come get a taste of it now, so you're ready when it's your turn to wear the maroon and white.
+
+{% image "./src/assets/images/2026-12-21-future-wildcats-flyer.jpg", "Future Wildcats flyer: come experience high school hockey. 10U, 12U and 14U players are invited to skate with the Plano Wildcats on Monday, December 21 at 8:15 PM at StarCenter Plano" %}
+
+## The Details
+
+**Date:** Monday, December 21, 2026  
+**Time:** 8:15 PM  
+**Location:** Children's Health StarCenter Plano  
+4020 W Plano Pkwy, Plano, TX 75093
+
+**Bring:** full gear, skates sharpened, and a water bottle.
+
+## What to Expect
+
+- **Practice with the Wildcats.** Jump into drills on the same sheet of ice as our Varsity and Scholastic players.
+- **Meet the coaches and players.** Ask what high school hockey is really like: the teammates, the games, and representing your school.
+- **Parents, come too.** It's a great chance to ask questions about how high school hockey works and when your player can join.
+
+## Who Should Come
+
+Current **10U, 12U and 14U players** who live in the **[Plano Senior High School](https://www.pisd.edu/fs/pages/7478) attendance zone**. If you live in this zone, this is the team you'll play for in high school. The zone includes these feeder schools:
+
+**[Clark High School](https://www.pisd.edu/fs/pages/2890) feeder schools:**
+- Middle: [Schimelpfenig](https://www.pisd.edu/fs/pages/8662)
+- Elementary: [Bethany](https://www.pisd.edu/fs/pages/1706), [Carlisle](https://www.pisd.edu/fs/pages/2446), [Christie](https://www.pisd.edu/fs/pages/2742), [Mathews](https://www.pisd.edu/fs/pages/5850)
+- Middle: [Hendrick](https://www.pisd.edu/fs/pages/4518)
+- Elementary: [Beverly](https://www.pisd.edu/fs/pages/1854), [Hedgcoxe](https://www.pisd.edu/fs/pages/4370), [Rasor](https://www.pisd.edu/fs/pages/7774), [Thomas](https://www.pisd.edu/fs/pages/9550)
+
+**[Vines High School](https://www.pisd.edu/fs/pages/9698) feeder schools:**
+- Middle: [Wilson](https://www.pisd.edu/fs/pages/10290)
+- Elementary: [Aldridge](https://www.pisd.edu/fs/pages/966), [Jackson](https://www.pisd.edu/fs/pages/5554) (east of Coit), [Shepard](https://www.pisd.edu/fs/pages/8810), [Sigler](https://www.pisd.edu/fs/pages/9106), [Weatherford](https://www.pisd.edu/fs/pages/9846)
+- Middle: [Haggard](https://www.pisd.edu/fs/pages/3778)
+- Elementary: [Harrington](https://www.pisd.edu/fs/pages/3926), [Hughston](https://www.pisd.edu/fs/pages/5110), [Saigling](https://www.pisd.edu/fs/pages/8366), [Wells](https://www.pisd.edu/fs/pages/9994)
+
+Not sure if you're in the zone? [Contact us](/contact/) and we'll help you figure it out.
+
+## When Can I Play?
+
+High school hockey starts in **7th grade**. A player has to be entering 7th grade or higher **and** meet the birth-year limit for that season. Here's when today's players can first suit up as a Wildcat:
+
+| Grade now (2026–27) | First high school season | Birth year limit |
+|---|---|---|
+| 6th grade | 2027–2028 | Born 2014 or earlier |
+| 5th grade | 2028–2029 | Born 2015 or earlier |
+| 4th grade | 2029–2030 | Born 2016 or earlier |
+| 3rd grade | 2030–2031 | Born 2017 or earlier |
+
+Already in 7th grade or higher? You're eligible for the **2027–2028 season** now.
+
+Once you're in, Plano fields two teams: **Scholastic** (7th–10th grade) and **Varsity** (9th–12th grade). Every eligible player in the DFW Metroplex can play high school hockey, and where you play is based on where you live. Live in the Plano Senior zone, and you're a Wildcat.
+
+Tryout details for each season are posted on the [Join page](/join/).
+
+## Questions?
+
+Reach out through the [Contact Us](/contact/) page or email the President at [president@planowildcatshockey.com](mailto:president@planowildcatshockey.com).
+
+Once a Wildcat, always a Wildcat. We hope to see you on the ice!
