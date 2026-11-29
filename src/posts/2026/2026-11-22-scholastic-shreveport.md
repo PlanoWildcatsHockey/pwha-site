@@ -7,6 +7,7 @@ recap: true
 oldTitles: ["Scholastic falls to Shreveport, 3–0", "Shreveport blanks Scholastic in second game of the day, 3–0"]
 image: '/assets/images/2026-11-22-scholastic-shreveport.jpg'
 alt: "Martin Zavala-Dzhyoyeva (#75) carries the puck up the ice against Shreveport, with Abel Peperis (#74) on the left"
+credit: 'Photo: Jeff Yu'
 ---
 
 *Nov. 22, 2026 · Blue Rink, Richardson*
