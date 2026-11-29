@@ -5,6 +5,8 @@ date: 2026-11-22
 tags: ['scholastic']
 recap: true
 oldTitles: ["Scholastic falls to Shreveport, 3–0", "Shreveport blanks Scholastic in second game of the day, 3–0"]
+image: '/assets/images/2026-11-22-scholastic-shreveport.jpg'
+alt: "Abel Peperis (#74) and Plano teammates in maroon chase the puck against Shreveport"
 ---
 
 *Nov. 22, 2026 · Blue Rink, Richardson*
