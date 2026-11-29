@@ -7,7 +7,7 @@ image: '/assets/images/2026-12-21-future-wildcats-cover.jpg'
 alt: 'Two Plano Wildcats players in maroon jerseys bump fists on the ice, next to the words Future Wildcats, come experience high school hockey, Monday December 21'
 ---
 
-**Come experience high school hockey!** On Monday, December 21, current 10U, 12U and 14U players are invited to join a real Plano Wildcats practice. Skate alongside our high school players, meet the coaches, and see what being part of our teams is all about.
+**Come experience high school hockey!** On Monday, December 21, current 10U, 12U and 14U players are invited to join a real Plano Wildcats practice. Skate alongside our high school players, meet the coaches, and see what being part of our teams is all about. There's no cost to attend.
 
 High school hockey might be a few years away for you, and that's the point. Come get a taste of it now, so you're ready when it's your turn to wear the maroon and white.
 
@@ -19,6 +19,8 @@ High school hockey might be a few years away for you, and that's the point. Come
 **Time:** 8:15 PM  
 **Location:** Children's Health StarCenter Plano  
 4020 W Plano Pkwy, Plano, TX 75093
+
+**Cost:** Free. There's no cost to attend.
 
 **Bring:** full gear, skates sharpened, and a water bottle.
 
