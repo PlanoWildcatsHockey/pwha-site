@@ -11,8 +11,6 @@ alt: 'Two Plano Wildcats players in maroon jerseys bump fists on the ice, next t
 
 High school hockey might be a few years away for you, and that's the point. Come get a taste of it now, so you're ready when it's your turn to wear the maroon and white.
 
-{% image "./src/assets/images/2026-12-21-future-wildcats-flyer.jpg", "Future Wildcats flyer: come experience high school hockey. 10U, 12U and 14U players are invited to skate with the Plano Wildcats on Monday, December 21 at 8:15 PM at StarCenter Plano" %}
-
 ## The Details
 
 **Date:** Monday, December 21, 2026  
