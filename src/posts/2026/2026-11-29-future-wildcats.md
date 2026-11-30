@@ -60,6 +60,9 @@ Planning to come? Let us know so we can save your player a spot on the ice and s
       <option value="6th grade">6th grade</option>
       <option value="7th grade">7th grade</option>
       <option value="8th grade">8th grade</option>
+      <option value="9th grade">9th grade</option>
+      <option value="10th grade">10th grade</option>
+      <option value="11th grade">11th grade</option>
     </select>
   </div>
 
