@@ -7,7 +7,7 @@ image: '/assets/images/2026-12-21-future-wildcats-cover.jpg'
 alt: 'Two Plano Wildcats players in maroon jerseys bump fists on the ice, next to the words Future Wildcats, come experience high school hockey, Monday December 21'
 ---
 
-**Come experience high school hockey!** On Monday, December 21, current 10U, 12U and 14U players are invited to join a real Plano Wildcats practice. Skate alongside our high school players, meet the coaches, and see what being part of our teams is all about. There's no cost to attend.
+**Come experience high school hockey!** On Monday, December 21, current 10U, 12U and 14U players are invited to join a real Plano Wildcats practice. Skate alongside our high school players, meet the coaches, and see what being part of our teams is all about. There's no cost to attend, just [sign up below](#sign-up) so we know you're coming.
 
 High school hockey might be a few years away for you, and that's the point. Come get a taste of it now, so you're ready when it's your turn to wear the maroon and white.
 
@@ -21,6 +21,78 @@ High school hockey might be a few years away for you, and that's the point. Come
 **Cost:** Free. There's no cost to attend.
 
 **Bring:** full gear, skates sharpened, and a water bottle.
+
+## Sign Up
+
+Planning to come? Let us know so we can save your player a spot on the ice and send any updates before the practice.
+
+<form name="future-wildcats" method="POST" action="https://api.web3forms.com/submit" class="contact-form flow">
+  <input type="hidden" name="access_key" value="{{ env.web3formsAccessKey }}">
+  <input type="hidden" name="subject" value="Future Wildcats Sign-up (Dec 21 practice)">
+  <input type="hidden" name="from_name" value="PWHA Website">
+  <input type="hidden" name="redirect" value="{{ meta.url }}/future-wildcats/thanks/">
+  <p class="contact-form__honeypot">
+    <label>Don't fill this out if you're human: <input type="checkbox" name="botcheck" tabindex="-1" autocomplete="off"></label>
+  </p>
+
+  <div class="contact-form__field">
+    <label for="fw-parent-name">Parent name</label>
+    <input type="text" id="fw-parent-name" name="name" autocomplete="name" required>
+  </div>
+
+  <div class="contact-form__field">
+    <label for="fw-parent-email">Parent email</label>
+    <input type="email" id="fw-parent-email" name="email" autocomplete="email" required>
+  </div>
+
+  <div class="contact-form__field">
+    <label for="fw-player-name">Player name</label>
+    <input type="text" id="fw-player-name" name="player_name" autocomplete="off" required>
+  </div>
+
+  <div class="contact-form__field">
+    <label for="fw-grade">Player's grade (2026–27)</label>
+    <select id="fw-grade" name="grade" required>
+      <option value="">Choose a grade</option>
+      <option value="3rd grade">3rd grade</option>
+      <option value="4th grade">4th grade</option>
+      <option value="5th grade">5th grade</option>
+      <option value="6th grade">6th grade</option>
+      <option value="7th grade">7th grade</option>
+      <option value="8th grade">8th grade</option>
+    </select>
+  </div>
+
+  <div class="contact-form__field">
+    <label for="fw-school">Player's school</label>
+    <input type="text" id="fw-school" name="school" list="fw-school-list" autocomplete="off" required>
+    <datalist id="fw-school-list">
+      <option value="Aldridge"></option>
+      <option value="Bethany"></option>
+      <option value="Beverly"></option>
+      <option value="Carlisle"></option>
+      <option value="Christie"></option>
+      <option value="Haggard"></option>
+      <option value="Harrington"></option>
+      <option value="Hedgcoxe"></option>
+      <option value="Hendrick"></option>
+      <option value="Hughston"></option>
+      <option value="Jackson"></option>
+      <option value="Mathews"></option>
+      <option value="Rasor"></option>
+      <option value="Saigling"></option>
+      <option value="Schimelpfenig"></option>
+      <option value="Shepard"></option>
+      <option value="Sigler"></option>
+      <option value="Thomas"></option>
+      <option value="Weatherford"></option>
+      <option value="Wells"></option>
+      <option value="Wilson"></option>
+    </datalist>
+  </div>
+
+  <button type="submit" class="button contact-form__submit" data-button-variant="primary">Sign Up</button>
+</form>
 
 ## What to Expect
 

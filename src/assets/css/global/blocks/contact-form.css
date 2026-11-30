@@ -22,7 +22,7 @@
   font-weight: var(--font-bold);
 }
 
-.contact-form__field :is(input, textarea) {
+.contact-form__field :is(input, select, textarea) {
   padding: var(--space-2xs) var(--space-xs);
   border: var(--stroke);
   border-radius: var(--border-radius-small);
@@ -30,7 +30,7 @@
   color: var(--color-text);
 }
 
-.contact-form__field :is(input, textarea):focus-visible {
+.contact-form__field :is(input, select, textarea):focus-visible {
   border-color: var(--color-primary);
 }
 
