@@ -5,6 +5,7 @@ date: 2026-12-02
 tags: ['varsity']
 image: '/assets/images/2026-12-02-varsity-raiders.jpg'
 alt: "Hudson Mun, Carter Doyle, Kai Hu, Braeden Ysasaga and Isiah Fowler skate back toward the Plano bench"
+credit: 'Photo: Jeff Yu'
 recap: true
 ---
 
