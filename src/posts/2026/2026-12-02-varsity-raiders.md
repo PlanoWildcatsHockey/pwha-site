@@ -11,7 +11,7 @@ recap: true
 
 *Dec. 2, 2026 · US Rink, Plano*
 
-Plano Senior trailed the Raiders 8–6 after two periods, then won the third 4–0 for a 10–8 victory. [Kai Hu](/players/kai-hu/) scored five goals and added three assists, and [Isiah "Fearless" Fowler](/players/isiah-fowler/) had a hat trick and three assists. The teams combined for 18 goals, the most in any TSHL game this season.
+Plano Senior trailed the Raiders 8–6 after two periods, then won the third 4–0 for a 10–8 victory. [Kai Hu](/players/kai-hu/) scored five goals and added three assists, and [Isiah "Fearless" Fowler](/players/isiah-fowler/) had a hat trick and three assists. The teams combined for 18 goals, the most in any TSHL game this season. The win improves Plano to 5–2–1 on the season.
 
 <custom-youtube slug="tUWGj5w3ZuU" label="Plano Senior vs. Raiders condensed game, Dec. 2, 2026"></custom-youtube>
 
