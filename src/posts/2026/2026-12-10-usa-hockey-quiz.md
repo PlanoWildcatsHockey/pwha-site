@@ -7,7 +7,7 @@ image: '/assets/images/2026-12-10-usa-hockey-quiz.jpg'
 alt: 'Wildcats goalie in a white Bauer mask beside the team logo and the words USA Hockey Quiz: How Many Golds?'
 ---
 
-This Saturday the Wildcats are in the Red, White and Merry Christmas parade, celebrating USA Hockey's three Olympic gold medals. So we quizzed the team on what they actually know about Team USA.
+This Saturday the Wildcats are in the [Red, White and Merry Christmas parade](https://www.rotaryparadesofplano.com), celebrating USA Hockey's three Olympic gold medals. So we quizzed the team on what they actually know about Team USA.
 
 How many golds has the men's team won? One goalie went with 38. Another guess was four. The real answer is three: 1960 in Squaw Valley, 1980 in Lake Placid, and 2026 in Milan.
 
@@ -15,4 +15,4 @@ Most of the team knew Jack Hughes scored the overtime winner against Canada this
 
 <custom-youtube slug="cpPlIvkdhA4" label="We quizzed hockey players on USA Olympic hockey"></custom-youtube>
 
-Come see us in the parade on Saturday, December 12, at 2 PM. How many did you get right?
+Come see us in the [parade](https://www.rotaryparadesofplano.com) on Saturday, December 12, at 2 PM. How many did you get right?
