@@ -37,3 +37,34 @@
 .contact-form__submit {
   align-self: flex-start;
 }
+
+/* Groups of fields (e.g. one per skater on the Family Practice sign-up) */
+.contact-form fieldset {
+  border-radius: var(--border-radius-small);
+}
+
+.contact-form legend {
+  font-weight: var(--font-bold);
+  padding-inline: var(--space-3xs);
+}
+
+/* Required acknowledgment checkbox with a paragraph of text */
+.contact-form__agree {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--space-s);
+  font-weight: var(--font-normal);
+  line-height: var(--leading-standard, 1.5);
+}
+
+.contact-form__agree input {
+  flex-shrink: 0;
+  inline-size: 1.25em;
+  block-size: 1.25em;
+  margin-block-start: 0.2em;
+  transform: none;
+}
+
+.contact-form__agree::after {
+  content: none;
+}
