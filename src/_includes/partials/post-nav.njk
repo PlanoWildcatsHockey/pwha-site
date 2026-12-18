@@ -1,0 +1,27 @@
+{#- Links to the older and newer post on either side of this one.
+    collections.posts is in date order (oldest first) and leaves out drafts
+    in production builds, so the links never point at an unpublished post. -#}
+{%- set olderPost = collections.posts | getPreviousCollectionItem -%}
+{%- set newerPost = collections.posts | getNextCollectionItem -%}
+{%- if olderPost or newerPost %}
+  <nav class="post-nav" aria-label="More news" data-pagefind-ignore>
+    <ul class="repel" role="list">
+      {%- if olderPost %}
+        <li>
+          <a href="{{ olderPost.url }}" rel="prev">
+            <span class="post-nav__label">{% svg "misc/arrow-left" %} Previous</span>
+            <span class="post-nav__title">{{ olderPost.data.title }}</span>
+          </a>
+        </li>
+      {%- endif %}
+      {%- if newerPost %}
+        <li data-direction="next">
+          <a href="{{ newerPost.url }}" rel="next">
+            <span class="post-nav__label">Next {% svg "misc/arrow-right" %}</span>
+            <span class="post-nav__title">{{ newerPost.data.title }}</span>
+          </a>
+        </li>
+      {%- endif %}
+    </ul>
+  </nav>
+{%- endif %}

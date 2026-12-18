@@ -38,3 +38,58 @@
 .post .meta {
   font-size: var(--size-step-min-1);
 }
+
+/* previous / next post links under each news item */
+.post-nav {
+  --flow-space: var(--space-xl);
+  border-block-start: var(--stroke);
+  padding-block-start: var(--space-m);
+}
+
+.post-nav li {
+  flex: 1 1 16rem;
+  max-inline-size: 30rem;
+}
+
+.post-nav li[data-direction='next'] {
+  margin-inline-start: auto;
+  text-align: end;
+}
+
+.post-nav a {
+  display: grid;
+  gap: var(--space-3xs);
+  text-decoration: none;
+}
+
+.post-nav__label {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-3xs);
+  font-size: var(--size-step-min-1);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--color-text-light);
+}
+
+[data-direction='next'] .post-nav__label {
+  justify-content: end;
+}
+
+.post-nav__label svg {
+  inline-size: 1em;
+  block-size: 1em;
+}
+
+.post-nav__title {
+  font-size: var(--size-step-1);
+  font-weight: var(--font-bold);
+  line-height: var(--leading-fine);
+  text-decoration: underline;
+  text-decoration-thickness: 0.08em;
+  text-underline-offset: 0.2em;
+}
+
+.post-nav a:hover .post-nav__title {
+  text-decoration-thickness: 0.15em;
+}
