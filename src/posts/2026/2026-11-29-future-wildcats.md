@@ -94,6 +94,11 @@ Planning to come? Let us know so we can save your player a spot on the ice and s
     </datalist>
   </div>
 
+  <label class="contact-form__agree">
+    <input type="checkbox" name="release_acknowledged" value="Yes, agreed" required>
+    <span>I understand that ice hockey is a physical sport with a risk of serious injury, and that my player is participating voluntarily and is solely responsible for their own play, conduct and equipment. My player will wear full hockey gear. On behalf of myself and my player, for whom I am a parent or legal guardian, I release and agree to hold harmless the Plano Wildcats Hockey Association (PWHA), the Dallas Stars, Children's Health StarCenter Plano, and their officers, directors, coaches, volunteers, employees and agents from any and all claims for injury, illness or loss arising from participation in this practice.</span>
+  </label>
+
   <button type="submit" class="button contact-form__submit" data-button-variant="primary">Sign Up</button>
 </form>
 
