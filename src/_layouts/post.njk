@@ -39,6 +39,7 @@ schema: BlogPosting
     </p>
 
     {{ content | safe }}
+    {% include 'partials/post-nav.njk' %}
     {% include 'partials/edit-on.njk' %}
   </div>
 
