@@ -22,4 +22,4 @@ Hu finished with two goals and two assists. Plano outshot Keller 33–26, Worley
 
 The varsity team now takes a few weeks off for Christmas break and is back on the ice on Wednesday, Jan. 6, against Frisco at North Rink in McKinney. Merry Christmas, Wildcats!
 
-[Full score sheet](https://www.texasscholastichockeyleague.com/stats#/3964/game/1374378) (the sheet credits Plano's third-period power-play goal to Hu, assisted by Mun; it was Mun from Hu)
+[Full score sheet](https://www.texasscholastichockeyleague.com/stats#/3964/game/1374378)
