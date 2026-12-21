@@ -4,6 +4,9 @@ description: "Kai Hu scored three times in the third, two of them shorthanded, b
 date: 2026-12-06
 tags: ['varsity']
 recap: true
+image: '/assets/images/2026-12-06-varsity-shreveport.jpg'
+alt: "Goalie Andrew Drake (#35) sets up in front of the net as Braeden Ysasaga (#22) and Shreveport's Jake Tew (#20) and Hayden Hardy (#11) chase the puck"
+credit: 'Photo: Jeff Yu'
 ---
 
 *Dec. 6, 2026 · Lehtinen Rink, Euless*
