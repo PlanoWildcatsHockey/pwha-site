@@ -18,7 +18,7 @@ Moments later, [Carter Doyle](/players/carter-doyle/) appeared to put Plano ahea
 
 The Wildcats took the lead anyway. Hudson "No Mercy" Mun scored on a power play five minutes into the third period, assisted by Hu, to make it 5–4. Keller tied it with 4:48 left through Gavin Rathgeber, and Corbin Morriss scored the winner with 1:34 to go. Plano pressed until the end and won the faceoffs for several last-second shots, but Keller goalie David Worley stopped them all.
 
-Hu finished with two goals and two assists. Plano outshot Keller 33–26, Worley made 28 saves, and [Andrew Drake](/players/andrew-drake/) made 20 for the Wildcats.
+Hu finished with two goals and two assists. Plano outshot Keller 33–26, Worley made 28 saves, and [Raudeen Roodgarmi](/players/raudeen-roodgarmi/) made 20 for the Wildcats.
 
 The varsity team now takes a few weeks off for Christmas break and is back on the ice on Wednesday, Jan. 6, against Frisco at North Rink in McKinney. Merry Christmas, Wildcats!
 
