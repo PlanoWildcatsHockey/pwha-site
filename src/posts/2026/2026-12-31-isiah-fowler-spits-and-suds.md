@@ -14,6 +14,6 @@ Isiah was diagnosed as legally deaf at age two, and he's the only player from Te
 
 **[Listen to the episode on Overcast](https://overcast.fm/+Vv4DMFMtA)**, or find Spits & Suds on [Apple Podcasts](https://podcasts.apple.com/podcast/id1483798832) and [Pocket Casts](https://pca.st/itunes/1483798832).
 
-Want to see Isiah play before he heads to Europe? The Wildcats are back on the ice Wednesday, Jan. 6, against Frisco at 9:30 p.m. at North Rink in McKinney (6993 Stars Ave.). Come out and send him off right.
+Want to see Isiah play before he heads to Europe? The Wildcats are back on the ice Wednesday, Jan. 6, against Frisco at 9:30 p.m. on the north rink at the [StarCenter McKinney](https://www.nhl.com/stars/starcenters/locations/mckinney). Come out and send him off right.
 
 Good luck in Austria, Isiah. The whole Wildcats family will be cheering you on!
