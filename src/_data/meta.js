@@ -28,7 +28,7 @@ export const themeLight = '#f8f8f8'; // used for meta tag theme-color, if light 
 export const themeDark = '#2e2e2e'; // used for meta tag theme-color, if dark colors are prefered. best use value set for dark bg
 export const opengraph_default = '/assets/images/template/opengraph-default.jpg'; // fallback/default meta image
 export const opengraph_default_alt =
-  'Plano Wildcats Hockey Association — the maroon paw mark of the Plano Wildcats hockey team.'; // alt text for default meta image
+  'Plano Wildcats Hockey: the wildcat crest beside "Thirty years. One Original." over a game photo in maroon.'; // alt text for default meta image
 export const news = {
   // RSS feed
   name: 'Plano Wildcats Hockey News',

@@ -50,16 +50,16 @@
 />
 <meta
   property="og:image"
-  content="{%- if layout == 'post' -%}
-    {{- meta.url -}}/assets/og-images/{{ title | slugify }}-preview.jpeg
+  content="{%- if layout == 'post' and image and not ('template/default-logo' in image) -%}
+    {{- meta.url -}}{% ogImage image %}
   {%- else -%}
     {{- meta.url -}}{{- meta.opengraph_default -}}
   {%- endif -%}"
 />
 <meta
   property="og:image:alt"
-  content="{%- if layout == 'post' -%}
-    {{- title -}}
+  content="{%- if layout == 'post' and image and not ('template/default-logo' in image) -%}
+    {{- alt or title -}}
   {%- else -%}
     {{- meta.opengraph_default_alt -}}
   {%- endif -%}"
