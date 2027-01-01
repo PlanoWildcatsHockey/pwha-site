@@ -59,6 +59,8 @@ eleventyComputed:
       </div>
     </header>
 
+    {% include "partials/player-career.njk" %}
+
     {% if player.seasons.length > 1 %}
       <section class="flow" style="--flow-space: var(--space-s)">
         <h2 class="section-heading-accent">Seasons</h2>

@@ -96,6 +96,8 @@ eleventyComputed:
       </section>
     {% endif %}
 
+    {% include "partials/player-career.njk" %}
+
     {# ── Plano Career ── #}
     {% if player.seasons.length %}
       <section class="flow" style="--flow-space: var(--space-s)">

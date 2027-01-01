@@ -26,6 +26,63 @@ const statLine = r => ({
   } : {})
 });
 
+// Events that aren't a league season: their games count as tournament games
+// in career totals even when the archive files them as "regular".
+const TOURNAMENT_SEASON = /-(leveling-festival|city-championships|texas-cup|state-tournament)$/;
+
+const SKATER_KEYS = ['gp', 'g', 'a', 'pts', 'pim', 'ppg', 'shg', 'gwg'];
+const GOALIE_KEYS = ['gp', 'w', 'l', 't', 'otl', 'sa', 'ga', 'sv', 'so', 'mp'];
+
+const addInto = (total, line, keys) => {
+  for (const k of keys) total[k] = (total[k] ?? 0) + (line[k] ?? 0);
+  return total;
+};
+
+/**
+ * Career totals from a player's season stat lines.
+ * Returns null when the player has no stats on record.
+ *   gp / skater / goalie   totals across every game on record
+ *   byKind                 {league, playoffs, tournament} -> {gp, skater, goalie}
+ *   seasons                number of seasons/events with at least one game
+ *   first / last           names of the first and last season with stats
+ */
+const careerTotals = seasons => {
+  const withStats = seasons
+    .filter(s => s.stats && Object.values(s.stats).some(l => l.gp))
+    .sort((a, b) => a.sortOrder - b.sortOrder);
+  if (!withStats.length) return null;
+
+  const blank = () => ({gp: 0, skater: null, goalie: null});
+  const career = {...blank(), byKind: {league: blank(), playoffs: blank(), tournament: blank()}};
+  const add = (bucket, line) => {
+    bucket.gp += line.gp ?? 0;
+    bucket.skater = addInto(bucket.skater ?? {}, line, SKATER_KEYS);
+    if (line.goalie) bucket.goalie = addInto(bucket.goalie ?? {}, line, GOALIE_KEYS);
+  };
+  for (const s of withStats) {
+    for (const [type, line] of Object.entries(s.stats)) {
+      if (!line.gp) continue;
+      const kind = TOURNAMENT_SEASON.test(s.season) || type === 'other'
+        ? 'tournament'
+        : type === 'playoffs' ? 'playoffs' : 'league';
+      add(career, line);
+      add(career.byKind[kind], line);
+    }
+  }
+  for (const b of [career, ...Object.values(career.byKind)]) {
+    if (b.goalie) b.goalie.svPct = b.goalie.sa ? b.goalie.sv / b.goalie.sa : null;
+  }
+  // A goalie's skater line is mostly zeros; only keep it if they scored.
+  if (career.goalie && !career.skater.pts) career.skater = null;
+
+  return {
+    ...career,
+    seasons: withStats.length,
+    first: withStats[0].seasonName,
+    last: withStats.at(-1).seasonName
+  };
+};
+
 export default function () {
   const seasonRecords = parseCSV(readFileSync('./sources/seasons.csv', 'latin1'));
   const seasonMap = Object.fromEntries(
@@ -122,6 +179,7 @@ export default function () {
       number: currentEntry?.number ?? lastEntry?.number ?? null,
       captain: currentEntry?.captain ?? null, // current season captain designation
       seasons,
+      career: careerTotals(seasons),
       leaguePlayerIds,
       // Newest archive profile (ATT MHSHL); older ids stay in leaguePlayerIds.
       leagueProfileUrl: leaguePlayerIds.length
