@@ -27,6 +27,9 @@
           {% endif %}
           <h1 id="player-name" class="page-hero__title">{{ player.name }}</h1>
         </div>
+        {% if player.nickname %}
+          <p class="page-hero__nickname"><span class="visually-hidden">Nickname: </span>“{{ player.nickname }}”</p>
+        {% endif %}
         {% if player.pronunciation %}
           <p class="page-hero__pronunciation">Pronounced <strong>{{ player.pronunciation }}</strong></p>
         {% endif %}

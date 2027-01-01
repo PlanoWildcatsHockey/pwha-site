@@ -154,3 +154,21 @@
   background: var(--color-light);
   color: var(--color-primary-surface);
 }
+
+/* Player nickname ("Fearless Fowler"): a silver tag tilted like a bit of
+   stick tape under the name. players.csv `nickname`. */
+.page-hero__nickname {
+  align-self: flex-start;
+  padding: var(--space-3xs) var(--space-s);
+  background: var(--color-tertiary);
+  color: var(--color-maroon-900);
+  font-family: var(--font-condensed);
+  font-style: italic;
+  font-weight: var(--font-extra-bold);
+  font-size: var(--size-step-1);
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  line-height: 1.2;
+  rotate: -2deg;
+  box-shadow: var(--space-3xs) var(--space-3xs) 0 var(--color-maroon-900);
+}

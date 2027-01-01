@@ -169,8 +169,9 @@ When the new hockey logo arrives:
 - `sources/*.csv` are CRLF + latin1. Edit bytes carefully and keep column
   counts equal.
 - Player nicknames live in the `nickname` column of `sources/players.csv`
-  (e.g. Hudson Mun = "No Mercy"). Use them now and then in recaps, not
-  every time.
+  ("Fearless Fowler", "No-Mercy Mun", "CT25", "Willie"). They show as a
+  tilted silver tag under the name on player pages. Use them now and then
+  in recaps, not every time.
 - Game recaps need `recap: true` in their front matter. Posts without an
   `image` get a default logo from `src/posts/posts.11tydata.js`: maroon
   (`default-logo-on-maroon.jpg`) for recaps, white for everything else.
