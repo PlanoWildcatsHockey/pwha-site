@@ -61,7 +61,7 @@ layout: base
               </span>
             {% endif %}
           </div>
-          <span class="class-roll__pts">{{ sk.pts }}<span class="class-roll__unit"> pts</span></span>
+          <span class="class-roll__pts">{{ sk.pts }}<span class="class-roll__unit"> {{ "pt" if sk.pts == 1 else "pts" }}</span></span>
         </li>
       {% endfor %}
     </ol>
