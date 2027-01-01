@@ -254,6 +254,12 @@ When the new hockey logo arrives:
   at 6 p.m. Central on Dec. 31. Local builds here run in Central time; test
   date logic with `TZ=UTC npm run build`. Alumni status comes from
   `players.js` (current roster wins over grad year), not from `alumni.js`.
+- Page-hero titles size themselves to fit: the `heroFit` filter measures
+  the longest word (Inter Black Italic cap widths, plus the jersey number)
+  into `--fit-em` on `.page-hero__heading`, and the CSS picks
+  min(step-6, column width / that). Long names shrink on phones instead of
+  breaking mid-word. Set `style="--fit-em: {{ title | heroFit }}"` on any
+  new page-hero heading. Checked at 320-390 px with the real fonts.
 - `stats-table.css` loads before the global `table.css`, which styles
   `th[scope=row]` and `td:last-child` at equal specificity, so those two
   are restated in `stats-table.css`. Watch for this when adding overrides.

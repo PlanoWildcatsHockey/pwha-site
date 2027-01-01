@@ -19,7 +19,7 @@ layout: base
     <div class="page-hero__inner">
       <div class="page-hero__text">
         <p class="page-hero__kicker">Plano Wildcats history</p>
-        <div class="page-hero__heading">
+        <div class="page-hero__heading" style="--fit-em: {{ "Alumni" | heroFit }}">
           <h1 id="page-title" class="page-hero__title">Alumni</h1>
         </div>
         <p class="page-hero__meta">Players whose seasons in maroon are behind them. Each has a page with their Plano career, and alumni can add a short bio, college and links.</p>
@@ -42,7 +42,7 @@ layout: base
           <h2 id="memoriam-heading">In memoriam</h2>
           <span class="section-head__note">Forever Wildcats</span>
         </div>
-        <ul class="grid" role="list" style="--grid-min-item-size: 18rem; --gutter: var(--space-s)">
+        <ul class="grid" role="list" style="--grid-min-item-size: min(100%, 18rem); --gutter: var(--space-s)">
           {% asyncEach p in inMemoriam %}
             <li>
               <a class="alum-card no-indicator" data-memorial href="/players/{{ p.slug }}/">
@@ -73,7 +73,7 @@ layout: base
               <h2 id="class-{{ entry.year }}">Class of {{ entry.year }}</h2>
               <span class="section-head__note">{{ classmates.length }} {{ "player" if classmates.length == 1 else "players" }}</span>
             </div>
-            <ul class="grid" role="list" style="--grid-min-item-size: 18rem; --gutter: var(--space-s)">
+            <ul class="grid" role="list" style="--grid-min-item-size: min(100%, 18rem); --gutter: var(--space-s)">
               {% asyncEach p in classmates %}
                 <li>
                   <a class="alum-card no-indicator" href="/players/{{ p.slug }}/">

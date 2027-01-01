@@ -83,6 +83,7 @@ export default async function (eleventyConfig) {
   eleventyConfig.addFilter('ordinal', filters.ordinal);
   eleventyConfig.addFilter('savePct', filters.savePct);
   eleventyConfig.addFilter('clock', filters.clock);
+  eleventyConfig.addFilter('heroFit', filters.heroFit);
   eleventyConfig.addFilter('storiesForSeason', filters.storiesForSeason);
   eleventyConfig.addFilter('storiesForPlayer', filters.storiesForPlayer);
   eleventyConfig.addFilter('teamSheet', filters.teamSheet);

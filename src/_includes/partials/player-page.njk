@@ -33,7 +33,7 @@
             Plano Wildcats {{ player.currentTeamLabel or ("Varsity" if player.team == "varsity" else "Scholastic") }}{% if player.currentSeasonName %} · {{ player.currentSeasonName }}{% endif %}
           {%- endif -%}
         </p>
-        <div class="page-hero__heading">
+        <div class="page-hero__heading" style="--fit-em: {{ player.name | heroFit(player.number if (player.number and not isAlumni) else null) }}">
           {% if player.number and not isAlumni %}
             <span class="page-hero__number"><span class="visually-hidden">Number </span>{{ player.number }}</span>
           {% endif %}

@@ -66,7 +66,7 @@ eleventyComputed:
     <div class="page-hero__inner">
       <div class="page-hero__text">
         <p class="page-hero__kicker">{{ season.league.name or "Plano Wildcats" }}</p>
-        <div class="page-hero__heading">
+        <div class="page-hero__heading" style="--fit-em: {{ season.name | heroFit }}">
           <h1 id="season-title" class="page-hero__title">{{ season.name }}</h1>
         </div>
         <ul class="page-hero__pills" role="list">
@@ -108,7 +108,7 @@ eleventyComputed:
   <div class="flow region" style="--flow-space: var(--space-xl); --region-space-top: var(--space-m)">
 
     {% if showVarsity or showJv %}
-      <div class="grid" style="--grid-min-item-size: 20rem; --grid-placement: auto-fit; --gutter: var(--space-m)">
+      <div class="grid" style="--grid-min-item-size: min(100%, 20rem); --grid-placement: auto-fit; --gutter: var(--space-m)">
         {% if showVarsity %}{{ recordCard(season.varsity, "Varsity", season.league.division, season.finish) }}{% endif %}
         {% if showJv %}{{ recordCard(season.juniorVarsity, season.jvLabel, season.league.jvDivision, season.jvFinish) }}{% endif %}
       </div>
