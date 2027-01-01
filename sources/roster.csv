@@ -50,11 +50,11 @@ player_id,season,team,jersey_number,captain,position,school
 2,2026-2027,varsity,2,,P,Clark HS
 3,2026-2027,varsity,4,,P,
 5,2026-2027,varsity,5,,P,Clark HS
-6,2026-2027,varsity,6,,P,
+6,2026-2027,varsity,6,A,P,
 7,2026-2027,varsity,7,,F,Plano Senior HS
-9,2026-2027,varsity,22,,P,Plano Senior HS
-10,2026-2027,varsity,23,,P,Plano Senior HS
-11,2026-2027,varsity,24,,P,Plano Senior HS
+9,2026-2027,varsity,22,A,P,Plano Senior HS
+10,2026-2027,varsity,23,C,P,Plano Senior HS
+11,2026-2027,varsity,24,A,P,Plano Senior HS
 13,2026-2027,varsity,35,,G,Plano Senior HS
 14,2026-2027,varsity,36,,P,Plano Senior HS
 15,2026-2027,varsity,41,,D,Plano Senior HS
@@ -63,16 +63,16 @@ player_id,season,team,jersey_number,captain,position,school
 18,2026-2027,varsity,92,,P,
 19,2026-2027,varsity,97,,P,
 68,2026-2027,varsity,95,,P,
-20,2026-2027,junior-varsity,88,,G,John Paul II HS
+20,2026-2027,junior-varsity,88,A,G,John Paul II HS
 21,2026-2027,junior-varsity,3,,P,Vine HS
 22,2026-2027,junior-varsity,6,,P,
 23,2026-2027,junior-varsity,13,,P,
-24,2026-2027,junior-varsity,16,,D,Vine HS
+24,2026-2027,junior-varsity,16,A,D,Vine HS
 25,2026-2027,junior-varsity,18,,G,
-27,2026-2027,junior-varsity,20,,P,Vine HS
+27,2026-2027,junior-varsity,20,A,P,Vine HS
 29,2026-2027,junior-varsity,29,,P,
 32,2026-2027,junior-varsity,75,,P,
-33,2026-2027,junior-varsity,74,,P,
+33,2026-2027,junior-varsity,74,C,P,
 34,2026-2027,junior-varsity,82,,P,Clark HS
 35,2026-2027,junior-varsity,96,,P,
 70,2026-2027,junior-varsity,8,,P,
