@@ -1,0 +1,75 @@
+---
+title: Top scorer by class
+permalink: /history/leaders/by-class/index.html
+description: The leading career scorer from each Plano Wildcats hockey graduating class.
+layout: base
+---
+
+{#
+  Leading career scorer per graduating class (players.csv grad_year), from
+  the classLeaders filter (src/_config/filters/records.js). Players without
+  a grad year on file aren't counted until one is added.
+#}
+{% set classes = players | classLeaders %}
+
+<section class="page-hero" aria-labelledby="page-title">
+  <div class="wrapper">
+    <div class="page-hero__inner">
+      <div class="page-hero__text">
+        <p class="page-hero__kicker">Plano Wildcats history</p>
+        <div class="page-hero__heading" style="--fit-em: {{ 'Top scorer by class' | heroFit }}">
+          <h1 id="page-title" class="page-hero__title">Top scorer by class</h1>
+        </div>
+        <p class="page-hero__meta">The leading career scorer from each graduating class, counting every game in the league archives.</p>
+        <ul class="page-hero__pills" role="list">
+          <li class="page-hero__pill" data-variant="silver">{{ classes.length }} {{ "class" if classes.length == 1 else "classes" }}</li>
+          <li class="page-hero__pill"><a href="/history/leaders/">All-time leaders</a></li>
+          <li class="page-hero__pill"><a href="/history/alumni/">Alumni</a></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="wrapper">
+  <div class="flow region" style="--flow-space: var(--space-l); --region-space-top: var(--space-l)">
+    <div class="section-head">
+      <h2>By graduating class</h2>
+      <span class="section-head__note">Career points · newest class first</span>
+    </div>
+
+    <ol class="class-roll" role="list">
+      {% for c in classes %}
+        {% set p = c.leader %}
+        {% set sk = p.career.skater %}
+        <li class="class-roll__row">
+          <span class="class-roll__year"><span class="visually-hidden">Class of </span>{{ c.year }}</span>
+          <div class="class-roll__who">
+            <span class="class-roll__kicker">
+              Class of {{ c.year }}{% if c.current %} <span class="class-roll__tag">Still playing</span>{% endif %}
+            </span>
+            <span class="class-roll__name">
+              {% if p.status %}<a href="/players/{{ p.slug }}/">{{ p.name }}</a>{% else %}{{ p.name }}{% endif %}
+            </span>
+            <span class="class-roll__meta">{{ p.career.gp }} GP · {{ sk.g }} G · {{ sk.a }} A{% if p.yearsPlayed %} · {{ p.yearsPlayed }}{% endif %}</span>
+            {% if c.next.length %}
+              <span class="class-roll__next">
+                Next:
+                {% for n in c.next -%}
+                  {% if n.status %}<a href="/players/{{ n.slug }}/">{{ n.name }}</a>{% else %}{{ n.name }}{% endif %} {{ n.career.skater.pts }}{% if not loop.last %} · {% endif %}
+                {%- endfor %}
+              </span>
+            {% endif %}
+          </div>
+          <span class="class-roll__pts">{{ sk.pts }}<span class="class-roll__unit"> {{ "pt" if sk.pts == 1 else "pts" }}</span></span>
+        </li>
+      {% endfor %}
+    </ol>
+
+    <p class="section-subhead__note">
+      Stats come from the ATT MHSHL and TSHL archives (2014-15 on), so classes before 2016 aren't fully counted.
+      Players without a graduation year on file aren't placed in a class yet.
+      Know a graduation year we're missing? <a href="/contact/">Let us know</a>.
+    </p>
+  </div>
+</div>

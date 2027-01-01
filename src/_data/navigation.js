@@ -25,6 +25,7 @@ export default {
         {text: 'Seasons', url: '/history/seasons/'},
         {text: 'Championships', url: '/history/championships/'},
         {text: 'All-time leaders', url: '/history/leaders/'},
+        {text: 'Top scorer by class', url: '/history/leaders/by-class/'},
         {text: 'Alumni', url: '/history/alumni/'}
       ]
     },
@@ -57,6 +58,7 @@ export default {
         {text: 'History', url: '/history/'},
         {text: 'Championships', url: '/history/championships/'},
         {text: 'All-time leaders', url: '/history/leaders/'},
+        {text: 'Top scorer by class', url: '/history/leaders/by-class/'},
         {text: 'Search', url: '/search/'}
       ]
     },
