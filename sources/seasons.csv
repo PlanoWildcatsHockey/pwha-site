@@ -34,7 +34,7 @@ id,name,active,sort_order,league_name,league_short,division,jv_division,league_i
 2022-2023,2022-2023 Season,FALSE,320,AT&T Metro High School Hockey League,ATT MHSHL,Varsity Silver,JV North,31,213301,213760,,,,,,4758
 2023-summer,Summer 2023,FALSE,330,AT&T Metro High School Hockey League,ATT MHSHL,Varsity North,JV North,31,270553,270554,,,,,,5487
 2023-leveling-festival,2023 Leveling Festival,FALSE,340,AT&T Metro High School Hockey League,ATT MHSHL,Varsity Bronze East,JV Bronze East,31,312019,311995,,,,,,6086
-2023-2024,2023-2024 Season,FALSE,350,AT&T Metro High School Hockey League,ATT MHSHL,Varsity Bronze-Green,JV Bronze-White,31,318281,318316,2024-jv-title-on-ice.jpeg,,,,,6161
+2023-2024,2023-2024 Season,FALSE,350,AT&T Metro High School Hockey League,ATT MHSHL,Varsity Bronze-Green,JV Bronze-White,31,318281,318316,,,,,,6161
 2024-city-championships,2024 City Championships,FALSE,360,AT&T Metro High School Hockey League,ATT MHSHL,Varsity Bronze-Green,JV Bronze-White,31,380461,380277,,,Champions,,,6747
 2024-summer,Summer 2024,FALSE,370,AT&T Metro High School Hockey League,ATT MHSHL,Varsity East,JV East,31,407801,407832,,,,,,7169
 2024-leveling-festival,2024 Leveling Festival,FALSE,380,AT&T Metro High School Hockey League,ATT MHSHL,Varsity Bronze,JV Bronze,31,458783,458805,,,,,,7752
@@ -42,7 +42,7 @@ id,name,active,sort_order,league_name,league_short,division,jv_division,league_i
 2025-city-championships,2025 City Championships,FALSE,400,AT&T Metro High School Hockey League,ATT MHSHL,,JV Bronze - White,31,,523487,,,,,,8461
 2025-summer,Summer 2025,FALSE,410,AT&T Metro High School Hockey League,ATT MHSHL,Lower Varsity,JV Lower,31,547484,547519,,,,,,8903
 2025-leveling-festival,2025 Leveling Festival,FALSE,420,AT&T Metro High School Hockey League,ATT MHSHL,Varsity Silver,Junior Varsity-Bronze,31,583782,583824,,,,,,9494
-2025-2026,2025-2026 Season,FALSE,430,AT&T Metro High School Hockey League,ATT MHSHL,Varsity Silver-Green,JV Black,31,592641,592763,2526-wildcats.jpeg,,,25-26-varsity.jpeg,2526-jv.jpeg,9674
+2025-2026,2025-2026 Season,FALSE,430,AT&T Metro High School Hockey League,ATT MHSHL,Varsity Silver-Green,JV Black,31,592641,592763,,,,,,9674
 2026-texas-cup,2026 Texas Cup,FALSE,440,AT&T Metro High School Hockey League,ATT MHSHL,Silver Division,,31,641936,,,,,,,10442
 2026-summer,Summer 2026,FALSE,450,AT&T Metro High School Hockey League,ATT MHSHL,Lower Varsity East,Lower JV,31,667004,667037,,,,,,10627
 2026-tshl-leveling,2026 TSHL Leveling,FALSE,460,Texas Scholastic Hockey League,TSHL,Varsity Bronze,Scholastic Blue,3964,708047,708069,,,,,,11182

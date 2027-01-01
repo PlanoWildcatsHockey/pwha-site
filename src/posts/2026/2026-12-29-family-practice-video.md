@@ -3,7 +3,7 @@ title: 'Family Practice: Parents, Coaches and Alumni Take the Ice'
 description: 'Wildcats parents, coaches and a few recent alumni laced up with the team for Family Practice on December 28. Watch the highlights.'
 date: 2026-12-29
 tags: ['varsity','scholastic']
-image: '/assets/images/2026-12-29-family-practice-video.jpg'
+image: '/assets/images/stories/2026/2026-12-29-family-practice-video.jpg'
 alt: 'The Family Practice crew of Wildcats players, parents, coaches and alumni posing at center ice, with the team logo and the words Family Practice'
 ---
 

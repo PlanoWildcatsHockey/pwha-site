@@ -3,7 +3,7 @@ title: 'Isiah Fowler Talks Deaflympics on the Spits & Suds Podcast'
 description: 'Wildcats forward Isiah Fowler, the only Texas player on the U.S. deaf ice hockey team, joined Gavin Spittle to talk about his road to the 2027 Winter Deaflympics.'
 date: 2026-12-31
 tags: ['varsity']
-image: '/assets/images/2026-12-31-isiah-fowler-podcast.jpg'
+image: '/assets/images/stories/2026/2026-12-31-isiah-fowler-podcast.jpg'
 alt: 'Isiah Fowler (#36) shoots the puck past a sprawling Mansfield goalie into the net'
 credit: 'Photo: Jeff Yu'
 ---

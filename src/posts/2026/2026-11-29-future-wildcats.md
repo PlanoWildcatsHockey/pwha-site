@@ -3,7 +3,7 @@ title: 'Future Wildcats: Come Experience High School Hockey'
 description: 'Current 10U, 12U and 14U players zoned for Plano Senior High and its feeder schools are invited to join a Plano Wildcats practice on Monday, December 21 and experience high school hockey firsthand.'
 date: 2026-11-29
 tags: ['varsity','scholastic']
-image: '/assets/images/2026-12-21-future-wildcats-cover.jpg'
+image: '/assets/images/stories/2026/2026-12-21-future-wildcats-cover.jpg'
 alt: 'Two Plano Wildcats players in maroon jerseys bump fists on the ice, next to the words Future Wildcats, come experience high school hockey, Monday December 21'
 ---
 

@@ -3,7 +3,7 @@ title: 'Day One on the Ice'
 description: 'We caught the team coming off the ice after the first practice of the season and asked: how did it go?'
 date: 2026-08-18
 tags: ['varsity','scholastic']
-image: '/assets/images/2026-08-18-day-one-on-the-ice.jpg'
+image: '/assets/images/stories/2026/2026-08-18-day-one-on-the-ice.jpg'
 alt: 'Player in a white Plano helmet and cage next to the words First practice: Day one'
 ---
 

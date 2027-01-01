@@ -7,7 +7,8 @@
  */
 
 import {readFileSync} from 'node:fs';
-import {parseCSV, orNull, imagePath} from '../_config/utils/parse-csv.js';
+import {parseCSV, orNull} from '../_config/utils/parse-csv.js';
+import {findNamed, photoPath} from '../_config/utils/photos.js';
 import {LEAGUES, ICAL_BASE, leagueUrl, jvLabel} from '../_config/utils/league-links.js';
 import {loadSeasonLinks} from '../_config/utils/season-links.js';
 
@@ -154,11 +155,13 @@ export default function () {
       jvLabel: jvLabel(s.league_short),
       active: s.active?.toLowerCase() === 'true',
       sortOrder: parseInt(s.sort_order) || 0,
-      heroImage: imagePath(s.hero_image),
+      // Season photos live in src/assets/images/teams/<season id>/ as hero,
+      // varsity and jv (or scholastic); a seasons.csv value overrides.
+      heroImage: photoPath(s.hero_image, `teams/${s.id}`) ?? findNamed(`teams/${s.id}`, ['hero']),
       finish: orNull(s.finish),
       jvFinish: orNull(s.jv_finish),
-      varsityTeamPhoto: imagePath(s.varsity_team_photo),
-      jvTeamPhoto: imagePath(s.jv_team_photo),
+      varsityTeamPhoto: photoPath(s.varsity_team_photo, `teams/${s.id}`) ?? findNamed(`teams/${s.id}`, ['varsity']),
+      jvTeamPhoto: photoPath(s.jv_team_photo, `teams/${s.id}`) ?? findNamed(`teams/${s.id}`, ['jv', 'scholastic']),
       league: {
         name: orNull(s.league_name),
         shortName: orNull(s.league_short),

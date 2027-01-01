@@ -63,9 +63,6 @@ hold until they say to start. Plan we agreed on:
   already have cover photos in their front matter.
 - Player pronunciations (last column of `sources/players.csv`) and 2026-27
   positions in `sources/roster.csv` (currently `P` for pending).
-- Newer player cards not linked to anyone yet: `26-Cole-Thomas.jpg`,
-  `26_Ford_Hansard.jpeg`, `26_Felix_Rivest.jpeg`, `26-Brooks-Harsila.jpg`,
-  `26-Rix-Birch.jpg`.
 
 ## Brand colors and the pending logo update
 
@@ -150,12 +147,12 @@ When the new hockey logo arrives:
 - Player season history groups by league; tournament rows hide behind a
   CSS-only "Show tournaments" checkbox (`:has()`). Goalie-first players
   (more goalie than skater appearances) get goalie tables and an SV% panel.
-- Player page photos (`players.csv`): `portrait` is a plain photo shown at a
-  fixed 2:3, cropped to fill and aimed by `photo_focus` (e.g. `50% 20%`).
-  Without one the page shows `headshot` (usually the 1:2 player card) whole,
-  since cropping a card cuts its name and logo. `hero_photo` is a background
-  for the maroon band under an 80% wash, aimed by `hero_focus` (no credit
-  line; the user decided against it). Specs: portrait at least
+- Player page photos: a portrait (plain photo, fixed 2:3, cropped to fill
+  and aimed by `players.csv` `photo_focus`, e.g. `50% 20%`). Without one the
+  page shows the player card whole, since cropping a card cuts its name and
+  logo. A background photo fills the maroon band under an 80% wash, aimed
+  by `hero_focus` (no credit line; the user decided against it). Where the
+  files live is under "Image folders". Specs: portrait at least
   1000 x 1500; background landscape, at least 2400 px wide, player in the
   right half (the name sits on the left). Mockups: the "Player photo hero"
   section of the design canvas.
@@ -215,6 +212,32 @@ When the new hockey logo arrives:
   file-name order, centered): one per visit, the next on each reload (kept
   in localStorage). Without JavaScript the first file shows. Downsize new
   photos to about 2000-2600 px wide before adding them.
+
+## Image folders (reorganized 2027-01-01)
+
+`src/assets/images/`:
+
+- `players/cards/`, `players/portraits/`, `players/backgrounds/`: named
+  `<player-slug>-<season>.jpg` (e.g. `kai-hu-2026-27.jpg`) or just
+  `<player-slug>.jpg`. Found automatically by name
+  (`src/_config/utils/photos.js`); the newest season wins, older ones stay
+  on file. Rosters and lists use the card, else the portrait. The
+  `players.csv` headshot/portrait/hero_photo columns are blank now and only
+  override (a bare file name in that folder, or a path from
+  `src/assets/images/`).
+- `teams/<season id>/`: `hero.jpg` (season page header), `varsity.jpg`,
+  `jv.jpg` (or `scholastic.jpg`). Found automatically; seasons.csv photo
+  columns only override.
+- `stories/<year>/`: news covers and in-post photos, named by post date.
+  Posts reference them as `/assets/images/stories/2026/<file>`.
+- `home-hero/` (homepage rotation), `template/` (default post images, OG
+  default), `affiliations/` (league logos), `opponents/`, `favicon/`.
+- Sizes: cards 900 px wide, portraits 1200, backgrounds and team photos
+  2400, story photos up to 2000. Shrink before adding; the folder went from
+  290 MB to 39 MB.
+- Post share images (`src/assets/og-images/*.jpeg`) are generated from SVG
+  only by the dev server (`npm start`), then committed. Posts since about
+  October don't have theirs yet (checked 2027-01-01).
 
 ## Gotchas
 

@@ -3,7 +3,7 @@ title: "Wildcats close the gap on the Raiders but drop a 3–1 decision"
 description: "Martin Zavala-Dzhyoyeva scored late in the third, but the Raiders added an empty-net goal to win 3–1 at US Rink."
 date: 2026-12-06
 tags: ['scholastic']
-image: '/assets/images/2026-12-06-scholastic-raiders.jpg'
+image: '/assets/images/stories/2026/2026-12-06-scholastic-raiders.jpg'
 alt: "Karl Loether and Gram Gatewood defend in front of goalie Isaac Bywater as the Raiders' Jase Parks (#88) closes in"
 credit: "Photo: Jessica O'Neill"
 recap: true

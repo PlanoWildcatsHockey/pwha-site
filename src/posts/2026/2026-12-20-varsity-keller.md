@@ -3,7 +3,7 @@ title: "Keller edges the Wildcats 6–5 in a game that turned on a waved-off goa
 description: "Plano led 5–4 in the third on Hudson Mun's power-play goal, a second-period goal by Carter Doyle was overturned, and Keller scored twice late to win 6–5."
 date: 2026-12-20
 tags: ['varsity']
-image: '/assets/images/2026-12-20-varsity-keller.jpg'
+image: '/assets/images/stories/2026/2026-12-20-varsity-keller.jpg'
 alt: 'Hudson Mun raises his arms after scoring as Kai Hu (#6) and Ethan Barton (#80) skate in and the Keller goalie kneels in the crease'
 credit: 'Photo: Jeff Yu'
 recap: true

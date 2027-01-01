@@ -3,7 +3,7 @@ title: 'Happy Thanksgiving from Plano Wildcats Hockey!'
 description: 'Wildcats players and coaches share what they are thankful for this year.'
 date: 2026-11-26
 tags: ['varsity','scholastic']
-image: '/assets/images/2026-11-26-thanksgiving.jpg'
+image: '/assets/images/stories/2026/2026-11-26-thanksgiving.jpg'
 alt: "Thanksgiving table with a roast turkey, candles and autumn flowers beneath a framed Wildcats logo, next to the words Happy Thanksgiving: Thankful for…"
 ---
 

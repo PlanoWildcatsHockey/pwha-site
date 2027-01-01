@@ -9,9 +9,10 @@
  */
 
 import {readFileSync} from 'node:fs';
-import {parseCSV, slugify, orNull, imagePath} from '../_config/utils/parse-csv.js';
+import {parseCSV, slugify, orNull} from '../_config/utils/parse-csv.js';
 import {leagueUrl, jvLabel} from '../_config/utils/league-links.js';
 import {loadSeasonLinks} from '../_config/utils/season-links.js';
+import {findPhoto, photoPath} from '../_config/utils/photos.js';
 
 const num = v => (v === undefined || v === '' ? null : Number(v));
 
@@ -212,9 +213,10 @@ export default function () {
         ? 'alumni'
         : null;
 
+    const slug = slugify(`${p.first_name} ${p.last_name}`);
     return {
       id: parseInt(p.id),
-      slug: slugify(`${p.first_name} ${p.last_name}`),
+      slug,
       firstName: p.first_name,
       lastName: p.last_name,
       name: `${p.first_name} ${p.last_name}`,
@@ -227,14 +229,21 @@ export default function () {
       position: orNull(p.position),
       shoots: orNull(p.shoots),
       school: orNull(p.school),
-      headshot: imagePath(p.headshot),
+      // Photos come from the player folders by name (src/_config/utils/photos.js);
+      // a CSV value overrides. Rosters fall back to the portrait when there's
+      // no card.
+      headshot:
+        photoPath(p.headshot, 'players/cards') ??
+        findPhoto('players/cards', slug) ??
+        photoPath(p.portrait, 'players/portraits') ??
+        findPhoto('players/portraits', slug),
       // Player page photos: a plain 2:3 portrait (cropped to fill, aimed by
       // photo_focus) and a wide background photo for the maroon band
       // (hero_focus aims the crop). Without a portrait the page shows the
       // headshot/player card whole; without a hero photo the band stays plain.
-      portrait: imagePath(p.portrait),
+      portrait: photoPath(p.portrait, 'players/portraits') ?? findPhoto('players/portraits', slug),
       photoFocus: orNull(p.photo_focus),
-      heroPhoto: imagePath(p.hero_photo),
+      heroPhoto: photoPath(p.hero_photo, 'players/backgrounds') ?? findPhoto('players/backgrounds', slug),
       heroFocus: orNull(p.hero_focus),
       college: orNull(p.college),
       collegeHockey: orNull(p.college_hockey),

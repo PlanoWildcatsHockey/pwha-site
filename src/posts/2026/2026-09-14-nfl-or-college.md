@@ -3,7 +3,7 @@ title: 'Ask the Wildcats: NFL or College?'
 description: 'Hockey players in a football state pick a side in the biggest debate in Texas football.'
 date: 2026-09-14
 tags: ['varsity','scholastic']
-image: '/assets/images/2026-09-14-nfl-or-college.jpg'
+image: '/assets/images/stories/2026/2026-09-14-nfl-or-college.jpg'
 alt: 'Smiling player in a white Plano helmet and cage next to the words NFL or college?'
 ---
 

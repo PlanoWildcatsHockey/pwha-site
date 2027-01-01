@@ -3,7 +3,7 @@ title: 'Ask the Wildcats: USA Olympic Hockey Quiz'
 description: 'How many Olympic gold medals has USA men’s hockey won? We quizzed the team. Answers ranged from three to 38.'
 date: 2026-12-10
 tags: ['varsity','scholastic']
-image: '/assets/images/2026-12-10-usa-hockey-quiz.jpg'
+image: '/assets/images/stories/2026/2026-12-10-usa-hockey-quiz.jpg'
 alt: 'Wildcats goalie in a white Bauer mask beside the team logo and the words USA Hockey Quiz: How Many Golds?'
 ---
 
