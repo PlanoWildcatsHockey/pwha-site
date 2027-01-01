@@ -23,8 +23,8 @@ export default {
     image: data =>
       data.image ||
       (data.recap
-        ? '/assets/images/default-logo-on-maroon.jpg'
-        : '/assets/images/default-logo-on-white.jpg'),
+        ? '/assets/images/template/default-logo-on-maroon.jpg'
+        : '/assets/images/template/default-logo-on-white.jpg'),
     alt: data => data.alt || 'Plano Wildcats Hockey logo'
   }
 };

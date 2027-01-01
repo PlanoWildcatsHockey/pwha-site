@@ -3,7 +3,7 @@ title: "Denton Co edges Plano Senior in overtime, 4–3"
 description: "William Wallace scored twice, but Denton Co won 4–3 in overtime."
 date: 2026-10-25
 tags: ['scholastic']
-image: '/assets/images/2026-10-25-scholastic-denton-co.jpg'
+image: '/assets/images/stories/2026/2026-10-25-scholastic-denton-co.jpg'
 alt: "William Wallace (#5) carries the puck up the ice against Denton Co, with Flynn Plate (#29) trailing the play"
 credit: 'Photo: Jeff Yu'
 recap: true

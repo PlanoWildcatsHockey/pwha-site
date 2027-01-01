@@ -4,7 +4,7 @@ description: Photos and videos from the Plano Wildcats Alumni Game.
 date: 2026-06-28
 tags:
   - alumni
-image: '/assets/images/2026-06-28-alumni-game.jpg'
+image: '/assets/images/stories/2026/2026-06-28-alumni-game.jpg'
 alt: 'Alumni, current players and coaches pose together on the ice after the 2026 Wildcats Alumni Game'
 credit: 'Photo: Jeff Yu'
 ---

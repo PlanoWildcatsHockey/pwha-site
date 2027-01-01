@@ -7,7 +7,7 @@ tags: ['varsity','scholastic']
 
 Spirit wear ordering is open for Fall 2026. Shirts, hoodies, hats, yard signs, and car decals — all with your choice of logo. Get your order in before Labor Day.
 
-{% image "./src/assets/images/2026-08-25-spirit-wear-flyer.png", "Plano Wildcats Hockey spirit wear flyer showing t-shirts, hoodies, a trucker hat, yard sign, car decal, and four logo options" %}
+{% image "./src/assets/images/stories/2026/2026-08-25-spirit-wear-flyer.png", "Plano Wildcats Hockey spirit wear flyer showing t-shirts, hoodies, a trucker hat, yard sign, car decal, and four logo options" %}
 
 ## What's Available
 

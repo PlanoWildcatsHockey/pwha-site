@@ -3,7 +3,7 @@ title: 'Family Practice: Moms, Dads and Siblings vs. the Wildcats'
 description: 'On Monday, December 28, Wildcats parents and siblings are invited onto the ice to practice and play hockey against the team. Gear up and sign up below.'
 date: 2026-12-18
 tags: ['varsity','scholastic']
-image: '/assets/images/2026-12-28-family-practice.jpg'
+image: '/assets/images/stories/2026/2026-12-28-family-practice.jpg'
 alt: 'Wildcats players, parents and siblings in hockey gear pose together at center ice after a family practice'
 ---
 

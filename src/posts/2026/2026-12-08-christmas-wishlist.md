@@ -3,7 +3,7 @@ title: 'Ask the Wildcats: Christmas Wish List'
 description: 'We asked the team what is at the top of their Christmas list. The stick count got out of hand fast. Then one guy said cash.'
 date: 2026-12-08
 tags: ['varsity','scholastic']
-image: '/assets/images/2026-12-08-christmas-wishlist.jpg'
+image: '/assets/images/stories/2026/2026-12-08-christmas-wishlist.jpg'
 alt: 'Wildcats player in a black helmet and cage beside the team logo and the words Christmas List: Stick or Cash?'
 ---
 
