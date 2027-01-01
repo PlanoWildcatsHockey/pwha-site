@@ -92,11 +92,6 @@ export default function () {
 
   const playerRecords = parseCSV(readFileSync('./sources/players.csv', 'latin1'));
   const rosterRecords = parseCSV(readFileSync('./sources/roster.csv', 'latin1'));
-  const teamStatsUrl = (seasonId, team) => {
-    const s = seasonRecords.find(x => x.id === seasonId);
-    const teamId = s && orNull(team === 'varsity' ? s.varsity_team_id : s.jv_team_id);
-    return teamId ? leagueUrl(s.league_short, orNull(s.league_id), `team/${teamId}/stats`) : null;
-  };
   const stats = {};
   for (const r of parseCSV(readFileSync('./sources/stats.csv', 'latin1'))) {
     const key = `${r.player_id}|${r.season}|${r.team}`;
@@ -127,9 +122,7 @@ export default function () {
         position: orNull(r.position) ?? orNull(p.position),
         school: orNull(r.school) ?? orNull(p.school),
         // {regular, playoffs, other} stat lines for this season/team, if any
-        stats: stats[`${p.id}|${r.season}|${r.team}`] ?? null,
-        // The league's team stats page for this season
-        teamStatsUrl: teamStatsUrl(r.season, r.team)
+        stats: stats[`${p.id}|${r.season}|${r.team}`] ?? null
       }));
 
     // HockeyShift gives a player a new person id most seasons; keep them all.

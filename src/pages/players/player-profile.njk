@@ -65,36 +65,7 @@ eleventyComputed:
       <section class="flow" style="--flow-space: var(--space-s)">
         <h2 class="section-heading-accent">Seasons</h2>
         <div class="table-wrap">
-          <table class="player-seasons">
-            <thead>
-              <tr>
-                <th scope="col">Season</th>
-                <th scope="col">Team</th>
-                <th scope="col">#</th>
-                <th scope="col">Pos</th>
-                <th scope="col">School</th>
-                <th scope="col">Stats</th>
-                <th scope="col">Role</th>
-              </tr>
-            </thead>
-            <tbody>
-              {% for s in player.seasons | sort(true, false, "sortOrder") %}
-                <tr>
-                  <td data-label="Season">{{ s.seasonName }}</td>
-                  <td data-label="Team">{{ s.teamLabel }}</td>
-                  <td data-label="#">{{ s.number if s.number else "—" }}</td>
-                  <td data-label="Pos">{{ s.position if s.position and s.position != "P" else "—" }}</td>
-                  <td data-label="School">{{ s.school if s.school else "—" }}</td>
-                  <td data-label="Stats">{% include "partials/season-stats-cell.njk" %}</td>
-                  <td data-label="Role">
-                    {% if s.captain == "C" %}<span class="captain-badge">C</span> Captain
-                    {% elif s.captain == "A" %}<span class="captain-badge">A</span> Alternate
-                    {% else %}—{% endif %}
-                  </td>
-                </tr>
-              {% endfor %}
-            </tbody>
-          </table>
+          {% include "partials/player-seasons-table.njk" %}
         </div>
       </section>
     {% endif %}
