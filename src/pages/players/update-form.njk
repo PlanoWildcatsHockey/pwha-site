@@ -1,0 +1,147 @@
+---
+layout: page
+pagination:
+  data: players
+  size: 1
+  alias: player
+permalink: "players/{{ player.slug }}/update/index.html"
+eleventyExcludeFromCollections: true
+excludeFromSitemap: true
+eleventyComputed:
+  title: "Update {{ player.name }}’s profile"
+  description: "Send new or corrected information for {{ player.name }}’s Plano Wildcats player page."
+---
+{#
+  Profile update form for every player page (current, alumni, former).
+  Submits to Web3Forms like the contact and sign-up forms; the email goes to
+  the account behind WEB3FORMS_ACCESS_KEY (the president). Fields start with
+  what's on the page now. Socials are prefilled only when the player already
+  shows them, so hidden handles never land in the page source. Photos need
+  Web3Forms Pro, so for now the thanks page asks for them by email.
+  Answers go into sources/players.csv: bio, nickname, plano_means, memories,
+  honors and interests (lists separated by semicolons), college columns,
+  socials and show_socials.
+#}
+{% set isPast = player.status != "current" %}
+<div data-pagefind-ignore="all">
+
+<p>Fill in or change anything below and we’ll update <a href="/players/{{ player.slug }}/">{{ player.name }}’s page</a>. Everything is optional except your name, email and the permission box. What’s on the page now is already filled in, so only change what’s new or wrong.</p>
+
+<form name="player-update" method="POST" action="https://api.web3forms.com/submit" class="contact-form flow">
+  <input type="hidden" name="access_key" value="{{ env.web3formsAccessKey }}">
+  <input type="hidden" name="subject" value="Player profile update: {{ player.name }}">
+  <input type="hidden" name="from_name" value="PWHA Website">
+  <input type="hidden" name="redirect" value="{{ meta.url }}/players/update/thanks/">
+  <input type="hidden" name="player" value="{{ player.name }}">
+  <input type="hidden" name="player_page" value="{{ meta.url }}/players/{{ player.slug }}/">
+  <input type="hidden" name="player_status" value="{{ player.status }}">
+  <p class="contact-form__honeypot">
+    <label>Don't fill this out if you're human: <input type="checkbox" name="botcheck" tabindex="-1" autocomplete="off"></label>
+  </p>
+
+  <fieldset class="flow">
+    <legend>About you</legend>
+    <div class="contact-form__field">
+      <label for="pu-name">Your name</label>
+      <input type="text" id="pu-name" name="name" autocomplete="name" required>
+    </div>
+    <div class="contact-form__field">
+      <label for="pu-email">Your email</label>
+      <input type="email" id="pu-email" name="email" autocomplete="email" required>
+    </div>
+    <div class="contact-form__field">
+      <label for="pu-relationship">You are</label>
+      <select id="pu-relationship" name="relationship" required>
+        <option value="">Choose one</option>
+        <option value="The player">{{ player.firstName }}</option>
+        <option value="Parent or guardian">{{ player.firstName }}’s parent or guardian</option>
+        <option value="Coach or team volunteer">A coach or team volunteer</option>
+        <option value="Other">Someone else</option>
+      </select>
+    </div>
+  </fieldset>
+
+  <fieldset class="flow">
+    <legend>Profile</legend>
+    <div class="contact-form__field">
+      <label for="pu-nickname">Nickname</label>
+      <input type="text" id="pu-nickname" name="nickname" value="{{ player.nickname or '' }}" autocomplete="off">
+    </div>
+    <div class="contact-form__field">
+      <label for="pu-bio">About {{ player.firstName }}</label>
+      <textarea id="pu-bio" name="about" rows="4">{{ player.bio or '' }}</textarea>
+    </div>
+    <div class="contact-form__field">
+      <label for="pu-means">What playing for Plano hockey {{ "meant" if isPast else "means" }} to {{ player.firstName }}</label>
+      <textarea id="pu-means" name="what_plano_hockey_means" rows="4" placeholder="Two or three sentences in {{ player.firstName }}’s own words">{{ player.planoMeans or '' }}</textarea>
+    </div>
+    {% if isPast %}
+      <div class="contact-form__field">
+        <label for="pu-memories">Favorite memories</label>
+        <textarea id="pu-memories" name="favorite_memories" rows="4" placeholder="e.g. a game, a road trip, a teammate">{{ player.memories or '' }}</textarea>
+      </div>
+    {% endif %}
+    <div class="contact-form__field">
+      <label for="pu-honors">School or league honors (one per line, with the year)</label>
+      <textarea id="pu-honors" name="honors" rows="3" placeholder="e.g. All-District 2nd Team, 2026">{{ player.honors | join("\n") }}</textarea>
+    </div>
+    <div class="contact-form__field">
+      <label for="pu-interests">Other activities and interests (separate with commas)</label>
+      <input type="text" id="pu-interests" name="activities_and_interests" value="{{ player.interests | join(', ') }}" placeholder="e.g. band, robotics, fishing" autocomplete="off">
+    </div>
+  </fieldset>
+
+  {% if isPast %}
+    <fieldset class="flow">
+      <legend>After Plano</legend>
+      <div class="contact-form__field">
+        <label for="pu-college">College</label>
+        <input type="text" id="pu-college" name="college" value="{{ player.college or '' }}" autocomplete="off">
+      </div>
+      <div class="contact-form__field">
+        <label for="pu-college-hockey">College hockey team and level</label>
+        <input type="text" id="pu-college-hockey" name="college_hockey" value="{{ player.collegeHockey or '' }}{% if player.collegeHockeyLevel %} ({{ player.collegeHockeyLevel }}){% endif %}" placeholder="e.g. Texas Tech (ACHA D1)" autocomplete="off">
+      </div>
+      <div class="contact-form__field">
+        <label for="pu-still-plays">Still playing anywhere else?</label>
+        <input type="text" id="pu-still-plays" name="still_plays" value="{{ player.postHsHockey or '' }}" autocomplete="off">
+      </div>
+    </fieldset>
+  {% endif %}
+
+  <fieldset class="flow">
+    <legend>Social links</legend>
+    <div class="contact-form__field">
+      <label for="pu-instagram">Instagram handle</label>
+      <input type="text" id="pu-instagram" name="instagram" value="{% for link in player.socials %}{% if link.label == 'Instagram' %}{{ player.instagram }}{% endif %}{% endfor %}" placeholder="@handle" autocomplete="off">
+    </div>
+    <div class="contact-form__field">
+      <label for="pu-x">X (Twitter) handle</label>
+      <input type="text" id="pu-x" name="x_twitter" value="{% for link in player.socials %}{% if link.label == 'X' %}{{ player.twitter }}{% endif %}{% endfor %}" placeholder="@handle" autocomplete="off">
+    </div>
+    <div class="contact-form__field">
+      <label for="pu-linkedin">LinkedIn link</label>
+      <input type="url" id="pu-linkedin" name="linkedin" value="{% for link in player.socials %}{% if link.label == 'LinkedIn' %}{{ link.url }}{% endif %}{% endfor %}" placeholder="https://www.linkedin.com/in/…" autocomplete="off">
+    </div>
+    <label class="contact-form__agree">
+      <input type="checkbox" name="show_social_links" value="Yes"{% if player.socials.length %} checked{% endif %}>
+      <span>Show these links on {{ player.firstName }}’s page.</span>
+    </label>
+  </fieldset>
+
+  <div class="contact-form__field">
+    <label for="pu-other">Anything else to add or fix? (grad year, school, how to say the name…)</label>
+    <textarea id="pu-other" name="other_changes" rows="3"></textarea>
+  </div>
+
+  <p><strong>Photos:</strong> this form can’t take attachments yet. After you send it, email a portrait and an action photo to <a href="mailto:president@planowildcatshockey.com?subject={{ ('Photos for ' + player.name) | urlencode }}">president@planowildcatshockey.com</a>.</p>
+
+  <label class="contact-form__agree">
+    <input type="checkbox" name="permission" value="Yes, agreed" required>
+    <span>I’m {{ player.firstName }}, {{ player.firstName }}’s parent or guardian, or I have their permission, and I agree that this information can be posted on the Plano Wildcats Hockey website.</span>
+  </label>
+
+  <button type="submit" class="button contact-form__submit" data-button-variant="primary">Send update</button>
+</form>
+
+</div>

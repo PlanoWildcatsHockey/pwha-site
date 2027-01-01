@@ -165,6 +165,24 @@ When the new hockey logo arrives:
   section of the design canvas.
 - `players.csv` `bio` shows an About card; socials (instagram, twitter,
   facebook, linkedin, website) show only when `show_socials` is TRUE.
+- More profile columns in `players.csv` (added 2027-01-01): `interests`
+  and `honors` (lists separated by semicolons; "Off the ice" tags and an
+  Honors card in the aside), `plano_means` (pull-quote under the career
+  panel, "means"/"meant" by status) and `memories` (Favorite memories,
+  alumni and former players only, never current players; user decision).
+  Each shows only when filled in. Keep answers on one line; the CSV parser
+  drops double quote marks inside values.
+- Profile update form: every player page links to
+  `/players/<slug>/update/` (`players/update-form.njk`, paginated over
+  `players`), prefilled with what's on the page, sent by Web3Forms to the
+  president like the other forms, thanks page `/players/update/thanks/`.
+  Socials are prefilled only when `show_socials` is on. Photo uploads need
+  Web3Forms Pro ($149/yr); for now (user, 2027-01-01) the form and thanks
+  page ask for photos by email. To add uploads later: `enctype=
+  "multipart/form-data"`, an `attachment` file input per photo, 5 MB each.
+  Extra fields suggested but deferred (user: "not now"): hockey hero or
+  favorite NHL team, pre-game ritual or walk-up song, years in the
+  program, plans after graduation.
 - Stories = our posts + `sources/season-links.csv` (outside links: video,
   articles; columns `date,season,team,kind,title,source,url,players,game_id`,
   players as slugs separated by spaces). A post counts for a season when

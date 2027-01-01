@@ -14,7 +14,10 @@ import {leagueUrl, jvLabel} from '../_config/utils/league-links.js';
 import {loadSeasonLinks} from '../_config/utils/season-links.js';
 import {findPhoto, photoPath} from '../_config/utils/photos.js';
 
-const num = v => (v === undefined || v === '' ? null : Number(v));
+// "Band; Robotics; Fishing" -> ['Band', 'Robotics', 'Fishing']
+const splitList = v => (orNull(v) ? v.split(';').map(s => s.trim()).filter(Boolean) : []);
+
+const num = v =>(v === undefined || v === '' ? null : Number(v));
 
 // sources/stats.csv: one line per player / season / team / game type
 // (regular, playoffs, other), from the league archive. Goalies carry w..mp.
@@ -278,6 +281,13 @@ export default function () {
       positionLabel: POSITION_LABELS[orNull(p.position)] ?? null,
       // Short bio written by the player or family (players.csv `bio`)
       bio: orNull(p.bio),
+      // More about the player, usually sent in through the profile update
+      // form (/players/<slug>/update/). Lists are separated by semicolons.
+      interests: splitList(p.interests),
+      honors: splitList(p.honors),
+      planoMeans: orNull(p.plano_means),
+      // Favorite memories show on alumni and former players' pages only.
+      memories: orNull(p.memories),
       // Social links show only when the player has opted in (`show_socials`).
       socials: p.show_socials?.toLowerCase() === 'true'
         ? [

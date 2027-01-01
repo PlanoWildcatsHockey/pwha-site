@@ -5,10 +5,12 @@
   Maroon hero (number, name, pills, headshot) → career panel → season
   history by league, with an aside for About, Profiles & links and In the
   news (our posts that link or tag the player, plus sources/season-links.csv
-  rows that name them).
+  rows that name them). Honors, Off the ice, the "what Plano hockey means"
+  quote and (alumni/former only) favorite memories show when filled in.
+  Every page links to its profile update form (players/update-form.njk).
 #}
 {% set stories = collections.allPosts | storiesForPlayer(player, 6) %}
-{% set hasAside = player.bio or player.hockeyProfiles.length or player.leagueProfileUrl or player.socials.length or stories.length %}
+{% set hasAside = player.bio or player.honors.length or player.interests.length or player.hockeyProfiles.length or player.leagueProfileUrl or player.socials.length or stories.length %}
 
 <section class="page-hero"{% if player.heroPhoto %} data-photo{% endif %} aria-labelledby="player-name" style="{% if player.heroFocus %}--hero-focus: {{ player.heroFocus }};{% endif %}{% if player.photoFocus %} --photo-focus: {{ player.photoFocus }};{% endif %}">
   {% if player.heroPhoto %}
@@ -102,6 +104,20 @@
       <div class="flow" style="--flow-space: var(--space-xl)">
         {% include "partials/player-career.njk" %}
 
+        {% if player.planoMeans %}
+          <figure class="player-quote">
+            <figcaption class="player-quote__label">What playing for Plano hockey {{ "meant" if isAlumni else "means" }} to me</figcaption>
+            <blockquote><p>{{ player.planoMeans }}</p></blockquote>
+          </figure>
+        {% endif %}
+
+        {% if isAlumni and player.memories %}
+          <section class="flow" style="--flow-space: var(--space-s)" aria-labelledby="memories-heading">
+            <div class="section-head"><h2 id="memories-heading">Favorite memories</h2></div>
+            <p>{{ player.memories }}</p>
+          </section>
+        {% endif %}
+
         {% if isAlumni and (player.college or player.collegeHockey or player.postHsHockey) %}
           <section class="flow" style="--flow-space: var(--space-s)" aria-labelledby="after-heading">
             <div class="section-head"><h2 id="after-heading">After Plano</h2></div>
@@ -122,6 +138,24 @@
             <section class="side-card flow" aria-labelledby="about-heading">
               <h2 id="about-heading" class="side-card__title">About</h2>
               <p class="side-card__body">{{ player.bio }}</p>
+            </section>
+          {% endif %}
+
+          {% if player.honors.length %}
+            <section class="side-card flow" aria-labelledby="honors-heading">
+              <h2 id="honors-heading" class="side-card__title">Honors</h2>
+              <ul class="honor-list side-card__body" role="list">
+                {% for honor in player.honors %}<li>{{ honor }}</li>{% endfor %}
+              </ul>
+            </section>
+          {% endif %}
+
+          {% if player.interests.length %}
+            <section class="side-card flow" aria-labelledby="interests-heading">
+              <h2 id="interests-heading" class="side-card__title">Off the ice</h2>
+              <ul class="tag-list" role="list">
+                {% for interest in player.interests %}<li>{{ interest }}</li>{% endfor %}
+              </ul>
             </section>
           {% endif %}
 
@@ -152,6 +186,11 @@
         </aside>
       {% endif %}
     </div>
+
+    <p class="profile-update" data-pagefind-ignore>
+      Something missing or out of date?
+      <a href="/players/{{ player.slug }}/update/">Update {{ player.firstName }}’s profile</a>
+    </p>
 
     <p>
       {% if isFormer %}
