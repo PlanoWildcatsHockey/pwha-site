@@ -19,3 +19,48 @@
   vertical-align: middle;
   line-height: 1.5;
 }
+
+/* "What playing for Plano hockey means to me" pull-quote on player pages */
+.player-quote {
+  margin-inline: 0; /* keep the flow's top margin */
+  padding-inline-start: var(--space-m);
+  border-inline-start: var(--space-2xs) solid var(--color-primary);
+}
+
+.player-quote__label {
+  margin: 0;
+  padding: 0;
+  text-align: start;
+  font-family: var(--font-condensed);
+  font-weight: var(--font-bold);
+  font-size: var(--size-step-min-1);
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--color-text-accent);
+}
+
+/* The global figcaption rule adds a centered underline; not here. */
+.player-quote__label::after {
+  content: none;
+}
+
+/* Restates the global blockquote rules (border, padding, last-child font). */
+.player-quote blockquote {
+  margin-block-start: var(--space-2xs);
+  padding: 0;
+  border: 0;
+}
+
+.player-quote blockquote p {
+  font-family: var(--font-display);
+  font-style: italic;
+  font-weight: var(--font-bold);
+  font-size: var(--size-step-1);
+  line-height: 1.35;
+}
+
+/* Link to the profile update form at the foot of every player page */
+.profile-update {
+  font-size: var(--size-step-min-1);
+  color: var(--color-text-accent);
+}
