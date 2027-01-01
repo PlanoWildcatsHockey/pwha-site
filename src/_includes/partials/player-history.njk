@@ -63,7 +63,7 @@
           <span class="section-subhead__note">
             {{ g.seasonCount }} {{ "season" if g.seasonCount == 1 else "seasons" }}
             {%- if g.tournamentCount %} incl. {{ g.tournamentCount }} {{ "tournament" if g.tournamentCount == 1 else "tournaments" }}{% endif %}
-            · {{ g.gp }} games{% if not goalieView %} · {{ g.pts }} points{% endif %}
+            · {{ g.gp }} {{ "game" if g.gp == 1 else "games" }}{% if not goalieView %} · {{ g.pts }} {{ "point" if g.pts == 1 else "points" }}{% endif %}
           </span>
         </div>
 

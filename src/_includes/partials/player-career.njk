@@ -27,7 +27,7 @@
       {% else %}
         <div class="stat-panel__hero">
           <span class="stat-panel__hero-value">{{ c.skater.pts }}</span>
-          <span class="stat-panel__hero-label">Points</span>
+          <span class="stat-panel__hero-label">{{ "Point" if c.skater.pts == 1 else "Points" }}</span>
         </div>
         <dl class="stat-panel__list">
           <div class="stat-panel__item"><dt>Games</dt><dd>{{ c.gp }}</dd></div>
@@ -42,15 +42,15 @@
       {% if c.primaryRole == "goalie" %}
         {% if c.skater and (c.skater.pts or c.skater.pim) %}
           <span class="stat-panel__extra-label">Also</span>
-          {% if c.skater.g %}<span><strong>{{ c.skater.g }}</strong> goals</span>{% endif %}
-          <span><strong>{{ c.skater.a }}</strong> assists</span>
+          {% if c.skater.g %}<span><strong>{{ c.skater.g }}</strong> {{ "goal" if c.skater.g == 1 else "goals" }}</span>{% endif %}
+          <span><strong>{{ c.skater.a }}</strong> {{ "assist" if c.skater.a == 1 else "assists" }}</span>
           <span><strong>{{ c.skater.pim | round }}</strong> PIM</span>
         {% endif %}
       {% else %}
         <span class="stat-panel__extra-label">Special teams</span>
-        <span><strong>{{ c.skater.ppg }}</strong> power-play goals</span>
+        <span><strong>{{ c.skater.ppg }}</strong> power-play {{ "goal" if c.skater.ppg == 1 else "goals" }}</span>
         <span><strong>{{ c.skater.shg }}</strong> short-handed</span>
-        <span><strong>{{ c.skater.gwg }}</strong> game-winners</span>
+        <span><strong>{{ c.skater.gwg }}</strong> {{ "game-winner" if c.skater.gwg == 1 else "game-winners" }}</span>
       {% endif %}
       <span class="stat-panel__extra-note">
         {%- if k.playoffs.gp or k.tournament.gp -%}
