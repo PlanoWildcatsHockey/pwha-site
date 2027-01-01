@@ -10,7 +10,7 @@
 
 import {readFileSync} from 'node:fs';
 import {parseCSV, slugify, orNull, imagePath} from '../_config/utils/parse-csv.js';
-import {leagueUrl} from '../_config/utils/league-links.js';
+import {leagueUrl, jvLabel} from '../_config/utils/league-links.js';
 
 const num = v => (v === undefined || v === '' ? null : Number(v));
 
@@ -115,6 +115,10 @@ export default function () {
         seasonName: seasonMap[r.season]?.name ?? r.season,
         sortOrder: seasonMap[r.season]?.sortOrder ?? 0,
         team: r.team,
+        // "Varsity", or "JV" / "Scholastic" depending on that season's league
+        teamLabel: r.team === 'varsity'
+          ? 'Varsity'
+          : jvLabel(seasonRecords.find(x => x.id === r.season)?.league_short),
         number: parseInt(r.jersey_number) || null,
         captain: orNull(r.captain), // "C", "A", or null
         // Position/school can change season to season — roster.csv only

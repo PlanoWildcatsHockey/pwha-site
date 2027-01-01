@@ -8,7 +8,7 @@
 
 import {readFileSync} from 'node:fs';
 import {parseCSV, orNull, imagePath} from '../_config/utils/parse-csv.js';
-import {LEAGUES, ICAL_BASE, leagueUrl} from '../_config/utils/league-links.js';
+import {LEAGUES, ICAL_BASE, leagueUrl, jvLabel} from '../_config/utils/league-links.js';
 
 const num = v => (v === undefined || v === '' ? null : Number(v));
 
@@ -126,6 +126,8 @@ export default function () {
   return records.map(s => ({
     id: s.id,
     name: s.name,
+    // "JV" (ATT MHSHL seasons) or "Scholastic" (TSHL) for the second team
+    jvLabel: jvLabel(s.league_short),
     active: s.active?.toLowerCase() === 'true',
     sortOrder: parseInt(s.sort_order) || 0,
     heroImage: imagePath(s.hero_image),

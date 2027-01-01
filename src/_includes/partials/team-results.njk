@@ -4,7 +4,7 @@
 
   Expects:
     teamData    season.varsity or season.juniorVarsity (from seasons.js)
-    teamLabel   "Varsity" or "Scholastic (JV)"
+    teamLabel   "Varsity", "JV" or "Scholastic" (season.jvLabel)
     seasonName  e.g. "2019-2020 Season"
 #}
 {% if teamData and (teamData.standing or teamData.games.length) %}

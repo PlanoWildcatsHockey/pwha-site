@@ -40,12 +40,12 @@ eleventyComputed:
         {% if showVarsity and showJv %}
           Varsity competed in the <strong>{{ season.league.division }}</strong> division
           {% if season.league.jvDivision != season.league.division %}
-            and Scholastic (JV) in the <strong>{{ season.league.jvDivision }}</strong> division
+            and {{ season.jvLabel }} in the <strong>{{ season.league.jvDivision }}</strong> division
           {% endif %}.
         {% elif showVarsity %}
           Varsity competed in the <strong>{{ season.league.division }}</strong> division.
         {% elif showJv %}
-          Scholastic (JV) competed in the <strong>{{ season.league.jvDivision }}</strong> division.
+          {{ season.jvLabel }} competed in the <strong>{{ season.league.jvDivision }}</strong> division.
         {% endif %}
       </p>
     </header>
@@ -71,7 +71,7 @@ eleventyComputed:
         {% endif %}
         {% if season.juniorVarsity %}
           <div class="cluster" style="--gutter: var(--space-xs); align-items: center;">
-            <span>Scholastic (JV):</span>
+            <span>{{ season.jvLabel }}:</span>
             <a href="{{ season.juniorVarsity.rosterUrl }}" class="button" data-small-button target="_blank" rel="noopener">Roster</a>
             <a href="{{ season.juniorVarsity.scheduleUrl }}" class="button" data-small-button target="_blank" rel="noopener">Schedule</a>
             <a href="{{ season.juniorVarsity.scoresUrl }}" class="button" data-small-button target="_blank" rel="noopener">Results</a>
@@ -113,18 +113,18 @@ eleventyComputed:
     </section>
     {% endif %}
 
-    {# ── Scholastic (JV) roster ── #}
+    {# ── JV / Scholastic roster (label from season.jvLabel) ── #}
     {% if showJv %}
     <section>
       <h2 class="section-heading-accent">
-        Scholastic (JV) Roster
+        {{ season.jvLabel }} Roster
         {% if season.jvFinish %}<span class="finish-badge" data-finish="{{ season.jvFinish | slugify }}">{{ season.jvFinish }}</span>{% endif %}
       </h2>
       {% if season.jvTeamPhoto %}
         {%
           imageKeys {
             "src": season.jvTeamPhoto,
-            "alt": season.name + " Scholastic (JV) team photo",
+            "alt": season.name + " " + season.jvLabel + " team photo",
             "loading": "lazy",
             "containerClass": "team-photo",
             "imageClass": "team-photo__img",
@@ -134,12 +134,12 @@ eleventyComputed:
         %}
       {% endif %}
       {% set roster = jvRoster %}
-      {% set rosterLabel = season.name + " Scholastic (JV) roster" %}
+      {% set rosterLabel = season.name + " " + season.jvLabel + " roster" %}
       {% set unknownLabel = "Position not listed" %}
-      {% set emptyMessage = "No Scholastic (JV) roster recorded for this season yet." %}
+      {% set emptyMessage = "No " + season.jvLabel + " roster recorded for this season yet." %}
       {% include "partials/roster-table.njk" %}
       {% set teamData = season.juniorVarsity %}
-      {% set teamLabel = "Scholastic (JV)" %}
+      {% set teamLabel = season.jvLabel %}
       {% set seasonName = season.name %}
       {% include "partials/team-results.njk" %}
     </section>

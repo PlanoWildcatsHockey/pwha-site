@@ -81,7 +81,7 @@ eleventyComputed:
               {% for s in player.seasons | sort(true, false, "sortOrder") %}
                 <tr>
                   <td data-label="Season">{{ s.seasonName }}</td>
-                  <td data-label="Team">{{ "Varsity" if s.team == "varsity" else "Scholastic (JV)" }}</td>
+                  <td data-label="Team">{{ s.teamLabel }}</td>
                   <td data-label="#">{{ s.number if s.number else "—" }}</td>
                   <td data-label="Pos">{{ s.position if s.position and s.position != "P" else "—" }}</td>
                   <td data-label="School">{{ s.school if s.school else "—" }}</td>

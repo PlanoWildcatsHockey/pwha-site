@@ -25,3 +25,7 @@ export const leagueUrl = (leagueShort, leagueId, path) => {
   if (!league || !leagueId) return null;
   return `${league.statsBase}/${leagueId}/${path}`;
 };
+
+// The second team was "JV" in the ATT MHSHL and became "Scholastic" with the
+// move to TSHL in 2026-27. Used for season-by-season (history) labels.
+export const jvLabel = leagueShort => (leagueShort === 'TSHL' ? 'Scholastic' : 'JV');
