@@ -110,15 +110,12 @@ export default async function (eleventyConfig) {
   eleventyConfig.addShortcode('svg', shortcodes.svgShortcode);
   eleventyConfig.addShortcode('image', shortcodes.imageShortcode);
   eleventyConfig.addShortcode('imageKeys', shortcodes.imageKeysShortcode);
+  eleventyConfig.addShortcode('ogImage', shortcodes.ogImageShortcode);
   eleventyConfig.addShortcode('year', () => `${new Date().getFullYear()}`);
 
   // --------------------- Events: after build
   // Copy the resized images this build used from .cache into dist.
   eleventyConfig.on('eleventy.after', copyCachedImages);
-
-  if (process.env.ELEVENTY_RUN_MODE === 'serve') {
-    eleventyConfig.on('eleventy.after', events.svgToJpeg);
-  }
 
   // --------------------- Passthrough File Copy
 
@@ -126,7 +123,6 @@ export default async function (eleventyConfig) {
   [
     'src/assets/fonts/',
     'src/assets/images/template',
-    'src/assets/og-images',
     'src/assets/downloads',
     'src/assets/forms'
   ].forEach(path => eleventyConfig.addPassthroughCopy(path));

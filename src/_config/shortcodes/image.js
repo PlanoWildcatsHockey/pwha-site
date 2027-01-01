@@ -139,3 +139,28 @@ export const imageKeysShortcode = async (options = {}) => {
   }
   return processImage(options);
 };
+
+/**
+ * Share image (og:image) for a page: its cover photo cropped to 1200 x 630,
+ * the size Facebook, iMessage and Slack previews expect. Returns the URL.
+ * Cached in .cache like the other photos, so it's only made once.
+ */
+export const ogImageShortcode = async src => {
+  if (!src) return '';
+  if (!src.startsWith('./src')) src = `./src${src}`;
+  const metadata = await Image(src, {
+    widths: [1200],
+    formats: ['jpeg'],
+    urlPath: '/assets/images/',
+    outputDir: IMAGE_CACHE_DIR,
+    sharpJpegOptions: {quality: 82, progressive: true},
+    transform: sharp => sharp.resize(1200, 630, {fit: 'cover', position: 'attention'}),
+    filenameFormat: (id, source, width, format) => {
+      const name = path.basename(source, path.extname(source));
+      return `${name}-${id}-share.${format}`;
+    }
+  });
+  const jpeg = metadata.jpeg[0];
+  usedImageFiles.add(jpeg.filename);
+  return jpeg.url;
+};

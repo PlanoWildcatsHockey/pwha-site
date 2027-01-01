@@ -235,9 +235,12 @@ When the new hockey logo arrives:
 - Sizes: cards 900 px wide, portraits 1200, backgrounds and team photos
   2400, story photos up to 2000. Shrink before adding; the folder went from
   290 MB to 39 MB.
-- Post share images (`src/assets/og-images/*.jpeg`) are generated from SVG
-  only by the dev server (`npm start`), then committed. Posts since about
-  October don't have theirs yet (checked 2027-01-01).
+- Share images (og:image): each news post's cover photo cropped to
+  1200 x 630 by the `ogImage` shortcode at build time (cached in .cache
+  like other photos). Posts whose cover is the default team logo, and every
+  other page, use `template/opengraph-default.jpg` (crest, club name and
+  "Thirty years. One Original." over a washed game photo). The starter's
+  yellow SVG cards are gone.
 
 ## Gotchas
 
