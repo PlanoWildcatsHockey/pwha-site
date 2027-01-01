@@ -67,6 +67,40 @@ hold until they say to start. Plan we agreed on:
   `26_Ford_Hansard.jpeg`, `26_Felix_Rivest.jpeg`, `26-Brooks-Harsila.jpg`,
   `26-Rix-Birch.jpg`.
 
+## Brand colors and the pending logo update
+
+- Club colors are maroon and white, with silver-gray as the accent (not
+  gold). The accent token (`Accent` in `src/_data/designTokens/colorsBase.json`)
+  is `#c4c4c4`, matched to the school's 2026 logo update (switched from gold
+  2026-12-31).
+- **Keep the current maroon for now** (`#641529`, from the current hockey
+  logo; user decision 2026-12-31). The school's new logo uses a warmer,
+  browner maroon. Switch only when the hockey wildcat is redrawn to match.
+- School logo update palette (from `logos/drafts/2026-03-25-plano-senior-logo-update-draft.pdf`,
+  football's draft): maroon `#5d3837`, dark maroon `#3f171f` (outlines),
+  silver `#c4c4c4`, white.
+
+When the new hockey logo arrives:
+
+1. `colorsBase.json`: set `Maroon` to `#5d3837` (and update its description),
+   then `npm run colors`. Check the generated steps: `maroon-800` drives
+   `--color-primary` and `--color-primary-surface`, `maroon-300` is dark-mode
+   primary, `maroon-900` is the darkest. Consider `#3f171f` for the darkest
+   step or hard shadows.
+2. `src/_data/meta.js` `themeColor` (`#641529`): browser bar and web manifest.
+3. Replace `logos/planohockeylogo.svg` (header and Next Game cards; served
+   untouched, not through SVGO) and `logos/original4logo.svg` (footer crest),
+   both passed through in `eleventy.config.js`.
+4. Favicons: new `src/assets/images/favicon/favicon.svg`, then
+   `npm run favicons` (regenerates .ico, apple-touch, 192/512, maskable).
+5. Default post images `src/assets/images/default-logo-on-maroon.jpg` and
+   `default-logo-on-white.jpg` (`src/posts/posts.11tydata.js`), and the OG
+   image `src/assets/images/template/opengraph-default.jpg`.
+6. Re-check contrast: white and silver text on the new maroon (silver on
+   `#641529` is 6.6:1), and maroon text on light backgrounds in both themes.
+7. Update the player page mockup (claude.ai/artifact/VnaPiRnm92LQycmgzEeCa1)
+   and anything else with maroon hard-coded (`grep -ri 641529`).
+
 ## League archive (ATT MHSHL history)
 
 - `sources/archive/att-mhshl-plano-senior.txt` is a dump of every Plano
