@@ -57,7 +57,10 @@
   font-size: var(--size-step-min-1);
   letter-spacing: 0.1em;
   text-transform: uppercase;
+  font-style: italic;
   text-decoration: none;
+  /* Tilted like the nickname tag on player pages */
+  rotate: -2deg;
   box-shadow: var(--space-2xs) var(--space-2xs) 0 var(--color-primary-surface);
 }
 

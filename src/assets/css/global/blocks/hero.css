@@ -71,6 +71,11 @@
   --button-text-transform: uppercase;
   --button-tracking: 0.1em;
   --button-padding: var(--space-s) var(--space-m-l);
+  --button-font-family: var(--font-condensed);
+  --button-font-size: var(--size-step-1);
+  font-style: italic;
+  /* Tilted like the nickname tag on player pages */
+  rotate: -2deg;
   box-shadow: 5px 5px 0 var(--color-dark);
   transition: transform 0.2s ease, box-shadow 0.2s ease;
 }
