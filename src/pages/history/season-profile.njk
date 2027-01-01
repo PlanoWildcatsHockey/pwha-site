@@ -50,9 +50,16 @@ eleventyComputed:
       </p>
     </header>
 
-    {% if season.varsity or season.juniorVarsity %}
+    {% if season.varsity or season.juniorVarsity or season.standingsUrl %}
       <aside class="league-links flow" style="--flow-space: var(--space-s)">
         <p class="league-links__label">Official {{ season.name }} links</p>
+        {% if season.standingsUrl %}
+          <div class="cluster" style="--gutter: var(--space-xs); align-items: center;">
+            <span>League:</span>
+            <a href="{{ season.standingsUrl }}" class="button" data-small-button target="_blank" rel="noopener">Standings</a>
+            <a href="{{ season.leagueScoresUrl }}" class="button" data-small-button target="_blank" rel="noopener">All scores</a>
+          </div>
+        {% endif %}
         {% if season.varsity %}
           <div class="cluster" style="--gutter: var(--space-xs); align-items: center;">
             <span>Varsity:</span>
@@ -99,6 +106,10 @@ eleventyComputed:
       {% set unknownLabel = "Position not listed" %}
       {% set emptyMessage = "No Varsity roster recorded for this season yet." %}
       {% include "partials/roster-table.njk" %}
+      {% set teamData = season.varsity %}
+      {% set teamLabel = "Varsity" %}
+      {% set seasonName = season.name %}
+      {% include "partials/team-results.njk" %}
     </section>
     {% endif %}
 
@@ -127,6 +138,10 @@ eleventyComputed:
       {% set unknownLabel = "Position not listed" %}
       {% set emptyMessage = "No Scholastic (JV) roster recorded for this season yet." %}
       {% include "partials/roster-table.njk" %}
+      {% set teamData = season.juniorVarsity %}
+      {% set teamLabel = "Scholastic (JV)" %}
+      {% set seasonName = season.name %}
+      {% include "partials/team-results.njk" %}
     </section>
     {% endif %}
 

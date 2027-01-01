@@ -1,0 +1,16 @@
+{#
+  Regular-season stat line for one row of a player's Seasons table.
+  Expects `s` (a player.seasons entry with `stats` from players.js).
+  Playoff/tournament lines are added after a "·" when present.
+#}
+{% set lines = [["", s.stats.regular], ["Playoffs: ", s.stats.playoffs], ["", s.stats.other]] if s.stats else [] %}
+{% set shown = 0 %}
+{% for pair in lines %}
+  {% set st = pair[1] %}
+  {% if st %}
+    {% if shown %}<br>{% endif %}{% set shown = shown + 1 %}
+    {{ pair[0] }}{% if st.goalie %}{{ st.gp }} GP, {{ st.w }}-{{ st.l }}{% if st.otl %}-{{ st.otl }}{% endif %}{% if st.sa %}, {{ st.svPct | savePct }} SV%{% endif %}{% if st.so %}, {{ st.so }} SO{% endif %}{% else %}{{ st.gp }} GP, {{ st.g }} G, {{ st.a }} A, {{ st.pts }} Pts{% endif %}
+  {% endif %}
+{% endfor %}
+{% if not shown %}—{% endif %}
+{% if s.teamStatsUrl and shown %}<br><a href="{{ s.teamStatsUrl }}" target="_blank" rel="noopener">Team stats<span class="visually-hidden"> for {{ s.seasonName }}</span></a>{% endif %}

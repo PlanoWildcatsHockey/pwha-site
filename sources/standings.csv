@@ -1,0 +1,67 @@
+season,team,league_team_id,team_name,division,rank,teams,gp,reg_wins,ot_wins,so_wins,losses,ot_losses,points,goals_for,goals_against,pim
+2014-2015,junior-varsity,873,Plano Senior-JVS,JV-Silver,1,14,20,16,1,0,1,2,52,122,38,213
+2015-summer,junior-varsity,3009,Plano Senior-JV,JV,4,17,13,8,0,1,4,0,26,59,27,118
+2015-summer,varsity,2994,Plano Senior-VAR,Varsity,14,14,10,0,0,0,8,2,2,11,38,62
+2015-leveling-festival,junior-varsity,5766,Plano Senior-JVG,JV Gold,1,7,4,4,0,0,0,0,12,14,2,56
+2015-2016,junior-varsity,6189,Plano Senior-JVG,JV Gold,1,7,20,19,0,0,1,0,57,116,25,229
+2016-summer,junior-varsity,10167,Plano Senior-JVN,JV-North,11,12,10,1,0,0,8,1,4,26,59,82
+2016-summer,varsity,10151,Plano Senior-VN,Varsity-North,7,9,10,2,0,0,8,0,6,11,73,38
+2016-leveling-festival,varsity,12951,Plano Senior-VS,Varsity Silver,12,12,3,0,0,0,3,0,0,2,21,12
+2016-2017,varsity,13796,Plano Senior-VS,Varsity Silver,5,8,18,9,0,1,7,1,30,69,70,157
+2017-summer,junior-varsity,18741,Plano Senior-JVN,JV-North,6,8,10,3,0,1,6,0,11,38,44,130
+2017-summer,varsity,18723,Plano Senior-VN,Varsity-North,7,10,10,3,0,2,4,1,14,33,40,124
+2017-leveling-festival,junior-varsity,22027,Plano Senior-JV,Junior Varsity,15,16,3,0,0,0,3,0,0,5,19,2
+2017-leveling-festival,varsity,21998,Plano Senior-VS,Varsity-Silver,10,10,3,0,0,0,3,0,0,2,33,18
+2017-2018,junior-varsity,24128,Plano Senior-JVS,JV-Silver,6,6,18,3,1,1,12,1,14,53,87,98
+2017-2018,varsity,24105,Plano Senior-VS,Varsity-Silver,9,9,18,0,0,0,17,1,1,30,164,149
+2018-summer,junior-varsity,32603,Plano Senior-JVN,JV North,6,8,10,3,0,0,5,2,11,26,30,73
+2018-summer,varsity,32642,Plano Senior-VN,Varsity North,5,8,10,4,0,0,5,1,13,41,54,78
+2018-leveling-festival,junior-varsity,38952,Plano Senior-JVS,JV Silver,3,17,3,2,0,1,0,0,6,18,6,20
+2018-leveling-festival,varsity,38923,Plano Senior-VS,Varsity Silver,8,8,3,0,0,0,3,0,0,4,17,23
+2018-2019,junior-varsity,41133,Plano Senior-JVG,JV Gold,7,8,18,2,0,0,16,0,6,50,111,104
+2018-2019,varsity,41102,Plano Senior-VS,Varsity Silver,4,6,18,5,1,0,11,1,18,52,88,235
+2019-summer,junior-varsity,54920,Plano Senior-JVN,JV North,1,12,10,9,0,0,1,0,27,54,14,40
+2019-summer,varsity,54939,Plano Senior-VN,Varsity North,9,10,10,1,0,1,7,1,6,41,59,48
+2019-leveling-festival,junior-varsity,62979,Plano Senior-JVS,JV Silver,2,10,3,2,0,0,1,0,4,9,5,56
+2019-leveling-festival,varsity,62956,Plano Senior-VS,Varsity Silver,10,12,3,0,0,0,2,0,1,7,12,26
+2019-2020,junior-varsity,65427,Plano Senior-JVG,JV Gold,5,10,18,6,1,1,8,2,24,55,86,152
+2019-2020,varsity,65409,Plano Senior-VS2,Varsity Silver 2,5,7,18,9,1,0,8,0,29,75,60,188
+2020-summer,junior-varsity,82440,Plano Senior-JVN,JV North,7,12,10,2,0,2,3,3,13,34,37,86
+2020-summer,varsity,82428,Plano Senior-VN,Varsity North,8,12,10,3,0,0,7,0,9,54,54,60
+2020-leveling-festival,junior-varsity,94077,Plano Senior-JVS,JV Silver,7,12,3,1,0,0,1,0,3,12,11,43
+2020-leveling-festival,varsity,94039,Plano Senior-VS,Varsity Silver,7,10,3,1,0,0,2,0,2,5,10,22
+2020-2021,junior-varsity,97861,Plano Senior-JVS,JV Silver,4,8,18,10,0,0,7,1,31,75,56,211
+2020-2021,varsity,97833,Plano Senior-VS,Varsity Silver,4,10,18,11,0,0,6,1,34,87,60,160
+2021-summer,junior-varsity,119984,Plano Senior-JVN,JV North White,6,8,10,3,0,0,7,0,9,32,44,108
+2021-summer,varsity,120008,Plano Senior-VN,Varsity North,10,12,10,2,0,0,7,1,7,24,58,62
+2021-leveling-festival,junior-varsity,140889,Plano Senior-JVS,JV Silver,11,12,3,0,0,0,3,0,0,0,16,44
+2021-leveling-festival,varsity,140861,Plano Senior-VS,Varsity Silver,12,15,4,1,0,0,3,0,2,11,16,80
+2021-2022,junior-varsity,143594,Plano Senior-JVB,JV Bronze,2,17,18,14,1,0,2,1,45,90,34,327
+2021-2022,varsity,143569,Plano Senior-VS,Varsity Silver North,7,7,17,1,1,0,15,0,5,29,96,120
+2022-summer,junior-varsity,181533,Plano Senior-JVC,JV Central,5,8,10,4,0,0,6,0,12,42,45,70
+2022-summer,varsity,181558,Plano Senior-VC,Varsity Central,3,6,10,6,0,0,4,0,18,59,31,153
+2022-leveling-festival,junior-varsity,208526,Plano Senior-JVE,JV East,2,8,3,2,0,0,0,0,5,7,5,30
+2022-leveling-festival,varsity,208500,Plano Senior-VS,Varsity Silver,10,10,3,0,0,0,3,0,0,1,12,16
+2022-2023,junior-varsity,213760,Plano Senior-JVN,JV North,6,8,18,4,0,0,9,5,17,55,88,261
+2022-2023,varsity,213301,Plano Senior-VS,Varsity Silver,10,10,17,2,2,1,12,0,12,41,97,348
+2023-summer,junior-varsity,270554,Plano Senior-JVN,JV North,9,14,10,3,0,1,5,1,12,24,40,67
+2023-summer,varsity,270553,Plano Senior-VN,Varsity North,7,10,10,3,0,0,7,0,9,25,39,89
+2023-leveling-festival,junior-varsity,311995,Plano Senior-JVB,JV Bronze East,8,10,2,0,0,0,1,0,1,3,6,16
+2023-leveling-festival,varsity,312019,Plano Senior-VB,Varsity Bronze East,2,8,2,2,0,0,0,0,4,7,2,12
+2023-2024,junior-varsity,318316,Plano Senior-JVB,JV Bronze-White,1,10,18,14,2,0,2,0,46,128,40,225
+2023-2024,varsity,318281,Plano Senior-VB,Varsity Bronze-Green,4,8,18,8,3,0,6,1,31,59,49,289
+2024-summer,junior-varsity,407832,Plano Senior-JVE,JV East,7,8,10,1,0,1,7,1,6,31,52,24
+2024-summer,varsity,407801,Plano Senior-VE,Varsity East,9,11,10,2,0,1,6,1,9,38,55,100
+2024-leveling-festival,junior-varsity,458805,Plano Senior-JVB,JV Bronze,14,18,2,0,0,0,1,0,1,3,10,6
+2024-leveling-festival,varsity,458783,Plano Senior-VB,Varsity Bronze,10,16,2,1,0,0,1,0,2,16,10,33
+2024-2025,junior-varsity,464438,Plano Senior-JVBW,JV Bronze-White,3,11,16,11,0,1,2,2,37,66,38,82
+2024-2025,varsity,464387,Plano Senior-VSG,Varsity Silver-Green,10,11,16,4,0,0,12,0,12,55,86,295
+2025-summer,junior-varsity,547519,Plano Senior-LJV,JV Lower,11,23,10,1,0,0,9,0,3,25,92,12
+2025-summer,varsity,547484,Plano Senior-LV,Lower Varsity,4,23,10,6,0,1,3,0,20,45,33,122
+2025-leveling-festival,junior-varsity,583824,Plano Senior-JVB,Junior Varsity-Bronze,14,20,3,1,0,0,2,0,3,5,20,2
+2025-leveling-festival,varsity,583782,Plano Senior-VS,Varsity Silver,6,18,3,2,0,0,1,0,6,12,6,34
+2025-2026,junior-varsity,592763,Plano Senior-JVB,JV Black,11,13,18,3,1,1,12,1,14,70,105,68
+2025-2026,varsity,592641,Plano Senior-VS,Varsity Silver-Green,8,10,18,7,1,0,10,0,23,73,82,183
+2026-texas-cup,varsity,641936,Plano Senior-VS,Silver Division,3,10,3,1,0,0,2,0,3,11,14,16
+2026-summer,junior-varsity,667037,Plano Senior-LJV,Lower JV,8,25,10,2,1,1,6,0,8,41,54,22
+2026-summer,varsity,667004,Plano Senior-LV,Lower Varsity East,8,10,10,2,0,0,7,1,7,30,59,38

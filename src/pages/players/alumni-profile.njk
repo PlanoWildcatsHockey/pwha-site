@@ -109,6 +109,7 @@ eleventyComputed:
                 <th scope="col">#</th>
                 <th scope="col">Pos</th>
                 <th scope="col">School</th>
+                <th scope="col">Stats</th>
                 <th scope="col">Role</th>
               </tr>
             </thead>
@@ -120,6 +121,7 @@ eleventyComputed:
                   <td data-label="#">{{ s.number if s.number else "—" }}</td>
                   <td data-label="Pos">{{ s.position if s.position and s.position != "P" else "—" }}</td>
                   <td data-label="School">{{ s.school if s.school else "—" }}</td>
+                  <td data-label="Stats">{% include "partials/season-stats-cell.njk" %}</td>
                   <td data-label="Role">
                     {% if s.captain == "C" %}<span class="captain-badge">C</span> Captain
                     {% elif s.captain == "A" %}<span class="captain-badge">A</span> Alternate
@@ -131,6 +133,10 @@ eleventyComputed:
           </table>
         </div>
       </section>
+    {% endif %}
+
+    {% if player.leagueProfileUrl %}
+      <p><a href="{{ player.leagueProfileUrl }}" target="_blank" rel="noopener">{{ player.name }} in the ATT MHSHL archive</a></p>
     {% endif %}
 
     {# ── Connect (members with social links only) ──

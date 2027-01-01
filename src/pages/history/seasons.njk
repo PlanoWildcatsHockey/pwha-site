@@ -20,6 +20,8 @@ layout: page
           <tr>
             <th scope="col">Season</th>
             <th scope="col">League</th>
+            <th scope="col">Varsity</th>
+            <th scope="col">Scholastic (JV)</th>
             <th scope="col">Status</th>
           </tr>
         </thead>
@@ -28,6 +30,8 @@ layout: page
             <tr>
               <td data-label="Season"><a href="/history/seasons/{{ s.id }}/">{{ s.name }}</a></td>
               <td data-label="League">{{ s.league.shortName if s.league.shortName else "—" }}</td>
+              <td data-label="Varsity">{% if s.varsity.standing %}{{ s.varsity.standing.record }} · {{ s.varsity.standing.rank | ordinal }} of {{ s.varsity.standing.teams }}{% elif s.varsity.gameRecord %}{{ s.varsity.gameRecord }}{% else %}{{ s.finish if s.finish else "—" }}{% endif %}</td>
+              <td data-label="Scholastic (JV)">{% if s.juniorVarsity.standing %}{{ s.juniorVarsity.standing.record }} · {{ s.juniorVarsity.standing.rank | ordinal }} of {{ s.juniorVarsity.standing.teams }}{% elif s.juniorVarsity.gameRecord %}{{ s.juniorVarsity.gameRecord }}{% else %}{{ s.jvFinish if s.jvFinish else "—" }}{% endif %}</td>
               <td data-label="Status">{{ "Current" if s.active else "—" }}</td>
             </tr>
           {% endfor %}

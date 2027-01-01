@@ -67,6 +67,28 @@ hold until they say to start. Plan we agreed on:
   `26_Ford_Hansard.jpeg`, `26_Felix_Rivest.jpeg`, `26-Brooks-Harsila.jpg`,
   `26-Rix-Birch.jpg`.
 
+## League archive (ATT MHSHL history)
+
+- `sources/archive/att-mhshl-plano-senior.txt` is a dump of every Plano
+  Senior team in the ATT MHSHL archive (starcenter.hockeyshift.com/stats#/31,
+  league 31), 2014-15 through Summer 2026, pulled 2026-12-31. Format is
+  described at the top of `scripts/import-archive.py`.
+- `python3 scripts/import-archive.py [--apply]` merges it into seasons,
+  players, roster, stats, coaches and coaching-staff CSVs and writes
+  `sources/games.csv` and `sources/standings.csv`. It never overwrites values
+  already filled in (grad years, schools, captains, photos).
+- The stats site needs the page's own `website_api_ticket` (localStorage) as
+  `authorization: ticket="..."`, so pulls run in a browser on that site, not
+  from the shell (the host isn't on the network allowlist either).
+- HockeyShift gives players a new person id most seasons; all of them are in
+  `players.csv` `league_player_ids`. Name variants are merged via
+  `PLAYER_ALIASES` in the script.
+- Records on the site come from the league's standings (`standings.csv`);
+  forfeits in `games.csv` keep their status but no W/L, because the score
+  doesn't say who was awarded the game.
+- New archive players have no grad year, so they get no profile page (status
+  is null) and show by name only on season rosters until one is added.
+
 ## Gotchas
 
 - `sources/*.csv` are CRLF + latin1. Edit bytes carefully and keep column

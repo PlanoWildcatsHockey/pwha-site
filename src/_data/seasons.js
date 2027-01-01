@@ -8,20 +8,67 @@
 
 import {readFileSync} from 'node:fs';
 import {parseCSV, orNull, imagePath} from '../_config/utils/parse-csv.js';
+import {LEAGUES, ICAL_BASE, leagueUrl} from '../_config/utils/league-links.js';
 
-// Both leagues run on the same stats platform (DigitalShift), so only the
-// host differs. Keyed by league_short in seasons.csv. calendarClientId is the
-// league's key for the platform's iCal feed (from "More → Subscribe" on any
-// team schedule); leagues without one simply get no calendarUrl.
-const LEAGUES = {
-  'ATT MHSHL': {statsBase: 'https://www.atthighschoolhockeyleague.com/stats#'},
-  TSHL: {
-    statsBase: 'https://www.texasscholastichockeyleague.com/stats#',
-    calendarClientId: '8cee69b5-5180-4f28-9878-f5eb8cad8742'
+const num = v => (v === undefined || v === '' ? null : Number(v));
+
+// Final regular-season standings (sources/standings.csv) and every game
+// (sources/games.csv), both pulled from the league archive by
+// scripts/import-archive.py. Keyed "season|team".
+const loadStandings = () => {
+  const out = {};
+  for (const r of parseCSV(readFileSync('./sources/standings.csv', 'latin1'))) {
+    const wins = num(r.reg_wins) + num(r.ot_wins) + num(r.so_wins);
+    out[`${r.season}|${r.team}`] = {
+      teamName: r.team_name,
+      division: orNull(r.division),
+      rank: num(r.rank),
+      teams: num(r.teams),
+      gp: num(r.gp),
+      wins,
+      losses: num(r.losses),
+      otLosses: num(r.ot_losses),
+      points: num(r.points),
+      goalsFor: num(r.goals_for),
+      goalsAgainst: num(r.goals_against),
+      // "8-7-1" (W-L-OTL), the way the league reports it
+      record: `${wins}-${num(r.losses)}${num(r.ot_losses) ? `-${num(r.ot_losses)}` : ''}`
+    };
   }
+  return out;
 };
 
-const ICAL_BASE = 'https://web.api.digitalshift.ca/partials/stats/schedule/ical';
+const GAME_TYPES = {regular: 'Regular season', playoffs: 'Playoffs', other: 'Tournament'};
+
+const loadGames = (seasonLeague) => {
+  const out = {};
+  for (const g of parseCSV(readFileSync('./sources/games.csv', 'latin1'))) {
+    const [leagueShort, leagueId] = seasonLeague[g.season] ?? [];
+    const ot = g.overtime?.toLowerCase() === 'true';
+    const so = g.shootout?.toLowerCase() === 'true';
+    (out[`${g.season}|${g.team}`] ??= []).push({
+      id: g.league_game_id,
+      date: g.date,
+      time: orNull(g.time),
+      gameType: g.game_type,
+      gameTypeLabel: GAME_TYPES[g.game_type] ?? g.game_type,
+      home: g.home_away === 'home',
+      // Archive names carry a division suffix ("Allen-VS", "McKinney-VAR-Gray");
+      // drop it for display but keep a trailing team color/number.
+      opponent: g.opponent.replace(/-[A-Z]{1,4}\d?(?:-([A-Za-z0-9]+))?$/, (m, extra) => (extra ? ` ${extra}` : '')),
+      opponentFull: g.opponent,
+      goalsFor: num(g.goals_for),
+      goalsAgainst: num(g.goals_against),
+      result: orNull(g.result),
+      overtime: ot && !so,
+      shootout: so,
+      status: orNull(g.status),
+      facility: orNull(g.facility),
+      url: leagueUrl(leagueShort, leagueId, `game/${g.league_game_id}`)
+    });
+  }
+  return out;
+};
 
 const teamLinks = (leagueShort, leagueId, teamId) => {
   const league = LEAGUES[leagueShort];
@@ -50,6 +97,25 @@ const teamLinks = (leagueShort, leagueId, teamId) => {
 
 export default function () {
   const records = parseCSV(readFileSync('./sources/seasons.csv', 'latin1'));
+  const standings = loadStandings();
+  const games = loadGames(Object.fromEntries(records.map(s => [s.id, [s.league_short, orNull(s.league_id)]])));
+  const team = (s, slug, teamId) => {
+    const links = teamLinks(s.league_short, orNull(s.league_id), teamId);
+    if (!links) return null;
+    const teamGames = (games[`${s.id}|${slug}`] ?? []).sort((a, b) => (a.date + a.time).localeCompare(b.date + b.time));
+    // Events without league standings (City Championships) get a W-L(-T)
+    // record counted from their games instead; forfeits aren't counted.
+    const count = r => teamGames.filter(g => g.result === r).length;
+    const gameRecord = teamGames.some(g => g.result)
+      ? `${count('W')}-${count('L')}${count('T') ? `-${count('T')}` : ''}`
+      : null;
+    return {
+      ...links,
+      standing: standings[`${s.id}|${slug}`] ?? null,
+      gameRecord,
+      games: teamGames
+    };
+  };
   return records.map(s => ({
     id: s.id,
     name: s.name,
@@ -73,7 +139,16 @@ export default function () {
       jvDivision: orNull(s.jv_division) || orNull(s.division),
       hasOwnJvDivision: Boolean(orNull(s.jv_division))
     },
-    varsity: teamLinks(s.league_short, orNull(s.league_id), orNull(s.varsity_team_id)),
-    juniorVarsity: teamLinks(s.league_short, orNull(s.league_id), orNull(s.jv_team_id))
+    // The league's own id for this season; links to league-wide standings
+    // and scores for it (the team links above are per team).
+    leagueSeasonId: orNull(s.league_season_id),
+    standingsUrl: s.league_season_id
+      ? leagueUrl(s.league_short, orNull(s.league_id), `standings?season_id=${s.league_season_id}`)
+      : null,
+    leagueScoresUrl: s.league_season_id
+      ? leagueUrl(s.league_short, orNull(s.league_id), `scores?season_id=${s.league_season_id}`)
+      : null,
+    varsity: team(s, 'varsity', orNull(s.varsity_team_id)),
+    juniorVarsity: team(s, 'junior-varsity', orNull(s.jv_team_id))
   }));
 }

@@ -10,6 +10,21 @@
 
 import {readFileSync} from 'node:fs';
 import {parseCSV, slugify, orNull, imagePath} from '../_config/utils/parse-csv.js';
+import {leagueUrl} from '../_config/utils/league-links.js';
+
+const num = v => (v === undefined || v === '' ? null : Number(v));
+
+// sources/stats.csv: one line per player / season / team / game type
+// (regular, playoffs, other), from the league archive. Goalies carry w..mp.
+const statLine = r => ({
+  gp: num(r.gp), g: num(r.g), a: num(r.a), pts: num(r.pts), pim: num(r.pim),
+  ppg: num(r.ppg), shg: num(r.shg), gwg: num(r.gwg),
+  ...(r.sa !== '' ? {
+    goalie: true, w: num(r.w), l: num(r.l), t: num(r.t), otl: num(r.otl),
+    sa: num(r.sa), ga: num(r.ga), sv: num(r.sv), so: num(r.so), mp: num(r.mp),
+    svPct: num(r.sa) ? num(r.sv) / num(r.sa) : null
+  } : {})
+});
 
 export default function () {
   const seasonRecords = parseCSV(readFileSync('./sources/seasons.csv', 'latin1'));
@@ -20,6 +35,20 @@ export default function () {
 
   const playerRecords = parseCSV(readFileSync('./sources/players.csv', 'latin1'));
   const rosterRecords = parseCSV(readFileSync('./sources/roster.csv', 'latin1'));
+  const teamStatsUrl = (seasonId, team) => {
+    const s = seasonRecords.find(x => x.id === seasonId);
+    const teamId = s && orNull(team === 'varsity' ? s.varsity_team_id : s.jv_team_id);
+    return teamId ? leagueUrl(s.league_short, orNull(s.league_id), `team/${teamId}/stats`) : null;
+  };
+  const stats = {};
+  for (const r of parseCSV(readFileSync('./sources/stats.csv', 'latin1'))) {
+    const key = `${r.player_id}|${r.season}|${r.team}`;
+    const line = statLine(r);
+    const bucket = (stats[key] ??= {});
+    // A goalie's skater line (points) and goalie line share a key; merge them.
+    const prev = bucket[r.game_type] ?? {};
+    bucket[r.game_type] = {...prev, ...Object.fromEntries(Object.entries(line).filter(([, v]) => v !== null))};
+  }
 
   return playerRecords.map(p => {
     const seasons = rosterRecords
@@ -35,8 +64,15 @@ export default function () {
         // carries a value when it differs from the player's usual one, so
         // fall back to the players.csv identity fields when blank.
         position: orNull(r.position) ?? orNull(p.position),
-        school: orNull(r.school) ?? orNull(p.school)
+        school: orNull(r.school) ?? orNull(p.school),
+        // {regular, playoffs, other} stat lines for this season/team, if any
+        stats: stats[`${p.id}|${r.season}|${r.team}`] ?? null,
+        // The league's team stats page for this season
+        teamStatsUrl: teamStatsUrl(r.season, r.team)
       }));
+
+    // HockeyShift gives a player a new person id most seasons; keep them all.
+    const leaguePlayerIds = (p.league_player_ids || '').split(';').filter(Boolean);
 
     const currentEntry = seasons.find(s => s.season === activeSeasonId) ?? null;
     const lastEntry = seasons.at(-1) ?? null;
@@ -85,7 +121,12 @@ export default function () {
       team: currentEntry?.team ?? lastEntry?.team ?? null,
       number: currentEntry?.number ?? lastEntry?.number ?? null,
       captain: currentEntry?.captain ?? null, // current season captain designation
-      seasons
+      seasons,
+      leaguePlayerIds,
+      // Newest archive profile (ATT MHSHL); older ids stay in leaguePlayerIds.
+      leagueProfileUrl: leaguePlayerIds.length
+        ? leagueUrl('ATT MHSHL', '31', `player/${leaguePlayerIds.at(-1)}`)
+        : null
     };
   }).filter(p => p.listed);
 }
