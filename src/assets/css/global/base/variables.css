@@ -57,8 +57,9 @@
     --color-text: var(--color-gray-100);
     --color-bg: var(--color-gray-800);
 
-    /* Lighter maroon steps so the brand reads on a dark background. */
-    --color-primary: var(--color-maroon-300);
+    /* Silver accent: the site's maroon is too dark to read on the dark
+       background, and a light maroon turns pink. */
+    --color-primary: var(--color-accent);
     --color-secondary: var(--color-maroon-500);
     --color-tertiary: var(--color-accent-subdued);
 
@@ -71,7 +72,7 @@
   --color-text: var(--color-gray-100);
   --color-bg: var(--color-gray-800);
 
-  --color-primary: var(--color-maroon-300);
+  --color-primary: var(--color-accent);
   --color-secondary: var(--color-maroon-500);
   --color-tertiary: var(--color-accent-subdued);
 
