@@ -164,7 +164,7 @@ When the new hockey logo arrives:
   right half (the name sits on the left). Mockups: the "Player photo hero"
   section of the design canvas.
 - `players.csv` `bio` shows an About card; socials (instagram, twitter,
-  facebook, linkedin, website) show only when `show_socials` is TRUE.
+  facebook, linkedin, youtube, website) show only when `show_socials` is TRUE.
 - More profile columns in `players.csv` (added 2027-01-01): `interests`
   and `honors` (lists separated by semicolons; "Off the ice" tags and an
   Honors card in the aside), `plano_means` (pull-quote under the career
@@ -175,7 +175,8 @@ When the new hockey logo arrives:
 - Profile update form: every player page links to
   `/players/<slug>/update/` (`players/update-form.njk`, paginated over
   `players`), prefilled with what's on the page (grad year, position,
-  shoots, school, pronunciation, then the profile fields), sent by Web3Forms to the
+  shoots, school, pronunciation, the profile fields, socials incl. Facebook
+  and YouTube, Elite Prospects and GRAET), sent by Web3Forms to the
   president like the other forms, thanks page `/players/update/thanks/`.
   Socials are prefilled only when `show_socials` is on. Photo uploads need
   Web3Forms Pro ($149/yr); for now (user, 2027-01-01) the form and thanks

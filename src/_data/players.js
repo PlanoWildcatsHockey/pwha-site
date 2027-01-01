@@ -295,6 +295,7 @@ export default function () {
             ['X', p.twitter && `https://x.com/${p.twitter.replace(/^@/, '')}`],
             ['Facebook', orNull(p.facebook)],
             ['LinkedIn', orNull(p.linkedin)],
+            ['YouTube', orNull(p.youtube)],
             ['Website', orNull(p.website)]
           ].filter(([, url]) => url).map(([label, url]) => ({label, url}))
         : [],

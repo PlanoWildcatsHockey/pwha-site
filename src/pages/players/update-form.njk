@@ -18,9 +18,11 @@ eleventyComputed:
   what's on the page now. Socials are prefilled only when the player already
   shows them, so hidden handles never land in the page source. Photos need
   Web3Forms Pro, so for now the thanks page asks for them by email.
-  Answers go into sources/players.csv: bio, nickname, plano_means, memories,
-  honors and interests (lists separated by semicolons), college columns,
-  socials and show_socials.
+  Answers go into sources/players.csv: grad_year, position, shoots, school,
+  pronunciation, bio, nickname, plano_means, memories, honors and interests
+  (lists separated by semicolons), college columns, socials (instagram,
+  twitter, linkedin, facebook, youtube) and show_socials, eliteprospects and
+  graet. Hockey profiles always show, so they aren't behind show_socials.
 #}
 {% set isPast = player.status != "current" %}
 <div data-pagefind-ignore="all">
@@ -157,10 +159,30 @@ eleventyComputed:
       <label for="pu-linkedin">LinkedIn link</label>
       <input type="url" id="pu-linkedin" name="linkedin" value="{% for link in player.socials %}{% if link.label == 'LinkedIn' %}{{ link.url }}{% endif %}{% endfor %}" placeholder="https://www.linkedin.com/in/…" autocomplete="off">
     </div>
+    <div class="contact-form__field">
+      <label for="pu-facebook">Facebook link</label>
+      <input type="url" id="pu-facebook" name="facebook" value="{% for link in player.socials %}{% if link.label == 'Facebook' %}{{ link.url }}{% endif %}{% endfor %}" placeholder="https://www.facebook.com/…" autocomplete="off">
+    </div>
+    <div class="contact-form__field">
+      <label for="pu-youtube">YouTube channel link</label>
+      <input type="url" id="pu-youtube" name="youtube" value="{% for link in player.socials %}{% if link.label == 'YouTube' %}{{ link.url }}{% endif %}{% endfor %}" placeholder="https://www.youtube.com/@…" autocomplete="off">
+    </div>
     <label class="contact-form__agree">
       <input type="checkbox" name="show_social_links" value="Yes"{% if player.socials.length %} checked{% endif %}>
       <span>Show these links on {{ player.firstName }}’s page.</span>
     </label>
+  </fieldset>
+
+  <fieldset class="flow">
+    <legend>Hockey profiles</legend>
+    <div class="contact-form__field">
+      <label for="pu-ep">Elite Prospects link</label>
+      <input type="url" id="pu-ep" name="elite_prospects" value="{% for link in player.hockeyProfiles %}{% if link.label == 'Elite Prospects' %}{{ link.url }}{% endif %}{% endfor %}" placeholder="https://www.eliteprospects.com/player/…" autocomplete="off">
+    </div>
+    <div class="contact-form__field">
+      <label for="pu-graet">GRAET link</label>
+      <input type="url" id="pu-graet" name="graet" value="{% for link in player.hockeyProfiles %}{% if link.label == 'GRAET' %}{{ link.url }}{% endif %}{% endfor %}" placeholder="https://graet.com/…" autocomplete="off">
+    </div>
   </fieldset>
 
   <div class="contact-form__field">
