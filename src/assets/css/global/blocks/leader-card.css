@@ -1,0 +1,116 @@
+/* All-time leader boards (history/leaders): one card per stat, the leader
+   up top in big numbers, then places 2-10 in a compact list. */
+
+.leader-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 18rem), 1fr));
+  gap: var(--space-m);
+}
+
+.leader-card {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-s);
+  padding: var(--space-m);
+  background: var(--color-bg);
+  border: 1px solid var(--color-bg-accent-2);
+  border-block-start: var(--space-2xs) solid var(--color-primary);
+}
+
+.leader-card__head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: var(--space-3xs) var(--space-s);
+}
+
+.leader-card__title {
+  font-family: var(--font-condensed);
+  font-style: normal;
+  font-weight: var(--font-bold);
+  font-size: var(--size-step-0);
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+.leader-card__note,
+.leader-card__meta {
+  font-size: var(--size-step-min-2);
+  color: var(--color-text-accent);
+}
+
+.leader-card__top {
+  display: flex;
+  align-items: center;
+  gap: var(--space-s);
+  padding-block-end: var(--space-s);
+  border-block-end: 2px solid var(--color-text);
+}
+
+.leader-card__value {
+  font-family: var(--font-condensed);
+  font-style: italic;
+  font-weight: var(--font-extra-bold);
+  font-size: var(--size-step-4);
+  line-height: 0.9;
+  color: var(--color-primary);
+}
+
+.leader-card__who {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3xs);
+  font-weight: var(--font-bold);
+  font-size: var(--size-step-0);
+  line-height: 1.2;
+}
+
+.leader-card__list {
+  display: flex;
+  flex-direction: column;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.leader-card__list li {
+  display: grid;
+  grid-template-columns: 2ch 1fr auto;
+  align-items: baseline;
+  gap: var(--space-xs);
+  padding-block: var(--space-2xs);
+  border-block-end: 1px solid var(--color-bg-accent);
+  font-size: var(--size-step-min-1);
+}
+
+.leader-card__list li:last-child {
+  border-block-end: 0;
+}
+
+.leader-card__rank {
+  font-family: var(--font-condensed);
+  font-weight: var(--font-bold);
+  color: var(--color-text-accent);
+  text-align: end;
+}
+
+.leader-card__name {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0 var(--space-xs);
+  min-inline-size: 0;
+}
+
+.leader-card__num {
+  font-family: var(--font-condensed);
+  font-weight: var(--font-bold);
+  font-size: var(--size-step-0);
+  font-variant-numeric: tabular-nums;
+}
+
+.leader-card__more .leader-card__name {
+  font-style: italic;
+  color: var(--color-text-accent);
+}

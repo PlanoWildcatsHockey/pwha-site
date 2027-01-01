@@ -1,0 +1,93 @@
+---
+title: Championships
+permalink: /history/championships/index.html
+description: Every Plano Wildcats hockey championship and first-place finish on record.
+layout: base
+---
+
+{#
+  Titles come from seasons.csv `finish` / `jv_finish` ("Champions");
+  first-place finishes from the league standings (leveling events left
+  out). See the `championships` filter (src/_config/filters/records.js).
+#}
+{% set champs = seasons | championships %}
+
+<section class="page-hero" aria-labelledby="page-title">
+  <div class="wrapper">
+    <div class="page-hero__inner">
+      <div class="page-hero__text">
+        <p class="page-hero__kicker">Plano Wildcats history</p>
+        <div class="page-hero__heading">
+          <h1 id="page-title" class="page-hero__title">Championships</h1>
+        </div>
+        <p class="page-hero__meta">Every title and first-place finish on record, from the inaugural 1997 team through the league archives.</p>
+        <ul class="page-hero__pills" role="list">
+          <li class="page-hero__pill" data-variant="silver">{{ champs.titles.length }} {{ "championship" if champs.titles.length == 1 else "championships" }}</li>
+          <li class="page-hero__pill">{{ champs.firsts.length }} first-place {{ "finish" if champs.firsts.length == 1 else "finishes" }}</li>
+          <li class="page-hero__pill"><a href="/history/leaders/">All-time leaders</a></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="wrapper">
+  <div class="flow region" style="--flow-space: var(--space-xl); --region-space-top: var(--space-l)">
+
+    <section class="flow" style="--flow-space: var(--space-l)" aria-labelledby="titles-heading">
+      <div class="section-head">
+        <h2 id="titles-heading">Champions</h2>
+        <span class="section-head__note">Newest first</span>
+      </div>
+      <ul class="banner-list" role="list">
+        {% for t in champs.titles %}
+          <li>
+            <a class="banner no-indicator" href="/history/seasons/{{ t.season.id }}/">
+              <span class="banner__finish">{{ t.finish }}</span>
+              <span class="banner__year">{{ t.year }}</span>
+              <span class="banner__team">{{ t.team }}</span>
+              <span class="banner__event">{{ t.event }}</span>
+              {% if t.division %}<span class="banner__meta">{{ t.division }}</span>{% endif %}
+              {% if t.record %}<span class="banner__meta">{{ t.record }}</span>{% endif %}
+            </a>
+          </li>
+        {% endfor %}
+      </ul>
+    </section>
+
+    {% if champs.firsts.length %}
+      <section class="flow" style="--flow-space: var(--space-m)" aria-labelledby="firsts-heading">
+        <div class="section-head">
+          <h2 id="firsts-heading">First place</h2>
+          <span class="section-head__note">Finished first in the league standings</span>
+        </div>
+        <div class="stats-table-wrap">
+          <table class="stats-table" aria-label="First-place finishes">
+            <thead>
+              <tr>
+                <th scope="col">Season</th>
+                <th scope="col">Team</th>
+                <th scope="col" class="stats-table__wide">Division</th>
+                <th scope="col" class="stats-table__n">Record</th>
+                <th scope="col" class="stats-table__n">Finish</th>
+              </tr>
+            </thead>
+            <tbody>
+              {% for t in champs.firsts %}
+                <tr>
+                  <th scope="row"><a href="/history/seasons/{{ t.season.id }}/">{{ t.season.name }}</a></th>
+                  <td>{{ t.team }}{% if t.finish %} <span class="game-tag">{{ t.finish }}</span>{% endif %}</td>
+                  <td class="stats-table__wide">{{ t.division or "—" }}</td>
+                  <td class="stats-table__n stats-table__key">{{ t.record or "—" }}</td>
+                  <td class="stats-table__n">1st of {{ t.teams }}</td>
+                </tr>
+              {% endfor %}
+            </tbody>
+          </table>
+        </div>
+      </section>
+    {% endif %}
+
+    <p class="section-subhead__note">Results before the 2014-15 season aren't in the league archives yet. Know of a title we're missing? <a href="/contact/">Let us know</a>.</p>
+  </div>
+</div>

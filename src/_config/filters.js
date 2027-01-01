@@ -2,6 +2,7 @@ import {toISOString, formatDate} from './filters/dates.js';
 import {ordinal, savePct, clock} from './filters/numbers.js';
 import {storiesForSeason, storiesForPlayer} from './filters/stories.js';
 import {teamSheet, seasonStaff, seasonNeighbors} from './filters/season-page.js';
+import {championships, careerLeaders, seasonLeaders} from './filters/records.js';
 import {markdownFormat} from './filters/markdown-format.js';
 import {shuffleArray} from './filters/sort-random.js';
 import {sortAlphabetically} from './filters/sort-alphabetic.js';
@@ -21,6 +22,9 @@ export default {
   teamSheet,
   seasonStaff,
   seasonNeighbors,
+  championships,
+  careerLeaders,
+  seasonLeaders,
   markdownFormat,
   splitlines,
   striptags,

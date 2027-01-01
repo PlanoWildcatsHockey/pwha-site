@@ -176,6 +176,23 @@ When the new hockey logo arrives:
 - The importer marks a player G only when goalie appearances outnumber
   skater appearances (skaters who filled in once or twice stay F/D/P).
 
+## Championships and all-time leaders
+
+- `/history/championships/` (`history/championships.njk`): title banners
+  from seasons.csv `finish` / `jv_finish` containing "Champ", plus a table
+  of first-place league finishes (standings rank 1, leveling events left
+  out). To add a title, fill in that season's finish column. The City
+  Championships are the ATT MHSHL season's playoffs, so a City title goes
+  on the `*-city-championships` season only, never on the regular season
+  too (user, 2027-01-01).
+- `/history/leaders/` (`history/leaders.njk`): top 10 boards for career
+  stats (every game on record) and single seasons (league seasons only).
+  SV% needs 20 career games or 8 in a season. No GAA: period lengths
+  vary. Ties share a place; a tie that would push a list past 12 folds
+  into one "N players tied" row.
+- Filters: `championships`, `careerLeaders`, `seasonLeaders` in
+  `src/_config/filters/records.js`. Blocks: `banner`, `leader-card`.
+
 ## Site header, footer and homepage hero
 
 - Header "A" from the design canvas ("Site navigation" section): the crest
