@@ -66,6 +66,7 @@
 }
 
 .page-hero__text {
+  container-type: inline-size;
   flex: 999 1 30rem;
   min-inline-size: 0;
   display: flex;
@@ -83,6 +84,11 @@
 }
 
 .page-hero__heading {
+  /* Title size: the usual step-6, or smaller when the longest word (plus
+     the jersey number) wouldn't fit one line of this column. --fit-em is
+     that word's width in ems, from the heroFit filter. */
+  font-size: var(--size-step-6);
+  font-size: min(var(--size-step-6), calc(100cqi / var(--fit-em, 6)));
   display: flex;
   align-items: flex-end;
   gap: var(--space-s-m);
@@ -92,14 +98,14 @@
   font-family: var(--font-condensed);
   font-style: italic;
   font-weight: var(--font-extra-bold);
-  font-size: var(--size-step-6);
+  font-size: 1em;
   line-height: 0.8;
   color: var(--color-tertiary);
 }
 
 .page-hero__title {
-  font-size: var(--size-step-6);
-  /* Long single words (CHAMPIONSHIPS) hyphenate rather than run off a phone. */
+  font-size: 1em;
+  /* Last resort only: the heading's size already fits the longest word. */
   min-inline-size: 0;
   overflow-wrap: anywhere;
   hyphens: auto;
