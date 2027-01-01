@@ -230,9 +230,9 @@ export default function () {
     return {
       id: parseInt(p.id),
       slug,
-      firstName: p.first_name,
-      lastName: p.last_name,
-      name: `${p.first_name} ${p.last_name}`,
+      firstName: p.first_name.trim(),
+      lastName: p.last_name.trim(),
+      name: `${p.first_name.trim()} ${p.last_name.trim()}`,
       // Phonetic respelling, stressed syllable in caps: "roo-GAR-mee"
       pronunciation: orNull(p.pronunciation),
       // Team nickname, e.g. "No Mercy" (Hudson Mun); handy for recaps.
