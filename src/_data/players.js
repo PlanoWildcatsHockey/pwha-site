@@ -78,6 +78,8 @@ const careerTotals = seasons => {
   return {
     ...career,
     seasons: withStats.length,
+    // Leagues with stats on record, oldest first ("ATT MHSHL", "TSHL")
+    leagues: [...new Set(withStats.map(s => s.league).filter(Boolean))],
     first: withStats[0].seasonName,
     last: withStats.at(-1).seasonName
   };
@@ -110,6 +112,7 @@ export default function () {
         seasonName: seasonMap[r.season]?.name ?? r.season,
         sortOrder: seasonMap[r.season]?.sortOrder ?? 0,
         team: r.team,
+        league: seasonRecords.find(x => x.id === r.season)?.league_short || null,
         // "Varsity", or "JV" / "Scholastic" depending on that season's league
         teamLabel: r.team === 'varsity'
           ? 'Varsity'

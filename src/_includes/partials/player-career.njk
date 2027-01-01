@@ -36,7 +36,7 @@
       {% if (k.playoffs.gp or k.tournament.gp) and k.league.gp %}
         {{ k.league.gp }} league{% if k.playoffs.gp %}, {{ k.playoffs.gp }} playoff{% endif %}{% if k.tournament.gp %}, {{ k.tournament.gp }} tournament{% endif %} games.
       {% endif %}
-      From ATT MHSHL and TSHL game records.
+      {% if c.leagues.length %}From {{ c.leagues | join(" and ") }} game records.{% endif %}
     </p>
   </section>
 {% endif %}
