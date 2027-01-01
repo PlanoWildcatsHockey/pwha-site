@@ -40,7 +40,8 @@
   --color-bg: var(--color-gray-100);
 
   /* Plano Wildcats brand: maroon-800 ≈ logo brand maroon (#641529), with
-     maroon-500 as a lighter sibling and the gold accent for highlights. */
+     maroon-500 as a lighter sibling and the silver accent for highlights
+     (school colors: maroon and white, with silver-gray as the accent). */
   --color-primary: var(--color-maroon-800);
   --color-secondary: var(--color-maroon-500);
   --color-tertiary: var(--color-accent);

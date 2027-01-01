@@ -1,6 +1,6 @@
 /* Rink band — a full-bleed dark band dressed in hockey rink markings:
    an angled bottom edge (a skate cutting into the ice), the center red
-   line in club maroon, and a faint gold faceoff circle. The markings are
+   line in club maroon, and a faint silver faceoff circle. The markings are
    decoration only; content sits above them. Used on the home stat bar. */
 
 .rink-band {
@@ -28,7 +28,7 @@
   transform: skewX(-6deg);
 }
 
-/* Gold stripe running parallel to the angled edge, like a blue line in
+/* Silver stripe running parallel to the angled edge, like a blue line in
    club colors. --gap is its distance above the edge. */
 .rink-band::after {
   --gap: calc(var(--rink-angle) / 2);

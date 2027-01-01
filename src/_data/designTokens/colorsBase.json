@@ -1,6 +1,6 @@
 {
   "title": "Colors",
-  "description": "Hex color codes that can be shared, cross-platform. They can be converted at point of usage, such as HSL for web or CMYK for print. Neutrals and vibrant colors are converted to 9-step OKLCH palettes; light_dark colors get a primary + Subdued variant. Brand maroon (#641529) sourced from logos/planohockeylogo2026.pdf. Run `npm run colors` after editing to regenerate colors.json.",
+  "description": "Hex color codes that can be shared, cross-platform. They can be converted at point of usage, such as HSL for web or CMYK for print. Neutrals and vibrant colors are converted to 9-step OKLCH palettes; light_dark colors get a primary + Subdued variant. Brand maroon (#641529) sourced from logos/planohockeylogo2026.pdf. Accent is the school's silver-gray (#c4c4c4), matched to the 2026 Plano Senior logo update (maroon #5d3837, dark maroon #3f171f, silver #c4c4c4, white). Run `npm run colors` after editing to regenerate colors.json.",
   "shades_neutral": [
     {
       "name": "Gray",
@@ -16,7 +16,7 @@
   "light_dark": [
     {
       "name": "Accent",
-      "value": "#c9a96a"
+      "value": "#c4c4c4"
     }
   ],
   "standalone": []

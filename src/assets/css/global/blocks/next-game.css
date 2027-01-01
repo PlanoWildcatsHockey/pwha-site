@@ -172,7 +172,7 @@
   display: none;
 }
 
-/* ── Game day: solid maroon, gold trim ── */
+/* ── Game day: solid maroon, silver trim ── */
 
 .next-game[data-gameday] {
   --next-game-accent: var(--color-tertiary);

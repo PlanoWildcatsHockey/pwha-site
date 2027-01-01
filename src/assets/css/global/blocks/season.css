@@ -30,7 +30,7 @@
 }
 
 /* Season/JV finish badge next to a roster section heading — neutral by
-   default, gold for Champions so it reads as the standout result. */
+   default, silver for Champions so it reads as the standout result. */
 .finish-badge {
   display: inline-block;
   font-size: var(--size-step-min-2);
