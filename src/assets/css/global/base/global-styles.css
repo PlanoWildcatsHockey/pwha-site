@@ -38,13 +38,13 @@ h3 {
   letter-spacing: var(--tracking-s);
 }
 
-/* Sticky site header with primary bottom border */
+/* Sticky site header with a thick maroon rule under it */
 body > header {
   position: sticky;
   top: 0;
   z-index: 10;
   background-color: var(--color-bg);
-  border-block-end: 2px solid var(--color-primary);
+  border-block-end: var(--space-2xs) solid var(--color-primary);
 }
 
 h1 {

@@ -173,6 +173,27 @@ When the new hockey logo arrives:
 - The importer marks a player G only when goalie appearances outnumber
   skater appearances (skaters who filled in once or twice stay F/D/P).
 
+## Site header, footer and homepage hero
+
+- Header "A" from the design canvas ("Site navigation" section): the crest
+  alone (no wordmark; its alt text names the link), then Eleventy
+  Excellent's main nav. Don't replace that nav with a custom one; its
+  scripts (`nav-drawer.js`, `nav-sub.js`) handle the phone drawer,
+  dropdown buttons and Escape. Links live in `navigation.js` `top`: News,
+  Schedule, Teams/History/About dropdowns (`submenu`), Search
+  (`variant: 'icon'`) and Join (`variant: 'button'`). `meta.js`
+  `subMenu: true`. The drawer takes over below `viewports.navigation`
+  (900 px). Without JavaScript only the plain links show; the footer
+  carries every page.
+- Footer: dark maroon with the silver stripe on top, crest and club line,
+  sitemap columns from `navigation.js` `footer`, social icons and the
+  theme switch. It's dark in both themes.
+- Homepage hero: "Thirty Years. One Original." and the h1 stay; the lead is
+  "We are Plano Wildcats Hockey." Background photos rotate one per visit
+  (next one on each reload, kept in localStorage) from
+  `src/_data/homeHero.js`: up to four, missing files skipped, `focus`
+  aims the crop.
+
 ## Gotchas
 
 - `sources/*.csv` are CRLF + latin1. Edit bytes carefully and keep column

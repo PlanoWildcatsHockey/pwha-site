@@ -10,7 +10,6 @@
           <button
             data-submenu-toggle
             aria-expanded="false"
-            aria-labelledby="mainnav-{{ loop.index }}"
             aria-controls="mainnav-{{ loop.index }}-sub"
           >
             {{ item.text }} {% svg "misc/chev-down" %}
@@ -18,30 +17,25 @@
           <ul class="nav-sublist | cluster" id="mainnav-{{ loop.index }}-sub">
             {% for subitem in item.submenu %}
               <li>
-                <a
-                  href="{{ subitem.url }}"
-                  {{
-                    helpers.getLinkActiveState(subitem.url, page.url)
-                    | safe
-                  }}
-                  >{{ subitem.text }}</a
-                >
+                <a href="{{ subitem.url }}" {{ helpers.getLinkActiveState(subitem.url, page.url) | safe }}>{{ subitem.text }}</a>
               </li>
             {% endfor %}
           </ul>
         </li>
+      {% elif item.variant == "icon" %}
+        <li class="mainnav__search">
+          <a href="{{ item.url }}" {{ helpers.getLinkActiveState(item.url, page.url) | safe }}>
+            <svg width="1em" height="1em" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7" /><path d="m20 20-3.5-3.5" /></svg>
+            <span class="mainnav__search-label">{{ item.text }}</span>
+          </a>
+        </li>
+      {% elif item.variant == "button" %}
+        <li class="mainnav__join">
+          <a href="{{ item.url }}" {{ helpers.getLinkActiveState(item.url, page.url) | safe }}>{{ item.text }}</a>
+        </li>
       {% else %}
         <li>
-          <a
-            href="{{ item.url }}"
-            {{
-              helpers.getLinkActiveState(item.url,
-              page.url)
-              |
-              safe
-            }}
-            >{{ item.text }}</a
-          >
+          <a href="{{ item.url }}" {{ helpers.getLinkActiveState(item.url, page.url) | safe }}>{{ item.text }}</a>
         </li>
       {% endif %}
     {% endfor %}

@@ -1,73 +1,184 @@
-/* Rink boards along the top: a maroon kick plate with a silver cap line. */
+/* Site footer: dark maroon, opening with the silver blue-line stripe the
+   player and season headers end with. Crest, club line and Support button
+   on the left; sitemap columns (navigation.js `footer`) on the right; a
+   bottom bar with the legal line, social icons and the theme switch.
+   The footer is always dark, so colors here are fixed rather than taken
+   from the light/dark theme. */
+
 .site-footer {
-  border-block-start: var(--space-xs) solid var(--color-primary-surface);
-  box-shadow: inset 0 var(--space-3xs) 0 var(--color-tertiary);
+  --footer-line: color-mix(in oklab, var(--color-light) 14%, transparent);
+  margin-block-start: var(--space-l-xl);
+  padding-block: var(--space-xl) var(--space-l);
+  background: var(--color-maroon-900);
+  color: var(--color-light);
+  border-block-start: var(--space-xs) solid transparent;
+  border-image: linear-gradient(90deg, var(--color-tertiary) 0 72%, var(--color-primary-surface) 72% 100%) 1;
 }
 
-/* increase tab size */
-.site-footer a:not(.creator a) {
-  padding: var(--space-xs);
-}
-.site-footer .creator a:hover {
-  color: transparent;
-  background-image: var(--gradient-rainbow);
-  background-size: 100%;
-  background-repeat: repeat;
-  background-clip: text;
+.site-footer a {
+  color: var(--color-light);
 }
 
-.site-footer .creator a:hover svg {
-  color: var(--color-primary);
+.site-footer__top {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-xl) var(--space-2xl);
+  align-items: flex-start;
 }
 
-/* Top footer row — nav columns with the crest bookending them on the
-   far right, GitHub footer-style. auto-fit (not auto-fill) so empty
-   tracks collapse instead of leaving gaps before the crest. */
-.footer-grid {
-  align-items: start;
+.site-footer__brand {
+  flex: 1 1 16rem;
+}
+
+.site-footer__brand img {
+  inline-size: 7.5rem;
+  block-size: auto;
+}
+
+.site-footer__tagline {
+  font-family: var(--font-display);
+  font-style: italic;
+  font-weight: var(--font-extra-bold);
+  font-size: var(--size-step-2);
+  line-height: 1;
+  letter-spacing: var(--tracking-s);
+  text-transform: uppercase;
+}
+
+.site-footer .site-footer__cta {
+  display: inline-flex;
+  align-items: center;
+  min-block-size: 2.75rem;
+  padding: 0 var(--space-s-m);
+  background: var(--color-tertiary);
+  color: var(--color-maroon-900);
+  font-family: var(--font-condensed);
+  font-weight: var(--font-extra-bold);
+  font-size: var(--size-step-min-1);
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  text-decoration: none;
+  box-shadow: var(--space-2xs) var(--space-2xs) 0 var(--color-primary-surface);
+}
+
+.site-footer .site-footer__cta:hover {
+  box-shadow: var(--space-xs) var(--space-xs) 0 var(--color-primary-surface);
+}
+
+.site-footer__columns {
+  flex: 2 1 32rem;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 10rem), 1fr));
+  gap: var(--space-l);
 }
 
 .footer-nav-heading {
-  margin: 0;
-  font-size: var(--size-step-min-1);
-  text-transform: uppercase;
-  letter-spacing: 0.08em;
+  margin: 0 0 var(--space-2xs);
+  font-family: var(--font-condensed);
   font-weight: var(--font-bold);
-  color: var(--color-text-accent);
+  font-size: var(--size-step-min-1);
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--color-tertiary);
 }
 
-.footer-nav-link {
+.site-footer .footer-nav-link {
   display: block;
-  padding: 0;
-  color: var(--color-text);
+  padding-block: var(--space-3xs);
+  font-size: var(--size-step-min-1);
+  text-decoration: none;
 }
 
-.footer-nav-link:hover {
-  color: var(--color-primary);
+.site-footer .footer-nav-link:is(:hover, :focus-visible, [aria-current='page']) {
+  text-decoration: underline;
+  text-decoration-color: var(--color-tertiary);
 }
 
-.footer-crest {
+/* Bottom bar */
+.site-footer__bottom {
   display: flex;
-  justify-content: flex-end;
+  flex-wrap: wrap;
+  gap: var(--space-m) var(--space-xl);
+  align-items: center;
+  justify-content: space-between;
+  padding-block-start: var(--space-m);
+  border-block-start: 1px solid var(--footer-line);
 }
 
-.footer-crest img {
-  inline-size: 100%;
-  max-inline-size: 8rem;
-}
-
-/* Bottom bar — legal/copyright vs. platforms + theme switch.
-   No max-inline-size: it gets its own full-width row so it only
-   wraps if the viewport itself is too narrow, not from crowding. */
 .footer-legal {
-  color: var(--color-text-accent);
+  max-inline-size: 60ch;
+  font-size: var(--size-step-min-2);
+  line-height: 1.6;
+  color: var(--color-tertiary);
 }
 
-.footer-legal a {
-  padding: 0;
-  color: var(--color-text-accent);
+.site-footer .footer-legal a {
+  color: var(--color-tertiary);
 }
 
-.footer-legal a:hover {
-  color: var(--color-text);
+.site-footer .footer-legal a:hover {
+  color: var(--color-light);
+}
+
+.site-footer__icons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-s) var(--space-m);
+  align-items: center;
+}
+
+.site-footer__icons nav {
+  --gutter: var(--space-xs);
+}
+
+/* Square outlined icon buttons, like the profile links on player pages */
+.site-footer .button[data-icon] {
+  --button-bg: transparent;
+  --button-border-color: color-mix(in oklab, var(--color-tertiary) 60%, transparent);
+  --button-color: var(--color-light);
+  --button-hover-bg: var(--color-light);
+  --button-hover-color: var(--color-maroon-900);
+  --button-radius: 0;
+  --button-border-width: 1.5px;
+  inline-size: 2.75rem;
+  aspect-ratio: 1;
+}
+
+.site-footer .button[data-icon] svg {
+  color: currentColor;
+}
+
+/* Theme switch, as a Light | Dark pair of square buttons */
+.site-footer .theme-switch {
+  margin: 0;
+  --gutter: 0;
+}
+
+.site-footer .theme-switch h2 {
+  margin-inline-end: var(--space-xs);
+  font-family: var(--font-condensed);
+  font-style: normal;
+  font-size: var(--size-step-min-2);
+  letter-spacing: 0.2em;
+  color: var(--color-tertiary);
+}
+
+.site-footer .theme-switch .button {
+  --button-bg: transparent;
+  --button-color: var(--color-light);
+  --button-hover-bg: color-mix(in oklab, var(--color-light) 12%, transparent);
+  --button-hover-color: var(--color-light);
+  --button-border-color: color-mix(in oklab, var(--color-tertiary) 60%, transparent);
+  --button-radius: 0;
+  min-block-size: 2.75rem;
+  font-family: var(--font-condensed);
+  font-weight: var(--font-bold);
+}
+
+.site-footer .theme-switch .button[aria-pressed='true'] {
+  --button-bg: var(--color-tertiary);
+  --button-hover-bg: var(--color-tertiary);
+  --button-color: var(--color-maroon-900);
+  --button-hover-color: var(--color-maroon-900);
+  --button-border-color: var(--color-tertiary);
 }
