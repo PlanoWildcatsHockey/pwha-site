@@ -1,0 +1,21 @@
+{#
+  Stories list (season and player pages). Expects `stories` from the
+  storiesForSeason / storiesForPlayer filters; set `storiesStacked` for a
+  single column (sidebars).
+#}
+{% if stories.length %}
+  <ul class="story-list" role="list"{% if storiesStacked %} data-stacked{% endif %}>
+    {% for s in stories %}
+      <li>
+        <a class="story-card no-indicator" href="{{ s.url }}"{% if s.external %} data-external target="_blank" rel="noopener"{% endif %}>
+          <span class="story-card__meta">
+            {%- if s.date %}<time datetime="{{ s.date }}">{{ s.date | formatDate("MMM D, YYYY") }}</time> · {% endif -%}
+            {{ s.kindLabel }}{% if s.source and s.external %} · {{ s.source }}{% endif -%}
+          </span>
+          <span class="story-card__title">{{ s.title }}</span>
+          {% if s.external %}<span class="visually-hidden">(opens another site)</span>{% endif %}
+        </a>
+      </li>
+    {% endfor %}
+  </ul>
+{% endif %}

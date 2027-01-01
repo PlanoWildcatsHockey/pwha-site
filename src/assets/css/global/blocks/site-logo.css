@@ -1,12 +1,22 @@
+/* Site header: the crest on the left, the main nav beside it
+   (main-nav.css). No wordmark: the crest carries the name, and the link's
+   name comes from the image's alt text. */
+.site-header__inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-l-xl);
+}
+
 .logo {
-  --gutter: var(--space-xs);
-  padding: var(--space-s) 0;
-  font-size: var(--size-step-0);
+  display: block;
+  flex: none;
+  padding-block: var(--space-xs);
   text-decoration: none;
 }
 
 .logo img {
-  block-size: 2.5lh;
+  display: block;
+  block-size: 3.75rem;
   inline-size: auto;
-  flex: none;
 }

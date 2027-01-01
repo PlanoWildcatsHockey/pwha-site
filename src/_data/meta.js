@@ -74,7 +74,7 @@ export const navigation = {
   ariaPlatforms: 'Platforms',
   ariaAffiliations: 'League Affiliations',
   drawerNav: true,
-  subMenu: false
+  subMenu: true
 };
 export const themeSwitch = {
   title: 'Theme',

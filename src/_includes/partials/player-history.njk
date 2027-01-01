@@ -1,0 +1,114 @@
+{#
+  Season history for player and alumni pages: one table per league (newest
+  first) from player.history (players.js). Tournament rows (Leveling,
+  City Championships, Texas Cup, TSHL Leveling) are hidden until the
+  "Show tournaments" box is ticked; that's CSS only (:has), so without
+  :has support every row simply shows.
+#}
+{% set goalieView = player.career and player.career.primaryRole == "goalie" %}
+{% set eventCount = 0 %}
+{% for g in player.history %}{% set eventCount = eventCount + g.tournamentCount %}{% endfor %}
+
+{% macro teamCell(r) %}
+  {{ r.teamLabel }}{% if r.number %} #{{ r.number }}{% endif %}
+  {%- if r.captain %}<span class="captain-badge" title="{{ 'Captain' if r.captain == 'C' else 'Alternate captain' }}">{{ r.captain }}</span>{% endif %}
+{% endmacro %}
+
+{% macro goalieTable(rows, label) %}
+  <div class="stats-table-wrap">
+    <table class="stats-table" aria-label="{{ label }}">
+      <thead>
+        <tr>
+          <th scope="col">Season</th>
+          <th scope="col">Team</th>
+          <th scope="col" class="stats-table__n">GP</th>
+          <th scope="col" class="stats-table__n">W-L-OTL</th>
+          <th scope="col" class="stats-table__n">SV%</th>
+          <th scope="col" class="stats-table__n stats-table__wide">SO</th>
+        </tr>
+      </thead>
+      <tbody>
+        {% for r in rows %}
+          {% set gl = r.total.goalie %}
+          <tr{% if r.isTournament %} class="stats-table__event"{% endif %}>
+            <th scope="row"><a href="/history/seasons/{{ r.season }}/">{{ r.seasonName }}</a></th>
+            <td class="stats-table__nowrap">{{ teamCell(r) }}</td>
+            <td class="stats-table__n">{{ gl.gp }}</td>
+            <td class="stats-table__n">{{ gl.w }}-{{ gl.l }}{% if gl.otl %}-{{ gl.otl }}{% endif %}</td>
+            <td class="stats-table__n stats-table__key">{{ gl.svPct | savePct if gl.sa else "—" }}</td>
+            <td class="stats-table__n stats-table__wide">{{ gl.so }}</td>
+          </tr>
+        {% endfor %}
+      </tbody>
+    </table>
+  </div>
+{% endmacro %}
+
+{% if player.history.length %}
+  <section class="season-history flow" aria-labelledby="history-heading" style="--flow-space: var(--space-l)">
+    <div class="section-head">
+      <h2 id="history-heading">Season history</h2>
+      {% if eventCount %}
+        <label class="season-history__toggle">
+          <input type="checkbox" class="season-history__checkbox">
+          Show tournaments and festivals ({{ eventCount }})
+        </label>
+      {% endif %}
+    </div>
+
+    {% for g in player.history %}
+      <div class="season-history__group flow"{% if g.tournamentCount == g.rows.length %} data-all-events{% endif %} style="--flow-space: var(--space-xs)">
+        <div class="section-subhead">
+          <h3>{{ g.league }}</h3>
+          <span class="section-subhead__note">
+            {{ g.seasonCount }} {{ "season" if g.seasonCount == 1 else "seasons" }}
+            {%- if g.tournamentCount %} incl. {{ g.tournamentCount }} {{ "tournament" if g.tournamentCount == 1 else "tournaments" }}{% endif %}
+            · {{ g.gp }} games{% if not goalieView %} · {{ g.pts }} points{% endif %}
+          </span>
+        </div>
+
+        {% if goalieView %}
+          {{ goalieTable(g.goalieRows, g.league + " season history") }}
+        {% else %}
+          <div class="stats-table-wrap">
+            <table class="stats-table" aria-label="{{ g.league }} season history">
+              <thead>
+                <tr>
+                  <th scope="col">Season</th>
+                  <th scope="col">Team</th>
+                  <th scope="col" class="stats-table__n">GP</th>
+                  <th scope="col" class="stats-table__n">G</th>
+                  <th scope="col" class="stats-table__n">A</th>
+                  <th scope="col" class="stats-table__n">Pts</th>
+                  <th scope="col" class="stats-table__n stats-table__wide">PIM</th>
+                </tr>
+              </thead>
+              <tbody>
+                {% for r in g.skaterRows %}
+                  {% set sk = r.total.skater %}
+                  <tr{% if r.isTournament %} class="stats-table__event"{% endif %}>
+                    <th scope="row"><a href="/history/seasons/{{ r.season }}/">{{ r.seasonName }}</a></th>
+                    <td class="stats-table__nowrap">{{ teamCell(r) }}</td>
+                    {% if sk and sk.gp %}
+                      <td class="stats-table__n">{{ sk.gp }}</td>
+                      <td class="stats-table__n">{{ sk.g }}</td>
+                      <td class="stats-table__n">{{ sk.a }}</td>
+                      <td class="stats-table__n stats-table__key">{{ sk.pts }}</td>
+                      <td class="stats-table__n stats-table__wide">{{ sk.pim | round }}</td>
+                    {% else %}
+                      <td class="stats-table__n">—</td><td class="stats-table__n">—</td><td class="stats-table__n">—</td><td class="stats-table__n">—</td><td class="stats-table__n stats-table__wide">—</td>
+                    {% endif %}
+                  </tr>
+                {% endfor %}
+              </tbody>
+            </table>
+          </div>
+          {% if g.goalieRows.length %}
+            <p class="section-subhead__note">In goal</p>
+            {{ goalieTable(g.goalieRows, g.league + " games in goal") }}
+          {% endif %}
+        {% endif %}
+      </div>
+    {% endfor %}
+  </section>
+{% endif %}

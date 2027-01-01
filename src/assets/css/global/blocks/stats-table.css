@@ -1,0 +1,160 @@
+/* Stats tables (season history, rosters with stats, results). Unlike the
+   global table style, which stacks rows into cards on small screens, these
+   stay real tables at every width and scroll sideways inside
+   .stats-table-wrap when they don't fit.
+
+   <div class="stats-table-wrap"><table class="stats-table">…</table></div>
+   Numeric cells: class="stats-table__n". Jersey numbers: class="stats-table__num".
+   Tournament rows on player pages: <tr class="stats-table__event"> (lighter). */
+
+.stats-table-wrap {
+  container-type: inline-size;
+  overflow-x: auto;
+  background: var(--color-bg);
+  border: 1px solid var(--color-bg-accent-2);
+}
+
+.stats-table {
+  inline-size: 100%;
+  min-inline-size: var(--stats-table-min, 32rem);
+  table-layout: auto;
+  border-collapse: separate;
+  border-spacing: 0;
+  font-size: var(--size-step-min-2);
+}
+
+.stats-table[data-compact] {
+  --stats-table-min: 0;
+}
+
+.stats-table thead {
+  position: static;
+  display: table-header-group;
+  inline-size: auto;
+  block-size: auto;
+  margin: 0;
+  overflow: visible;
+  clip: auto;
+}
+
+.stats-table tr {
+  display: table-row;
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+
+.stats-table :is(th, td) {
+  display: table-cell;
+  padding: var(--space-xs) var(--space-xs);
+  border: 0;
+  border-block-end: 1px solid var(--color-bg-accent-2);
+  text-align: start;
+  vertical-align: middle;
+  font-weight: var(--font-regular);
+}
+
+/* table.css (the global responsive table) styles th[scope=row] and
+   td:last-child at the same specificity and loads later, so restate the
+   pieces it changes here. */
+.stats-table tbody :is(th[scope='row'], td:last-child) {
+  display: table-cell;
+  border-block-end: 1px solid var(--color-bg-accent-2);
+}
+
+.stats-table td::before {
+  content: none;
+}
+
+.stats-table thead th {
+  font-family: var(--font-condensed);
+  font-size: var(--size-step-min-2);
+  font-weight: var(--font-bold);
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--color-text-accent);
+  border-block-end: 2px solid var(--color-text);
+  white-space: nowrap;
+}
+
+.stats-table tbody tr:last-child :is(th, td, th[scope='row']) {
+  border-block-end: 0;
+}
+
+.stats-table .stats-table__n {
+  text-align: end;
+  font-variant-numeric: tabular-nums;
+}
+
+.stats-table .stats-table__key {
+  font-weight: var(--font-bold);
+}
+
+.stats-table .stats-table__num {
+  inline-size: 3ch;
+  font-family: var(--font-condensed);
+  font-weight: var(--font-bold);
+  font-size: var(--size-step-0);
+  color: var(--color-text-accent);
+}
+
+.stats-table .stats-table__nowrap {
+  white-space: nowrap;
+}
+
+.stats-table__event :is(th, td) {
+  color: var(--color-text-accent);
+}
+
+/* Secondary line under a cell's main text (team under a season name). */
+.stats-table__sub {
+  display: block;
+  font-size: var(--size-step-min-2);
+  color: var(--color-text-accent);
+}
+
+/* W / L badge in results: filled for wins, outlined for losses. */
+.result-chip {
+  display: inline-block;
+  min-inline-size: 2.5ch;
+  margin-inline-end: var(--space-2xs);
+  text-align: center;
+  font-family: var(--font-condensed);
+  font-weight: var(--font-extra-bold);
+  line-height: 1.3;
+  border: 2px solid var(--color-text-accent);
+  color: var(--color-text);
+}
+
+.result-chip[data-result='W'] {
+  background: var(--color-primary-surface);
+  border-color: var(--color-primary-surface);
+  color: var(--color-light);
+}
+
+/* Small tag for non-regular-season games ("Playoffs"). */
+.game-tag {
+  margin-inline-start: var(--space-2xs);
+  padding: 0 var(--space-2xs);
+  font-size: var(--size-step-min-2);
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--color-text-accent);
+  border: 1px solid var(--color-bg-accent-2);
+}
+
+/* Narrow containers (phones): drop the nice-to-have columns so the key
+   numbers fit without scrolling sideways, and tighten the cells. */
+@container (width < 34rem) {
+  .stats-table {
+    --stats-table-min: 0;
+  }
+
+  .stats-table :is(th, td) {
+    padding-inline: var(--space-3xs);
+  }
+
+  .stats-table :is(thead, tbody) :is(th, td, td:last-child).stats-table__wide {
+    display: none;
+  }
+}

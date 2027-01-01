@@ -12,11 +12,15 @@
   z-index: 0;
 }
 
+.hero-bg picture {
+  display: contents;
+}
+
 .hero-bg__img {
   inline-size: 100%;
   block-size: 100%;
   object-fit: cover;
-  object-position: center;
+  object-position: var(--hero-focus, center);
 }
 
 /* Maroon wash over the photo so it reads as texture, not a competing

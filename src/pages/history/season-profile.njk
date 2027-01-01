@@ -7,132 +7,178 @@ pagination:
 permalink: "history/seasons/{{ season.id }}/index.html"
 eleventyComputed:
   title: "{{ season.name }} — Plano Wildcats"
-  description: "The Plano Wildcats {{ season.name }} season — roster, league links, and results."
+  description: "The Plano Wildcats {{ season.name }}: records, rosters and stats, results and stories."
 ---
 
+{#
+  Season page: maroon hero (league, title, divisions, finish, main photo),
+  a record card per team, then one section per team (staff, team photo,
+  skaters, goalies, results), stories (our posts dated in the season plus
+  sources/season-links.csv rows) and the official league links.
+#}
+{% set varsityRoster = players | playersInSeason(season.id, "varsity") %}
+{% set jvRoster = players | playersInSeason(season.id, "junior-varsity") %}
+{% set showVarsity = season.league.division or varsityRoster.length or (season.varsity and season.varsity.games.length) %}
+{% set showJv = season.league.hasOwnJvDivision or jvRoster.length or (season.juniorVarsity and season.juniorVarsity.games.length) %}
+{% set nb = seasons | seasonNeighbors(season.id) %}
+{% set stories = collections.allPosts | storiesForSeason(season, 12) %}
+{% set hasLeagueLinks = season.varsity or season.juniorVarsity or season.standingsUrl %}
+
+{% macro recordCard(teamData, label, division, finish) %}
+  {% set st = teamData.standing if teamData else null %}
+  <section class="stat-panel" aria-label="{{ label }} record">
+    <div class="stat-panel__head">
+      <h2>{{ label }}</h2>
+      {% if division %}<span>{{ division }}</span>{% endif %}
+    </div>
+    <div class="stat-panel__main">
+      {% if st %}
+        <div class="stat-panel__hero">
+          <span class="stat-panel__hero-value">{{ st.record }}</span>
+          <span class="stat-panel__hero-label">W-L{% if st.otLosses %}-OTL{% endif %} · {{ st.rank | ordinal }} of {{ st.teams }}{{ " · " + finish if finish }}</span>
+        </div>
+        <dl class="stat-panel__list">
+          <div class="stat-panel__item"><dt>Points</dt><dd>{{ st.points }}</dd></div>
+          <div class="stat-panel__item"><dt>GF</dt><dd>{{ st.goalsFor }}</dd></div>
+          <div class="stat-panel__item"><dt>GA</dt><dd>{{ st.goalsAgainst }}</dd></div>
+          <div class="stat-panel__item"><dt>Diff</dt><dd>{{ "+" if st.goalsFor > st.goalsAgainst }}{{ st.goalsFor - st.goalsAgainst }}</dd></div>
+        </dl>
+      {% elif teamData and teamData.gameRecord %}
+        <div class="stat-panel__hero">
+          <span class="stat-panel__hero-value">{{ teamData.gameRecord }}</span>
+          <span class="stat-panel__hero-label">W-L{{ " · " + finish if finish }}</span>
+        </div>
+        <dl class="stat-panel__list">
+          <div class="stat-panel__item"><dt>Games</dt><dd>{{ teamData.played.length }}</dd></div>
+        </dl>
+      {% else %}
+        <div class="stat-panel__hero">
+          <span class="stat-panel__hero-value">—</span>
+          <span class="stat-panel__hero-label">{{ finish if finish else "No results recorded" }}</span>
+        </div>
+      {% endif %}
+    </div>
+  </section>
+{% endmacro %}
+
+<section class="page-hero" aria-labelledby="season-title">
+  <div class="wrapper">
+    <div class="page-hero__inner">
+      <div class="page-hero__text">
+        <p class="page-hero__kicker">{{ season.league.name or "Plano Wildcats" }}</p>
+        <div class="page-hero__heading">
+          <h1 id="season-title" class="page-hero__title">{{ season.name }}</h1>
+        </div>
+        <ul class="page-hero__pills" role="list">
+          {% if season.active %}<li class="page-hero__pill" data-variant="silver">Current season</li>{% endif %}
+          {% if season.finish %}<li class="page-hero__pill" data-variant="silver">Varsity {{ season.finish }}</li>{% endif %}
+          {% if season.jvFinish %}<li class="page-hero__pill" data-variant="silver">{{ season.jvLabel }} {{ season.jvFinish }}</li>{% endif %}
+          {% if showVarsity and season.league.division %}<li class="page-hero__pill">{{ season.league.division if season.league.division.startsWith("Varsity") else "Varsity · " + season.league.division }}</li>{% endif %}
+          {% if showJv and season.league.jvDivision %}<li class="page-hero__pill">{{ season.league.jvDivision if season.league.jvDivision.startsWith(season.jvLabel) else season.jvLabel + " · " + season.league.jvDivision }}</li>{% endif %}
+        </ul>
+        {% if season.dateRange and season.dateRange.start %}
+          <p class="page-hero__meta">
+            <time datetime="{{ season.dateRange.start }}">{{ season.dateRange.start | formatDate("MMM D, YYYY") }}</time>
+            {% if season.dateRange.end != season.dateRange.start %} to <time datetime="{{ season.dateRange.end }}">{{ season.dateRange.end | formatDate("MMM D, YYYY") }}</time>{% endif %}
+          </p>
+        {% endif %}
+        <nav class="page-hero__links" aria-label="Other seasons">
+          {% if nb.prev %}<a href="/history/seasons/{{ nb.prev.id }}/">&larr; {{ nb.prev.name }}</a>{% endif %}
+          <a href="/history/seasons/">All seasons</a>
+          {% if nb.next %}<a href="/history/seasons/{{ nb.next.id }}/">{{ nb.next.name }} &rarr;</a>{% endif %}
+        </nav>
+      </div>
+      {% if season.heroImage %}
+        {%
+          imageKeys {
+            "src": season.heroImage,
+            "alt": season.name + " Plano Wildcats",
+            "loading": "eager",
+            "containerClass": "page-hero__media page-hero__media--landscape",
+            "widths": [650, 960, 1280],
+            "sizes": "(min-width: 60rem) 40rem, 100vw"
+          }
+        %}
+      {% endif %}
+    </div>
+  </div>
+</section>
+
 <div class="wrapper">
-  <article class="flow region" style="--flow-space: var(--space-l)">
+  <div class="flow region" style="--flow-space: var(--space-xl); --region-space-top: var(--space-m)">
 
-    {% if season.heroImage %}
-      {%
-        imageKeys {
-          "src": season.heroImage,
-          "alt": "",
-          "loading": "eager",
-          "containerClass": "season-hero",
-          "imageClass": "season-hero__img",
-          "widths": [650, 960, 1400, 1920],
-          "sizes": "100vw"
-        }
-      %}
+    {% if showVarsity or showJv %}
+      <div class="grid" style="--grid-min-item-size: 20rem; --grid-placement: auto-fit; --gutter: var(--space-m)">
+        {% if showVarsity %}{{ recordCard(season.varsity, "Varsity", season.league.division, season.finish) }}{% endif %}
+        {% if showJv %}{{ recordCard(season.juniorVarsity, season.jvLabel, season.league.jvDivision, season.jvFinish) }}{% endif %}
+      </div>
     {% endif %}
 
-    {% set varsityRoster = players | playersInSeason(season.id, "varsity") %}
-    {% set jvRoster = players | playersInSeason(season.id, "junior-varsity") %}
-    {% set showVarsity = season.league.division or varsityRoster.length %}
-    {% set showJv = season.league.hasOwnJvDivision or jvRoster.length %}
-
-    <header class="flow" style="--flow-space: var(--space-2xs)">
-      {% if season.active %}<span class="member-badge">Current Season</span>{% endif %}
-      <h1>{{ season.name }}</h1>
-      <p>
-        {% if season.league.name %}{{ season.league.name }}{% if season.league.shortName %} ({{ season.league.shortName }}){% endif %} — {% endif %}
-        {% if showVarsity and showJv %}
-          Varsity competed in the <strong>{{ season.league.division }}</strong> division
-          {% if season.league.jvDivision != season.league.division %}
-            and Scholastic (JV) in the <strong>{{ season.league.jvDivision }}</strong> division
-          {% endif %}.
-        {% elif showVarsity %}
-          Varsity competed in the <strong>{{ season.league.division }}</strong> division.
-        {% elif showJv %}
-          Scholastic (JV) competed in the <strong>{{ season.league.jvDivision }}</strong> division.
-        {% endif %}
-      </p>
-    </header>
-
-    {% if season.varsity or season.juniorVarsity %}
-      <aside class="league-links flow" style="--flow-space: var(--space-s)">
-        <p class="league-links__label">Official {{ season.name }} links</p>
-        {% if season.varsity %}
-          <div class="cluster" style="--gutter: var(--space-xs); align-items: center;">
-            <span>Varsity:</span>
-            <a href="{{ season.varsity.rosterUrl }}" class="button" data-small-button target="_blank" rel="noopener">Roster</a>
-            <a href="{{ season.varsity.scheduleUrl }}" class="button" data-small-button target="_blank" rel="noopener">Schedule</a>
-            <a href="{{ season.varsity.scoresUrl }}" class="button" data-small-button target="_blank" rel="noopener">Results</a>
-            <a href="{{ season.varsity.statsUrl }}" class="button" data-small-button target="_blank" rel="noopener">Stats</a>
-          </div>
-        {% endif %}
-        {% if season.juniorVarsity %}
-          <div class="cluster" style="--gutter: var(--space-xs); align-items: center;">
-            <span>Scholastic (JV):</span>
-            <a href="{{ season.juniorVarsity.rosterUrl }}" class="button" data-small-button target="_blank" rel="noopener">Roster</a>
-            <a href="{{ season.juniorVarsity.scheduleUrl }}" class="button" data-small-button target="_blank" rel="noopener">Schedule</a>
-            <a href="{{ season.juniorVarsity.scoresUrl }}" class="button" data-small-button target="_blank" rel="noopener">Results</a>
-            <a href="{{ season.juniorVarsity.statsUrl }}" class="button" data-small-button target="_blank" rel="noopener">Stats</a>
-          </div>
-        {% endif %}
-      </aside>
+    {% if (showVarsity and showJv) or stories.length %}
+      <nav class="jump-nav" aria-label="On this page">
+        <span class="jump-nav__label">Jump to</span>
+        {% if showVarsity %}<a href="#team-varsity">Varsity</a>{% endif %}
+        {% if showJv %}<a href="#team-junior-varsity">{{ season.jvLabel }}</a>{% endif %}
+        {% if stories.length %}<a href="#stories">Stories</a>{% endif %}
+        {% if hasLeagueLinks %}<a href="#league-links">League links</a>{% endif %}
+      </nav>
     {% endif %}
 
-    {# ── Varsity roster ── #}
-    {% if showVarsity %}
-    <section>
-      <h2 class="section-heading-accent">
-        Varsity Roster
-        {% if season.finish %}<span class="finish-badge" data-finish="{{ season.finish | slugify }}">{{ season.finish }}</span>{% endif %}
-      </h2>
-      {% if season.varsityTeamPhoto %}
-        {%
-          imageKeys {
-            "src": season.varsityTeamPhoto,
-            "alt": season.name + " Varsity team photo",
-            "loading": "lazy",
-            "containerClass": "team-photo",
-            "imageClass": "team-photo__img",
-            "widths": [650, 960, 1400, 1920],
-            "sizes": "100vw"
-          }
-        %}
-      {% endif %}
-      {% set roster = varsityRoster %}
-      {% set rosterLabel = season.name + " Varsity roster" %}
-      {% set unknownLabel = "Position not listed" %}
-      {% set emptyMessage = "No Varsity roster recorded for this season yet." %}
-      {% include "partials/roster-table.njk" %}
-    </section>
+    {% set show = showVarsity %}
+    {% set team = "varsity" %}
+    {% set teamLabel = "Varsity" %}
+    {% set teamData = season.varsity %}
+    {% set teamPhoto = season.varsityTeamPhoto %}
+    {% set finish = season.finish %}
+    {% include "partials/season-team.njk" %}
+
+    {% set show = showJv %}
+    {% set team = "junior-varsity" %}
+    {% set teamLabel = season.jvLabel %}
+    {% set teamData = season.juniorVarsity %}
+    {% set teamPhoto = season.jvTeamPhoto %}
+    {% set finish = season.jvFinish %}
+    {% include "partials/season-team.njk" %}
+
+    {% if stories.length %}
+      <section id="stories" class="flow" style="--flow-space: var(--space-m)" aria-labelledby="stories-heading">
+        <div class="section-head">
+          <h2 id="stories-heading">Stories</h2>
+          <span class="section-head__note">Our news and recaps, plus video and links from elsewhere</span>
+        </div>
+        {% set storiesStacked = false %}
+        {% include "partials/story-list.njk" %}
+      </section>
     {% endif %}
 
-    {# ── Scholastic (JV) roster ── #}
-    {% if showJv %}
-    <section>
-      <h2 class="section-heading-accent">
-        Scholastic (JV) Roster
-        {% if season.jvFinish %}<span class="finish-badge" data-finish="{{ season.jvFinish | slugify }}">{{ season.jvFinish }}</span>{% endif %}
-      </h2>
-      {% if season.jvTeamPhoto %}
-        {%
-          imageKeys {
-            "src": season.jvTeamPhoto,
-            "alt": season.name + " Scholastic (JV) team photo",
-            "loading": "lazy",
-            "containerClass": "team-photo",
-            "imageClass": "team-photo__img",
-            "widths": [650, 960, 1400, 1920],
-            "sizes": "100vw"
-          }
-        %}
-      {% endif %}
-      {% set roster = jvRoster %}
-      {% set rosterLabel = season.name + " Scholastic (JV) roster" %}
-      {% set unknownLabel = "Position not listed" %}
-      {% set emptyMessage = "No Scholastic (JV) roster recorded for this season yet." %}
-      {% include "partials/roster-table.njk" %}
-    </section>
+    {% if hasLeagueLinks %}
+      <section id="league-links" class="side-card flow" aria-labelledby="league-links-heading">
+        <h2 id="league-links-heading" class="side-card__title">Official {{ season.league.shortName or "league" }} links</h2>
+        <div class="link-groups">
+          {% if season.standingsUrl %}
+            <div>
+              <span class="link-groups__label">League</span>
+              <div class="link-row">
+                <a href="{{ season.standingsUrl }}" class="no-indicator" target="_blank" rel="noopener">Standings <span aria-hidden="true">↗</span><span class="visually-hidden">(opens the league site)</span></a>
+                <a href="{{ season.leagueScoresUrl }}" class="no-indicator" target="_blank" rel="noopener">All scores <span aria-hidden="true">↗</span><span class="visually-hidden">(opens the league site)</span></a>
+              </div>
+            </div>
+          {% endif %}
+          {% for t in [{d: season.varsity, label: "Varsity"}, {d: season.juniorVarsity, label: season.jvLabel}] %}
+            {% if t.d %}
+              <div>
+                <span class="link-groups__label">{{ t.label }}</span>
+                <div class="link-row">
+                  <a href="{{ t.d.rosterUrl }}" class="no-indicator" target="_blank" rel="noopener">Roster<span class="visually-hidden"> for {{ t.label }} (opens the league site)</span></a>
+                  <a href="{{ t.d.scheduleUrl }}" class="no-indicator" target="_blank" rel="noopener">Schedule<span class="visually-hidden"> for {{ t.label }} (opens the league site)</span></a>
+                  <a href="{{ t.d.statsUrl }}" class="no-indicator" target="_blank" rel="noopener">Stats<span class="visually-hidden"> for {{ t.label }} (opens the league site)</span></a>
+                </div>
+              </div>
+            {% endif %}
+          {% endfor %}
+        </div>
+      </section>
     {% endif %}
 
-    <p>
-      <a href="/history/seasons/">&larr; All Seasons</a>
-    </p>
-
-  </article>
+  </div>
 </div>

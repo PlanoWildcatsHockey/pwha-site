@@ -1,0 +1,750 @@
+season,team,league_game_id,date,time,game_type,home_away,opponent,opponent_team_id,goals_for,goals_against,result,overtime,shootout,status,facility
+2014-2015,junior-varsity,8335,2014-10-05,19:45,regular,away,Mansfield-JVS,881,5,2,W,,,,Euless
+2014-2015,junior-varsity,8352,2014-10-12,19:30,regular,home,Mid-Cities-JVS,882,12,1,W,,,,McKinney
+2014-2015,junior-varsity,8363,2014-10-19,16:30,regular,home,Keller-JVS,874,6,1,W,,,,McKinney
+2014-2015,junior-varsity,8383,2014-10-26,16:30,regular,away,McKinney-JVS,872,7,0,W,,,,McKinney
+2014-2015,junior-varsity,8407,2014-11-02,18:00,regular,home,Denton County-JV,877,4,8,L,,,,McKinney
+2014-2015,junior-varsity,8427,2014-11-09,18:00,regular,away,John Paul II-JVS,878,10,2,W,,,,Plano
+2014-2015,junior-varsity,8451,2014-11-16,18:45,regular,home,Highland Park-JVS,879,4,0,W,,,,Plano
+2014-2015,junior-varsity,8475,2014-11-23,21:00,regular,away,Allen-JVS,880,4,3,W,,,,McKinney
+2014-2015,junior-varsity,8487,2014-12-07,18:00,regular,away,Plano West-JVS,869,3,2,W,TRUE,,,Plano
+2014-2015,junior-varsity,8513,2014-12-14,18:45,regular,home,Richardson/Rockwall-JVS,876,8,3,W,,,,Plano
+2014-2015,junior-varsity,8533,2014-12-21,19:30,regular,home,Jesuit-JVS,871,1,2,L,TRUE,TRUE,,McKinney
+2014-2015,junior-varsity,8544,2015-01-04,18:15,regular,away,Southlake Carroll-JVS,870,3,4,L,TRUE,TRUE,,Euless
+2014-2015,junior-varsity,8561,2015-01-11,18:00,regular,away,Allen-JVS,880,6,0,W,,,,McKinney
+2014-2015,junior-varsity,8594,2015-01-25,21:00,regular,home,Frisco-JVS,875,4,2,W,,,,McKinney
+2014-2015,junior-varsity,8610,2015-02-01,18:00,regular,away,Highland Park-JVS,879,14,0,W,,,,McKinney
+2014-2015,junior-varsity,8629,2015-02-08,18:00,regular,home,Denton County-JV,877,6,4,W,,,,McKinney
+2014-2015,junior-varsity,8656,2015-02-22,18:15,regular,home,John Paul II-JVS,878,11,1,W,,,,Plano
+2014-2015,junior-varsity,8680,2015-03-01,19:30,regular,away,McKinney-JVS,872,6,2,W,,,,McKinney
+2014-2015,junior-varsity,8690,2015-03-08,18:15,regular,away,Keller-JVS,874,8,3,W,,,,Euless
+2014-2015,junior-varsity,8704,2015-03-15,19:30,regular,home,Mid-Cities-JVS,882,1,0,,,,Forfeit,McKinney
+2015-city-championships,junior-varsity,16439,2015-03-22,19:45,regular,home,Allen-JVS,2091,7,2,W,,,,Farmers Branch
+2015-city-championships,junior-varsity,16824,2015-03-29,16:45,regular,home,Jesuit-JVS,2093,0,2,L,,,,Euless
+2015-summer,junior-varsity,21214,2015-05-03,15:30,regular,home,John Paul 2-JV,3000,8,0,W,,,,McKinney
+2015-summer,varsity,21218,2015-05-07,18:30,regular,home,John Paul 2-VAR,2987,1,4,L,,,,McKinney
+2015-summer,junior-varsity,21655,2015-05-10,20:00,regular,away,Richardson/Rockwall-JV,3005,5,1,W,,,,McKinney
+2015-summer,varsity,21660,2015-05-14,20:15,regular,away,Denton County-VAR,2996,2,3,L,TRUE,TRUE,,Farmers Branch
+2015-summer,junior-varsity,21728,2015-05-17,15:30,regular,home,Plano West-JV,3001,5,2,W,,,,McKinney
+2015-summer,varsity,21666,2015-05-21,19:00,regular,away,Flower Mound/Marcus-VAR,2997,4,6,L,,,,Euless
+2015-summer,varsity,21670,2015-05-28,18:30,regular,home,Plano West-VAR,2988,0,7,L,,,,McKinney
+2015-summer,junior-varsity,21738,2015-05-31,18:00,regular,away,Denton County-JV-1,3011,6,3,W,,,,Farmers Branch
+2015-summer,varsity,21677,2015-06-04,18:30,regular,away,Coppell-VAR,2995,0,1,,,,Forfeit,Farmers Branch
+2015-summer,junior-varsity,21750,2015-06-07,19:45,regular,home,McKinney-JV-Gray,3007,6,1,W,,,,McKinney
+2015-summer,varsity,21688,2015-06-11,18:30,regular,home,McKinney-VAR-Gray,2993,1,2,L,TRUE,TRUE,,Plano
+2015-summer,junior-varsity,21751,2015-06-14,16:00,regular,away,Lovejoy-JV,3004,0,1,L,,,,McKinney
+2015-summer,varsity,21691,2015-06-18,18:30,regular,away,McKinney-VAR-Blue,2992,2,5,L,,,,McKinney
+2015-summer,junior-varsity,21760,2015-06-21,16:00,regular,home,Jesuit-JV,3015,2,6,L,,,,McKinney
+2015-summer,varsity,21704,2015-06-25,19:45,regular,away,McKinney-VAR-Gray,2993,0,6,L,,,,Fifth Third Arena (Frisco)
+2015-summer,junior-varsity,21770,2015-06-28,18:15,regular,away,Highland Park-JV,3014,11,0,W,,,,Farmers Branch
+2015-summer,junior-varsity,21775,2015-07-05,16:00,regular,away,McKinney-JV-Blue,3006,3,2,W,,,,McKinney
+2015-summer,varsity,21707,2015-07-09,18:45,regular,home,Frisco-VAR-Red,2989,0,1,L,,,,McKinney
+2015-summer,varsity,21718,2015-07-16,20:30,regular,away,Frisco-VAR-White,2990,1,6,L,,,,Fifth Third Arena (Frisco)
+2015-summer,junior-varsity,21794,2015-07-18,17:45,regular,home,McKinney-JV-Gray,3007,2,4,L,,,,Fifth Third Arena (Frisco)
+2015-summer,junior-varsity,34935,2015-07-21,19:45,regular,home,Lovejoy-JV,3004,6,0,W,,,,Fifth Third Arena (Frisco)
+2015-summer,junior-varsity,34938,2015-07-26,18:30,regular,away,Flower Mound/Marcus-JV,3013,5,4,W,TRUE,TRUE,,Fifth Third Arena (Frisco)
+2015-summer,junior-varsity,34940,2015-07-28,18:30,regular,away,Jesuit-JV,3015,1,3,L,,,,Fifth Third Arena (Frisco)
+2015-leveling-festival,junior-varsity,37388,2015-09-12,13:00,regular,home,Plano West-JVG,5762,3,0,W,,,,Richardson
+2015-leveling-festival,junior-varsity,37398,2015-09-12,16:30,regular,away,Plano East-JVS,5765,4,0,W,,,,Fifth Third Arena (Frisco)
+2015-leveling-festival,junior-varsity,37414,2015-09-13,10:30,regular,home,Arlington/Midlothian-JVG,5763,4,2,W,,,,Richardson
+2015-leveling-festival,junior-varsity,37424,2015-09-13,13:30,regular,away,Keller-JVG,5764,3,0,W,,,,Plano
+2015-2016,junior-varsity,39445,2015-10-04,15:00,regular,away,Arlington/Midlothian-JVG,6167,4,1,W,,,,Euless
+2015-2016,junior-varsity,39475,2015-10-11,19:30,regular,home,Keller-JVG,6181,4,2,W,,,,Plano
+2015-2016,junior-varsity,39487,2015-10-18,16:00,regular,away,Jesuit-JVG,6178,7,2,W,,,,Richardson
+2015-2016,junior-varsity,39513,2015-10-25,19:30,regular,away,Plano West-JVG,6190,6,0,W,,,,Plano
+2015-2016,junior-varsity,39532,2015-11-01,19:30,regular,home,Southlake Carroll-JVG,6195,1,0,W,,,,Plano
+2015-2016,junior-varsity,39552,2015-11-08,19:30,regular,home,Lovejoy-JVG,6186,4,0,W,,,,McKinney
+2015-2016,junior-varsity,39590,2015-11-22,18:00,regular,home,Arlington/Midlothian-JVG,6167,6,0,W,,,,Plano
+2015-2016,junior-varsity,39603,2015-12-06,15:00,regular,away,Keller-JVG,6181,8,4,W,,,,Euless
+2015-2016,junior-varsity,39619,2015-12-10,20:30,regular,home,Jesuit-JVG,6178,7,0,W,,,,McKinney
+2015-2016,junior-varsity,39630,2015-12-13,18:00,regular,home,Jesuit-JVG,6178,7,0,W,,,,Plano
+2015-2016,junior-varsity,39652,2015-12-20,19:30,regular,home,Plano West-JVG,6190,9,1,W,,,,Plano
+2015-2016,junior-varsity,39657,2016-01-03,17:00,regular,away,Southlake Carroll-JVG,6195,4,1,W,,,,Euless
+2015-2016,junior-varsity,39680,2016-01-10,19:30,regular,away,Lovejoy-JVG,6186,7,1,W,,,,McKinney
+2015-2016,junior-varsity,39688,2016-01-14,20:30,regular,away,Lovejoy-JVG,6186,8,1,W,,,,McKinney
+2015-2016,junior-varsity,39729,2016-01-31,19:30,regular,home,Arlington/Midlothian-JVG,6167,5,2,W,,,,Plano
+2015-2016,junior-varsity,39739,2016-02-07,15:00,regular,away,Keller-JVG,6181,5,3,W,,,,Euless
+2015-2016,junior-varsity,39774,2016-02-21,18:00,regular,home,Jesuit-JVG,6178,10,1,W,,,,Plano
+2015-2016,junior-varsity,39804,2016-02-28,18:00,regular,away,Plano West-JVG,6190,5,1,W,,,,Plano
+2015-2016,junior-varsity,39815,2016-03-06,19:30,regular,home,Southlake Carroll-JVG,6195,0,3,L,,,,Plano
+2015-2016,junior-varsity,39822,2016-03-13,17:30,regular,away,Lovejoy-JVG,6186,9,2,W,,,,Richardson
+2016-city-championships,junior-varsity,65028,2016-03-23,18:30,playoffs,home,Arlington/Midlothian-JVG,8766,4,2,W,,,,Plano
+2016-city-championships,junior-varsity,65036,2016-03-29,20:30,playoffs,home,Southlake Carroll-JVG,8765,3,2,W,TRUE,,,McKinney
+2016-summer,varsity,70190,2016-05-01,16:15,regular,away,McKinney 1-VN,10148,0,6,L,,,,McKinney
+2016-summer,junior-varsity,70191,2016-05-01,17:00,regular,away,Frisco Red-JVN,10159,3,11,L,,,,McKinney
+2016-summer,varsity,70207,2016-05-08,16:30,regular,home,McKinney 2-VN,10149,2,1,W,,,,Plano
+2016-summer,junior-varsity,70211,2016-05-08,17:30,regular,home,Allen-JVN,10158,4,5,L,,,,Fifth Third Arena (Frisco)
+2016-summer,junior-varsity,70224,2016-05-15,16:30,regular,home,Lovejoy-JVN,10163,2,3,L,,,,Plano
+2016-summer,varsity,70230,2016-05-15,18:00,regular,away,Frisco White-VN,10146,0,9,L,,,,Fifth Third Arena (Frisco)
+2016-summer,junior-varsity,70234,2016-05-22,15:00,regular,away,John Paul II-JVN,10162,2,9,L,,,,Plano
+2016-summer,varsity,70245,2016-05-22,18:00,regular,home,McKinney 1-VN,10148,1,14,L,,,,Plano
+2016-summer,junior-varsity,70256,2016-06-05,16:15,regular,away,McKinney 1-JVN,10164,2,6,L,,,,McKinney
+2016-summer,varsity,70266,2016-06-05,20:45,regular,home,Frisco Red-VN,10145,1,11,L,,,,McKinney
+2016-summer,varsity,70278,2016-06-12,17:45,regular,away,McKinney 2-VN,10149,3,2,W,,,,McKinney
+2016-summer,junior-varsity,70279,2016-06-12,18:00,regular,home,McKinney 2-JVN,10165,9,0,W,,,,Plano
+2016-summer,junior-varsity,70288,2016-06-19,16:00,regular,away,Frisco White-JVN,10160,2,3,L,TRUE,TRUE,,Fifth Third Arena (Frisco)
+2016-summer,varsity,70297,2016-06-19,18:00,regular,home,Lovejoy-VN,10147,2,6,L,,,,Plano
+2016-summer,junior-varsity,70304,2016-06-26,15:00,regular,away,Plano West-JVN,10168,1,5,L,,,,Plano
+2016-summer,varsity,70318,2016-06-26,19:30,regular,away,Plano East-VN,10150,0,3,L,,,,McKinney
+2016-summer,varsity,70323,2016-07-10,16:00,regular,home,Plano West-VN,10152,0,12,L,,,,Fifth Third Arena (Frisco)
+2016-summer,junior-varsity,70331,2016-07-10,18:00,regular,home,Prosper-JVN,10169,0,10,L,,,,Plano
+2016-summer,varsity,70342,2016-07-17,16:30,regular,home,Frisco White-VN,10146,2,9,L,,,,Plano
+2016-summer,junior-varsity,70346,2016-07-17,17:30,regular,home,Frisco Black-JVN,10161,1,8,L,,,,Fifth Third Arena (Frisco)
+2016-leveling-festival,varsity,86884,2016-09-10,14:15,other,away,Denton County-VS,12943,0,13,L,,,,Farmers Branch
+2016-leveling-festival,varsity,86906,2016-09-11,09:45,other,home,Flower Mound/Marcus-VS,12944,1,4,L,,,,Fifth Third Arena (Frisco)
+2016-leveling-festival,varsity,86927,2016-09-11,16:45,other,away,Frisco-VS,12945,1,4,L,,,,Fifth Third Arena (Frisco)
+2016-2017,varsity,90682,2016-09-29,21:00,regular,away,McKinney-VS,13794,4,0,W,,,,McKinney
+2016-2017,varsity,92195,2016-10-06,20:45,regular,away,Plano East-VS,13795,5,7,L,,,,Richardson
+2016-2017,varsity,92215,2016-10-13,21:00,regular,away,Frisco-VS,13791,0,7,L,,,,McKinney
+2016-2017,varsity,92232,2016-10-20,20:15,regular,home,Mansfield-VS,13793,0,11,L,,,,Plano
+2016-2017,varsity,92251,2016-10-27,20:00,regular,away,Prosper-VS,13797,7,1,W,,,,McKinney
+2016-2017,varsity,92270,2016-11-03,19:00,regular,away,Highland Park-VS,13792,4,3,W,,,,Richardson
+2016-2017,varsity,92287,2016-11-10,18:30,regular,home,Flower Mound/Marcus-VS,13790,2,6,L,,,,Plano
+2016-2017,varsity,92308,2016-11-17,18:30,regular,home,McKinney-VS,13794,7,1,W,,,,Plano
+2016-2017,varsity,92327,2016-12-01,18:30,regular,home,Plano East-VS,13795,2,5,L,,,,Plano
+2016-2017,varsity,92348,2016-12-08,18:30,regular,home,Frisco-VS,13791,3,2,W,,,,Plano
+2016-2017,varsity,92369,2016-12-15,19:00,regular,away,Mansfield-VS,13793,0,1,,,,Forfeit,
+2016-2017,varsity,92392,2017-01-05,20:15,regular,home,Prosper-VS,13797,6,3,W,,,,Plano
+2016-2017,varsity,92409,2017-01-19,19:00,regular,home,Highland Park-VS,13792,5,4,W,,,,Richardson
+2016-2017,varsity,92427,2017-01-26,18:30,regular,away,Flower Mound/Marcus-VS,13790,6,3,W,,,,Farmers Branch
+2016-2017,varsity,92455,2017-02-02,21:00,regular,away,McKinney-VS,13794,1,2,L,TRUE,TRUE,,McKinney
+2016-2017,varsity,92473,2017-02-09,20:45,regular,away,Plano East-VS,13795,6,3,W,,,,Richardson
+2016-2017,varsity,92488,2017-02-23,18:30,regular,home,Frisco-VS,13791,4,6,L,,,,Plano
+2016-2017,varsity,92512,2017-03-02,19:15,regular,away,Mansfield-VS,13793,8,7,W,TRUE,TRUE,,NYTEX Sports Centre
+2017-city-championships,varsity,107609,2017-03-20,20:45,playoffs,away,Frisco-VS,17161,3,2,W,TRUE,,,Richardson
+2017-city-championships,varsity,107610,2017-03-21,19:00,playoffs,away,Mansfield-VS,17166,0,6,L,,,,Richardson
+2017-summer,varsity,114490,2017-04-30,13:30,regular,away,McKinney Gray-VN,18722,0,4,L,,,,McKinney
+2017-summer,junior-varsity,114495,2017-04-30,19:15,regular,away,Plano East-JVN,18737,4,8,L,,,,McKinney
+2017-summer,varsity,114502,2017-05-07,18:00,regular,away,Frisco Red-VN,18716,5,4,W,TRUE,TRUE,,Plano
+2017-summer,junior-varsity,114503,2017-05-07,19:30,regular,home,Frisco Red-JVN,18734,2,5,L,,,,Plano
+2017-summer,junior-varsity,114506,2017-05-14,14:15,regular,away,Frisco White-JVN,18735,0,6,L,,,,Fifth Third Arena (Frisco)
+2017-summer,varsity,114513,2017-05-14,19:30,regular,home,Plano West-VN,18725,4,7,L,,,,Plano
+2017-summer,varsity,114516,2017-05-21,15:00,regular,home,Lovejoy-VN,18724,6,0,W,,,,McKinney
+2017-summer,junior-varsity,114523,2017-05-21,18:15,regular,home,Allen-JVN,18736,9,2,W,,,,Plano
+2017-summer,varsity,114526,2017-06-04,15:30,regular,away,Frisco White-VN,18718,5,6,L,,,,Fifth Third Arena (Frisco)
+2017-summer,junior-varsity,114529,2017-06-04,18:00,regular,home,Prosper-JVN,18739,4,9,L,,,,Plano
+2017-summer,varsity,114533,2017-06-11,14:45,regular,home,Allen-VN,18719,4,3,W,,,,Fifth Third Arena (Frisco)
+2017-summer,junior-varsity,114536,2017-06-11,17:00,regular,away,McKinney-JVN,18738,4,3,W,,,,McKinney
+2017-summer,junior-varsity,114547,2017-06-18,18:00,regular,home,Plano West-JVN,18740,1,2,L,,,,Plano
+2017-summer,varsity,114549,2017-06-18,19:30,regular,away,Plano East-VN,18720,4,3,W,TRUE,TRUE,,Plano
+2017-summer,junior-varsity,114551,2017-06-25,14:45,regular,away,Frisco Red-JVN,18734,2,4,L,,,,Fifth Third Arena (Frisco)
+2017-summer,varsity,114558,2017-06-25,19:15,regular,home,Frisco Black-VN,18717,3,4,L,TRUE,TRUE,,McKinney
+2017-summer,varsity,114560,2017-07-09,13:45,regular,away,McKinney Blue-VN,18721,3,2,W,,,,McKinney
+2017-summer,junior-varsity,114567,2017-07-09,19:30,regular,home,Frisco White-JVN,18735,5,4,W,TRUE,TRUE,,Plano
+2017-summer,junior-varsity,114574,2017-07-16,18:00,regular,away,Allen-JVN,18736,8,1,W,,,,McKinney
+2017-summer,varsity,114577,2017-07-16,19:30,regular,home,Frisco White-VN,18718,1,8,L,,,,Plano
+2017-leveling-festival,junior-varsity,134718,2017-09-09,06:45,regular,away,Frisco-JV,22017,0,6,L,,,,Fifth Third Arena (Frisco)
+2017-leveling-festival,junior-varsity,134724,2017-09-09,12:45,regular,home,Denton County-JV,22015,2,8,L,,,,Richardson
+2017-leveling-festival,varsity,134729,2017-09-09,15:00,regular,home,Frisco-VS,21993,0,13,L,,,,McKinney
+2017-leveling-festival,varsity,134755,2017-09-10,10:45,regular,home,Plano East-VS,21997,2,8,L,,,,Plano
+2017-leveling-festival,junior-varsity,134765,2017-09-10,13:30,regular,home,Flower Mound/Marcus-JV,22016,3,5,L,,,,Fifth Third Arena (Frisco)
+2017-leveling-festival,varsity,134770,2017-09-10,15:00,regular,away,Grapevine/Colleyville-VS,21994,0,12,L,,,,Euless
+2017-2018,junior-varsity,137783,2017-09-24,18:00,regular,home,Richardson/Rockwall-JVS,24131,5,4,W,TRUE,,,Plano
+2017-2018,varsity,137796,2017-09-28,20:45,regular,away,Frisco-VS,24100,3,5,L,,,,Fifth Third Arena (Frisco)
+2017-2018,junior-varsity,137811,2017-10-01,20:00,regular,away,Birdville-JVS,24117,6,5,W,TRUE,TRUE,,Euless
+2017-2018,varsity,137815,2017-10-05,19:15,regular,home,Allen-VS,24097,6,7,L,TRUE,,,Plano
+2017-2018,junior-varsity,139745,2017-10-08,17:00,regular,away,Flower Mound/Marcus-JVS,24119,6,4,W,,,,Farmers Branch
+2017-2018,varsity,139759,2017-10-12,21:00,regular,home,Coppell-VS,24096,2,9,L,,,,Plano
+2017-2018,junior-varsity,139760,2017-10-15,15:30,regular,away,Keller-JVS,24124,3,4,L,,,,Euless
+2017-2018,varsity,139780,2017-10-19,21:00,regular,home,Denton County-VS,24098,0,12,L,,,,Plano
+2017-2018,junior-varsity,139786,2017-10-22,18:00,regular,home,Mansfield-JVS,24125,4,6,L,,,,Plano
+2017-2018,varsity,139800,2017-10-26,20:45,regular,away,Mansfield-VS,24103,0,9,L,,,,Euless
+2017-2018,junior-varsity,139812,2017-10-29,19:00,regular,away,Richardson/Rockwall-JVS,24131,2,4,L,,,,Richardson
+2017-2018,junior-varsity,139833,2017-11-05,19:30,regular,home,Birdville-JVS,24117,0,6,L,,,,Plano
+2017-2018,varsity,139839,2017-11-09,19:30,regular,away,Plano East-VS,24104,0,8,L,,,,Plano
+2017-2018,junior-varsity,139850,2017-11-12,18:00,regular,home,Flower Mound/Marcus-JVS,24119,4,2,W,,,,Fifth Third Arena (Frisco)
+2017-2018,varsity,139855,2017-11-12,19:30,regular,home,Allen-VS,24097,1,13,L,,,,Plano
+2017-2018,varsity,139859,2017-11-16,19:00,regular,away,Grapevine/Colleyville-VS,24101,1,10,L,,,,Euless
+2017-2018,junior-varsity,139875,2017-11-19,19:30,regular,home,Keller-JVS,24124,5,6,L,TRUE,TRUE,,Plano
+2017-2018,junior-varsity,139880,2017-11-26,17:00,regular,away,Mansfield-JVS,24125,1,8,L,,,,Euless
+2017-2018,varsity,139894,2017-11-30,19:15,regular,home,Flower Mound/Marcus-VS,24099,2,12,L,,,,Plano
+2017-2018,junior-varsity,139908,2017-12-03,19:30,regular,home,Richardson/Rockwall-JVS,24131,9,3,W,,,,Plano
+2017-2018,varsity,139916,2017-12-07,20:30,regular,home,Frisco-VS,24100,1,8,L,,,,Farmers Branch
+2017-2018,junior-varsity,139924,2017-12-10,17:30,regular,home,Birdville-JVS,24117,3,7,L,,,,Plano
+2017-2018,varsity,139939,2017-12-14,20:45,regular,away,Allen-VS,24097,1,11,L,,,,Richardson
+2017-2018,junior-varsity,139948,2017-12-17,18:30,regular,away,Flower Mound/Marcus-JVS,24119,0,3,L,,,,Farmers Branch
+2017-2018,varsity,139954,2018-01-04,18:45,regular,away,Coppell-VS,24096,3,8,L,,,,Farmers Branch
+2017-2018,junior-varsity,139961,2018-01-07,15:30,regular,away,Keller-JVS,24124,1,5,L,,,,Euless
+2017-2018,varsity,139978,2018-01-11,19:15,regular,home,Flower Mound/Marcus-VS,24099,1,8,L,,,,Plano
+2017-2018,varsity,139982,2018-01-18,18:45,regular,away,Denton County-VS,24098,3,10,L,,,,Farmers Branch
+2017-2018,junior-varsity,139993,2018-01-21,17:00,regular,away,Mansfield-JVS,24125,0,0,,,,Forfeit,Euless
+2017-2018,varsity,140000,2018-01-21,19:30,regular,away,Plano East-VS,24104,0,7,L,,,,Plano
+2017-2018,varsity,140010,2018-01-25,21:00,regular,home,Mansfield-VS,24103,4,9,L,,,,Plano
+2017-2018,junior-varsity,140020,2018-01-28,19:00,regular,away,Richardson/Rockwall-JVS,24131,4,8,L,,,,Richardson
+2017-2018,varsity,140032,2018-02-01,21:00,regular,home,Grapevine/Colleyville-VS,24101,1,11,L,,,,Plano
+2017-2018,junior-varsity,140045,2018-02-04,19:30,regular,home,Flower Mound/Marcus-JVS,24119,1,5,L,,,,Plano
+2017-2018,junior-varsity,140061,2018-02-11,18:00,regular,home,Mansfield-JVS,24125,0,8,L,,,,Plano
+2017-2018,varsity,140071,2018-02-15,19:15,regular,home,Plano East-VS,24104,1,7,L,,,,Plano
+2018-summer,junior-varsity,169499,2018-04-29,18:15,regular,away,Frisco Red-JVN,32607,4,2,W,,,,Plano
+2018-summer,varsity,169502,2018-04-29,19:45,regular,home,Plano East-VN,32645,7,2,W,,,,Plano
+2018-summer,varsity,169503,2018-05-06,14:00,regular,away,Frisco Red-VN,32646,4,5,L,TRUE,TRUE,,Fifth Third Arena (Frisco)
+2018-summer,junior-varsity,169516,2018-05-06,18:00,regular,home,Plano East-JVN,32606,3,0,W,,,,Plano
+2018-summer,varsity,169520,2018-05-13,14:00,regular,home,Prosper-VN,32644,5,1,W,,,,Fifth Third Arena (Frisco)
+2018-summer,junior-varsity,169524,2018-05-13,15:30,regular,away,Frisco White-JVN,32608,2,8,L,,,,McKinney
+2018-summer,junior-varsity,169544,2018-05-20,17:45,regular,home,Frisco Black-JVN,32609,1,3,L,,,,McKinney
+2018-summer,varsity,169548,2018-05-20,19:00,regular,away,Frisco White-VN,32647,2,3,L,,,,McKinney
+2018-summer,junior-varsity,169565,2018-06-03,18:00,regular,home,Prosper-JVN,32605,2,4,L,,,,Plano
+2018-summer,varsity,169568,2018-06-03,19:15,regular,away,McKinney Blue-VN,32640,7,4,W,,,,McKinney
+2018-summer,junior-varsity,169585,2018-06-10,18:00,regular,away,Plano West-JVN,32604,1,3,L,TRUE,TRUE,,Plano
+2018-summer,varsity,169588,2018-06-10,19:30,regular,home,McKinney Gray-VN,32641,1,5,L,,,,McKinney
+2018-summer,junior-varsity,169597,2018-06-17,16:45,regular,away,McKinney-JVN,32602,3,4,L,TRUE,TRUE,,McKinney
+2018-summer,varsity,169605,2018-06-17,19:15,regular,home,Plano West-VN,32643,4,8,L,,,,Plano
+2018-summer,varsity,169608,2018-06-24,12:15,regular,away,Frisco Red-VN,32646,1,6,L,,,,Fifth Third Arena (Frisco)
+2018-summer,junior-varsity,169615,2018-06-24,16:00,regular,home,Frisco Red-JVN,32607,2,3,L,,,,Richardson
+2018-summer,junior-varsity,169628,2018-07-08,15:30,regular,away,Plano East-JVN,32606,8,1,W,,,,Richardson
+2018-summer,varsity,169639,2018-07-08,19:00,regular,home,Plano East-VN,32645,10,2,W,,,,Richardson
+2018-summer,junior-varsity,169650,2018-07-15,15:30,regular,home,McKinney-JVN,32602,0,4,L,,,,Richardson
+2018-summer,varsity,169660,2018-07-15,18:15,regular,away,Plano West-VN,32643,0,19,L,,,,Farmers Branch
+2018-leveling-festival,varsity,194109,2018-09-08,12:30,other,home,Frisco-VS,38919,1,2,L,,,,Plano
+2018-leveling-festival,junior-varsity,194135,2018-09-08,19:45,other,away,Frisco-JVS,38945,7,1,W,,,,Fifth Third Arena (Frisco)
+2018-leveling-festival,varsity,194140,2018-09-09,07:30,other,home,Denton County-VS,38917,2,5,L,,,,Richardson
+2018-leveling-festival,varsity,194151,2018-09-09,11:15,other,away,Highland Park-VS,38920,1,10,L,,,,Richardson
+2018-leveling-festival,junior-varsity,194154,2018-09-09,12:00,other,home,Highland Park-JVS,38947,4,3,W,TRUE,TRUE,,Plano
+2018-leveling-festival,junior-varsity,194166,2018-09-09,15:30,other,away,Lovejoy-JVS,38949,8,2,W,,,,Richardson
+2018-2019,varsity,198242,2018-09-20,20:30,regular,away,Flower Mound/Marcus-VS,41096,3,6,L,,,,Farmers Branch
+2018-2019,junior-varsity,198250,2018-09-23,16:00,regular,home,Plano West-JVG,41119,0,6,L,,,,Richardson
+2018-2019,varsity,198269,2018-09-27,19:15,regular,away,Southlake Carroll-VS,41103,1,5,L,,,,Mansfield
+2018-2019,junior-varsity,198277,2018-09-30,15:30,regular,away,Birdville-JVG,41116,2,12,L,,,,Euless
+2018-2019,varsity,198295,2018-10-04,20:00,regular,home,Denton County-VS,41097,2,6,L,,,,Plano
+2018-2019,junior-varsity,198312,2018-10-07,19:30,regular,home,Frisco-JVG,41115,1,8,L,,,,Plano
+2018-2019,varsity,203502,2018-10-11,19:15,regular,away,Mansfield-VS,41101,5,4,W,,,,Mansfield
+2018-2019,junior-varsity,203731,2018-10-14,17:30,regular,away,Jesuit-JVG,41117,5,6,L,,,,Richardson
+2018-2019,varsity,203506,2018-10-18,20:00,regular,away,Frisco-VS,41098,6,5,W,,,,Plano
+2018-2019,junior-varsity,203736,2018-10-21,19:15,regular,away,Southlake Carroll-JVG,41136,2,4,L,,,,Farmers Branch
+2018-2019,varsity,203508,2018-10-25,20:00,regular,home,Flower Mound/Marcus-VS,41096,5,3,W,,,,Plano
+2018-2019,junior-varsity,203741,2018-10-28,18:00,regular,home,McKinney-JVG,41118,1,5,L,,,,Plano
+2018-2019,varsity,203511,2018-11-01,20:30,regular,home,Southlake Carroll-VS,41103,0,4,L,,,,Plano
+2018-2019,junior-varsity,203744,2018-11-04,16:30,regular,away,Richardson/Rockwall-JVG,41135,3,6,L,,,,Richardson
+2018-2019,varsity,203514,2018-11-08,20:30,regular,away,Denton County-VS,41097,1,8,L,,,,Farmers Branch
+2018-2019,junior-varsity,203750,2018-11-11,18:30,regular,away,Plano West-JVG,41119,3,5,L,,,,Plano
+2018-2019,varsity,203516,2018-11-15,20:00,regular,home,Mansfield-VS,41101,0,5,L,,,,Plano
+2018-2019,junior-varsity,203753,2018-11-18,18:00,regular,home,Birdville-JVG,41116,1,9,L,,,,Plano
+2018-2019,junior-varsity,203756,2018-11-25,17:00,regular,away,Frisco-JVG,41115,1,6,L,,,,Fifth Third Arena (Frisco)
+2018-2019,varsity,203520,2018-11-29,20:00,regular,home,Frisco-VS,41098,3,8,L,,,,Plano
+2018-2019,junior-varsity,203762,2018-12-02,19:30,regular,home,Jesuit-JVG,41117,3,10,L,,,,Plano
+2018-2019,varsity,203522,2018-12-06,18:45,regular,away,Flower Mound/Marcus-VS,41096,3,4,L,,,,Farmers Branch
+2018-2019,junior-varsity,203766,2018-12-09,19:15,regular,home,Southlake Carroll-JVG,41136,4,7,L,,,,Fifth Third Arena (Frisco)
+2018-2019,varsity,203527,2018-12-13,20:45,regular,away,Southlake Carroll-VS,41103,1,7,L,,,,Euless
+2018-2019,junior-varsity,203768,2018-12-16,16:15,regular,away,McKinney-JVG,41118,4,2,W,,,,McKinney
+2018-2019,varsity,203529,2019-01-03,20:00,regular,home,Denton County-VS,41097,0,7,L,,,,Plano
+2018-2019,junior-varsity,203771,2019-01-06,18:00,regular,home,Richardson/Rockwall-JVG,41135,7,4,W,,,,Plano
+2018-2019,varsity,203532,2019-01-10,20:00,regular,home,Mansfield-VS,41101,6,3,W,,,,Plano
+2018-2019,junior-varsity,203778,2019-01-13,18:00,regular,home,Plano West-JVG,41119,2,3,L,,,,Plano
+2018-2019,varsity,203536,2019-01-24,20:45,regular,away,Frisco-VS,41098,2,5,L,,,,McKinney
+2018-2019,junior-varsity,203779,2019-01-27,15:30,regular,away,Birdville-JVG,41116,5,9,L,,,,Euless
+2018-2019,varsity,203539,2019-01-31,20:30,regular,home,Flower Mound/Marcus-VS,41096,8,2,W,,,,Plano
+2018-2019,junior-varsity,203786,2019-02-03,15:00,regular,home,Frisco-JVG,41115,5,6,L,,,,Plano
+2018-2019,varsity,203540,2019-02-07,20:00,regular,home,Denton County-VS,41097,3,4,L,TRUE,,,Plano
+2018-2019,junior-varsity,203787,2019-02-10,14:15,regular,away,Jesuit-JVG,41117,1,3,L,,,,Plano
+2018-2019,varsity,203544,2019-02-14,19:15,regular,away,Mansfield-VS,41101,3,2,W,TRUE,,,Mansfield
+2019-city-championships,varsity,227378,2019-02-21,18:45,playoffs,away,Southlake Carroll-VS,49439,0,8,L,,,,Farmers Branch
+2019-summer,varsity,242338,2019-04-28,15:00,regular,home,McKinney-VN,54937,1,4,L,,,,Fifth Third Arena (Frisco)
+2019-summer,junior-varsity,242340,2019-04-28,16:30,regular,away,Frisco Black-JVN,54922,5,0,W,,,,Fifth Third Arena (Frisco)
+2019-summer,junior-varsity,242347,2019-05-05,13:30,regular,away,Frisco Red-JVN,54923,0,2,L,,,,Fifth Third Arena (Frisco)
+2019-summer,varsity,242354,2019-05-05,17:45,regular,away,Prosper-VN,54934,6,9,L,,,,McKinney
+2019-summer,junior-varsity,242360,2019-05-12,15:00,regular,home,Frisco White-JVN,54924,6,3,W,,,,Fifth Third Arena (Frisco)
+2019-summer,varsity,242359,2019-05-12,15:00,regular,away,Plano East-VN,54938,5,6,L,TRUE,TRUE,,Plano
+2019-summer,junior-varsity,242369,2019-05-19,13:45,regular,home,Highland Park-JVN,54916,6,3,W,,,,Plano
+2019-summer,varsity,242371,2019-05-19,15:00,regular,home,John Paul II-VN,54940,9,4,W,,,,Plano
+2019-summer,varsity,242382,2019-06-02,15:00,regular,home,Highland Park-VN,54936,4,5,L,,,,Plano
+2019-summer,junior-varsity,242386,2019-06-02,18:30,regular,away,Jesuit-JVN,54921,4,3,W,,,,McKinney
+2019-summer,junior-varsity,242389,2019-06-09,13:15,regular,home,Lovejoy-JVN,54919,5,1,W,,,,Plano
+2019-summer,varsity,242391,2019-06-09,13:45,regular,home,Jesuit-VN,54941,3,10,L,,,,Plano
+2019-summer,junior-varsity,242408,2019-06-16,18:00,regular,away,McKinney-JVN,54917,7,2,W,,,,McKinney
+2019-summer,varsity,242410,2019-06-16,20:45,regular,away,Allen-VN,54935,4,3,W,TRUE,TRUE,,McKinney
+2019-summer,junior-varsity,242413,2019-06-23,13:45,regular,home,Allen-JVN,54915,9,0,W,,,,Plano
+2019-summer,varsity,242417,2019-06-23,16:30,regular,away,Frisco Black-VN,54942,4,6,L,,,,Fifth Third Arena (Frisco)
+2019-summer,junior-varsity,242422,2019-06-30,13:00,regular,home,Prosper-JVN,54914,8,0,W,,,,Plano
+2019-summer,varsity,242428,2019-06-30,16:30,regular,away,Frisco Red-VN,54943,4,5,L,,,,Fifth Third Arena (Frisco)
+2019-summer,junior-varsity,242434,2019-07-14,13:00,regular,away,Plano West-JVN,54913,4,0,W,,,,Plano
+2019-summer,varsity,242436,2019-07-14,13:45,regular,home,Frisco Black-VN,54942,2,8,L,,,,Plano
+2019-summer,junior-varsity,255185,2019-07-21,16:45,playoffs,home,Jesuit-JVN,54921,3,5,L,,,,McKinney
+2019-leveling-festival,junior-varsity,267796,2019-09-07,08:15,regular,away,Highland Park-JVS,62975,2,1,W,,,,Richardson
+2019-leveling-festival,varsity,267804,2019-09-07,12:30,regular,home,Frisco-VS,62953,2,2,T,,,,Plano
+2019-leveling-festival,junior-varsity,267824,2019-09-07,17:45,regular,home,Keller-JVS,62976,6,1,W,,,,McKinney
+2019-leveling-festival,varsity,267844,2019-09-08,10:30,regular,away,Keller-VS,62954,1,3,L,,,,Euless
+2019-leveling-festival,junior-varsity,267848,2019-09-08,12:00,regular,home,McKinney-JVS,62977,1,3,L,,,,Plano
+2019-leveling-festival,varsity,267860,2019-09-08,14:30,regular,home,Mansfield-VS,62955,4,7,L,,,,Plano
+2019-2020,varsity,273578,2019-09-19,20:45,regular,home,Texas Girls HS Hockey-VS2,65410,1,2,L,,,,Plano
+2019-2020,junior-varsity,273589,2019-09-22,17:30,regular,away,Jesuit-JVG,65422,3,2,W,,,,Richardson
+2019-2020,varsity,273601,2019-09-26,20:00,regular,home,Birdville-VS2,65408,1,4,L,,,,Plano
+2019-2020,junior-varsity,273616,2019-09-29,17:00,regular,home,McKinney-JVG,65426,6,4,W,,,,Plano
+2019-2020,varsity,273629,2019-10-03,20:45,regular,away,Grapevine/Colleyville-VS2,65411,8,5,W,,,,Euless
+2019-2020,junior-varsity,273640,2019-10-06,17:30,regular,away,Highland Park-JVG,65425,4,5,L,TRUE,,,Richardson
+2019-2020,varsity,273652,2019-10-10,19:30,regular,away,Arlington/Midlothian-VS2,65412,5,6,L,,,,Mansfield
+2019-2020,junior-varsity,273662,2019-10-13,15:30,regular,home,Frisco Black-JVG,65421,5,8,L,,,,Plano
+2019-2020,varsity,273675,2019-10-13,19:00,regular,away,Plano East-VS2,65413,4,3,W,,,,Richardson
+2019-2020,varsity,273687,2019-10-17,20:30,regular,home,Denton County-VS2,65407,2,3,L,,,,Plano
+2019-2020,junior-varsity,273692,2019-10-20,16:45,regular,home,Frisco Red-JVG,65423,6,2,W,,,,Plano
+2019-2020,varsity,279940,2019-10-24,19:00,regular,away,Birdville-VS2,65408,3,1,W,,,,Euless
+2019-2020,junior-varsity,280117,2019-10-27,19:45,regular,away,Allen-JVG,65419,2,6,L,,,,Fifth Third Arena (Frisco)
+2019-2020,varsity,279953,2019-10-31,19:15,regular,away,Denton County-VS2,65407,3,7,L,,,,McKinney
+2019-2020,junior-varsity,280120,2019-11-03,18:30,regular,home,Flower Mound/Marcus Black-JVG,65420,1,11,L,,,,Plano
+2019-2020,varsity,279966,2019-11-07,20:00,regular,home,Grapevine/Colleyville-VS2,65411,2,1,W,TRUE,,,Plano
+2019-2020,junior-varsity,280124,2019-11-10,17:30,regular,away,Flower Mound/Marcus Silver-JVG,65424,2,4,L,,,,Farmers Branch
+2019-2020,varsity,279981,2019-11-14,20:00,regular,home,Arlington/Midlothian-VS2,65412,6,2,W,,,,Plano
+2019-2020,junior-varsity,280132,2019-11-17,15:15,regular,home,Jesuit-JVG,65422,1,4,L,,,,Richardson
+2019-2020,junior-varsity,280135,2019-11-24,14:00,regular,away,Plano West-JVG,65428,6,5,W,,,,Plano
+2019-2020,junior-varsity,280142,2019-12-01,18:00,regular,away,McKinney-JVG,65426,2,1,W,,,,McKinney
+2019-2020,varsity,280009,2019-12-05,20:15,regular,away,Texas Girls HS Hockey-VS2,65410,8,1,W,,,,Farmers Branch
+2019-2020,junior-varsity,280145,2019-12-08,17:00,regular,home,Highland Park-JVG,65425,5,4,W,TRUE,TRUE,,Plano
+2019-2020,varsity,280015,2019-12-12,20:00,regular,home,Plano East-VS2,65413,7,2,W,,,,Plano
+2019-2020,junior-varsity,280152,2019-12-15,18:15,regular,away,Frisco Black-JVG,65421,1,6,L,,,,Fifth Third Arena (Frisco)
+2019-2020,junior-varsity,280156,2020-01-05,16:45,regular,away,Frisco Red-JVG,65423,5,4,W,TRUE,,,Fifth Third Arena (Frisco)
+2019-2020,varsity,280049,2020-01-09,20:45,regular,away,Birdville-VS2,65408,2,7,L,,,,Euless
+2019-2020,junior-varsity,280161,2020-01-12,18:15,regular,home,Allen-JVG,65419,1,7,L,,,,Plano
+2019-2020,varsity,280054,2020-01-12,19:30,regular,away,Plano East-VS2,65413,3,6,L,,,,McKinney
+2019-2020,varsity,280061,2020-01-23,20:00,regular,home,Denton County-VS2,65407,4,3,W,,,,Plano
+2019-2020,junior-varsity,280164,2020-01-26,16:00,regular,away,Flower Mound/Marcus Black-JVG,65420,1,10,L,,,,Farmers Branch
+2019-2020,varsity,280068,2020-01-30,19:00,regular,away,Grapevine/Colleyville-VS2,65411,1,4,L,,,,Euless
+2019-2020,varsity,280093,2020-02-02,13:30,regular,home,Texas Girls HS Hockey-VS2,65410,9,0,W,,,,Valley Ranch
+2019-2020,junior-varsity,280169,2020-02-02,16:00,regular,home,Flower Mound/Marcus Silver-JVG,65424,3,1,W,,,,Plano
+2019-2020,varsity,280083,2020-02-06,20:00,regular,home,Arlington/Midlothian-VS2,65412,6,3,W,,,,Plano
+2019-2020,junior-varsity,280173,2020-02-09,15:15,regular,home,Plano West-JVG,65428,2,3,L,TRUE,TRUE,,Plano
+2020-city-championships,junior-varsity,305143,2020-02-23,18:15,playoffs,away,Highland Park-JVG,74127,1,3,L,,,,McKinney
+2020-summer,junior-varsity,321254,2020-06-21,14:15,regular,home,Plano West-JVN,82430,5,9,L,,,,Plano
+2020-summer,varsity,321264,2020-06-21,17:45,regular,away,Lovejoy-VN,82420,13,2,W,,,,McKinney
+2020-summer,varsity,321279,2020-06-28,15:35,regular,home,Allen-VN,82421,7,3,W,,,,Plano
+2020-summer,junior-varsity,321285,2020-06-28,18:15,regular,away,Allen-JVN,82433,1,2,L,TRUE,TRUE,,McKinney
+2020-summer,junior-varsity,322066,2020-07-09,18:00,regular,home,Frisco Black-JVN,82435,3,9,L,,,,Plano
+2020-summer,varsity,322067,2020-07-09,18:30,regular,away,Frisco Black-VN,82424,8,5,W,,,,McKinney
+2020-summer,junior-varsity,322083,2020-07-12,12:55,regular,away,Frisco Red-JVN,82436,6,1,W,,,,Farmers Branch
+2020-summer,varsity,322094,2020-07-12,15:35,regular,home,Frisco Red-VN,82423,3,4,L,,,,Plano
+2020-summer,junior-varsity,322111,2020-07-16,19:20,regular,home,Prosper Green-JVN,82431,2,3,L,TRUE,TRUE,,Plano
+2020-summer,varsity,322116,2020-07-16,20:30,regular,away,Jesuit-VN,82417,3,5,L,,,,Richardson
+2020-summer,varsity,322136,2020-07-19,15:35,regular,home,Plano West-VN,82418,5,8,L,,,,Plano
+2020-summer,junior-varsity,322141,2020-07-19,17:45,regular,away,Prosper White-JVN,82432,3,4,L,TRUE,TRUE,,McKinney
+2020-summer,junior-varsity,322155,2020-07-23,19:20,regular,home,Jesuit-JVN,82429,3,4,L,,,,Plano
+2020-summer,varsity,322162,2020-07-23,21:15,regular,away,Prosper-VN,82419,3,4,L,,,,McKinney
+2020-summer,junior-varsity,322169,2020-07-26,13:00,regular,away,Frisco White-JVN,82437,5,2,W,,,,Fifth Third Arena (Frisco)
+2020-summer,varsity,322181,2020-07-26,17:10,regular,home,Frisco White-VN,82425,3,8,L,,,,Plano
+2020-summer,junior-varsity,322190,2020-07-30,17:45,regular,home,McKinney-JVN,82438,5,4,W,TRUE,TRUE,,Plano
+2020-summer,varsity,322197,2020-07-30,21:00,regular,away,McKinney-VN,82426,4,5,L,,,,McKinney
+2020-summer,junior-varsity,322212,2020-08-02,13:00,regular,away,Plano East-JVN,82434,3,2,W,TRUE,TRUE,,Plano
+2020-summer,varsity,322216,2020-08-02,14:30,regular,home,Plano East-VN,82422,5,10,L,,,,Plano
+2020-leveling-festival,junior-varsity,336806,2020-09-12,08:00,regular,away,Coppell-JVS,94069,6,3,W,,,,Richardson
+2020-leveling-festival,varsity,336824,2020-09-12,13:45,regular,home,Denton County-VS,94033,3,1,W,,,,Euless
+2020-leveling-festival,junior-varsity,336834,2020-09-12,16:00,regular,home,Flower Mound/Marcus-JVS,94070,4,6,L,,,,Richardson
+2020-leveling-festival,varsity,336857,2020-09-13,09:00,regular,away,Birdville-VS,94032,0,5,L,,,,Mansfield
+2020-leveling-festival,junior-varsity,336869,2020-09-13,12:00,regular,away,Frisco East-JVS,94071,2,2,T,,,,Fifth Third Arena (Frisco)
+2020-leveling-festival,varsity,336886,2020-09-13,19:30,regular,home,Allen-VS,94031,2,4,L,,,,Euless
+2020-2021,varsity,342137,2020-09-24,19:15,regular,home,Grapevine/Colleyville-VS,97832,2,5,L,,,,Plano
+2020-2021,junior-varsity,342156,2020-09-27,15:30,regular,home,Flower Mound/Marcus-JVS,97857,5,6,,,,Forfeit,Plano
+2020-2021,varsity,342167,2020-10-01,19:15,regular,away,Plano East-VS,97838,7,6,W,,,,Plano
+2020-2021,junior-varsity,342176,2020-10-04,15:30,regular,away,Frisco West-JVS,97858,1,0,W,,,,Fifth Third Arena (Frisco)
+2020-2021,varsity,342193,2020-10-08,19:15,regular,home,Prosper-VS,97837,3,6,L,,,,Plano
+2020-2021,varsity,348979,2020-10-15,19:15,regular,home,Birdville-VS,97830,2,3,L,,,,Plano
+2020-2021,junior-varsity,348991,2020-10-18,15:30,regular,home,Grapevine/Colleyville-JVS,97859,6,2,W,,,,Plano
+2020-2021,varsity,349006,2020-10-22,20:00,regular,away,Richardson/Rockwall-VS,97834,4,3,W,,,,Plano
+2020-2021,junior-varsity,349017,2020-10-25,14:00,regular,away,Coppell-JVS,97856,7,2,W,,,,Farmers Branch
+2020-2021,varsity,349030,2020-10-29,18:45,regular,away,Frisco Black-VS,97831,8,0,W,,,,Fifth Third Arena (Frisco)
+2020-2021,junior-varsity,349042,2020-11-01,13:45,regular,home,Southlake Carroll-JVS,97863,7,1,W,,,,Plano
+2020-2021,varsity,349063,2020-11-05,20:15,regular,home,Frisco Red-VS,97835,5,1,W,,,,Plano
+2020-2021,junior-varsity,349081,2020-11-08,17:30,regular,away,Prosper-JVS,97862,2,4,L,,,,McKinney
+2020-2021,varsity,349093,2020-11-12,21:15,regular,away,Allen-VS,97829,5,3,W,,,,McKinney
+2020-2021,junior-varsity,349096,2020-11-15,15:15,regular,home,Highland Park-JVS,97860,8,3,W,,,,Richardson
+2020-2021,varsity,349114,2020-11-19,20:00,regular,home,Arlington/Midlothian-VS,97836,6,2,W,,,,Plano
+2020-2021,junior-varsity,349140,2020-11-29,12:45,regular,home,Frisco West-JVS,97858,0,3,L,,,,Fifth Third Arena (Frisco)
+2020-2021,junior-varsity,349169,2020-12-06,15:30,regular,away,Grapevine/Colleyville-JVS,97859,9,1,W,,,,Euless
+2020-2021,varsity,349188,2020-12-10,21:00,regular,home,Plano East-VS,97838,4,5,L,,,,Richardson
+2020-2021,junior-varsity,349191,2020-12-13,14:00,regular,home,Coppell-JVS,97856,5,1,W,,,,Plano
+2020-2021,varsity,349213,2020-12-17,21:15,regular,away,Prosper-VS,97837,6,2,W,,,,McKinney
+2020-2021,junior-varsity,349230,2020-12-20,16:15,regular,away,Southlake Carroll-JVS,97863,8,0,W,,,,Euless
+2020-2021,junior-varsity,349235,2021-01-03,14:00,regular,home,Prosper-JVS,97862,1,4,L,,,,Plano
+2020-2021,varsity,349257,2021-01-07,20:45,regular,away,Birdville-VS,97830,4,2,W,,,,Euless
+2020-2021,junior-varsity,349261,2021-01-10,13:15,regular,away,Highland Park-JVS,97860,3,4,L,,,,Richardson
+2020-2021,varsity,349280,2021-01-21,20:00,regular,home,Richardson/Rockwall-VS,97834,7,9,L,,,,Plano
+2020-2021,junior-varsity,349289,2021-01-24,14:00,regular,home,Flower Mound/Marcus-JVS,97857,3,9,L,,,,Plano
+2020-2021,varsity,349308,2021-01-28,20:15,regular,home,Frisco Black-VS,97831,1,2,L,,,,Plano
+2020-2021,junior-varsity,349317,2021-01-31,14:30,regular,away,Frisco West-JVS,97858,2,5,L,,,,Farmers Branch
+2020-2021,varsity,349340,2021-02-04,21:30,regular,away,Frisco Red-VS,97835,8,0,W,,,,McKinney
+2020-2021,junior-varsity,349346,2021-02-07,15:30,regular,home,Grapevine/Colleyville-JVS,97859,4,2,W,,,,Plano
+2020-2021,varsity,349363,2021-02-11,20:00,regular,home,Allen-VS,97829,6,3,W,,,,Plano
+2020-2021,junior-varsity,349380,2021-02-21,14:00,regular,away,Coppell-JVS,97856,3,4,L,TRUE,TRUE,,Farmers Branch
+2020-2021,junior-varsity,349130,2021-02-28,16:00,regular,away,Flower Mound/Marcus-JVS,97857,1,6,L,,,,Farmers Branch
+2020-2021,varsity,349376,2021-03-02,21:15,regular,away,Arlington/Midlothian-VS,97836,7,5,W,,,,Mansfield
+2020-2021,varsity,349161,2021-03-04,19:00,regular,away,Grapevine/Colleyville-VS,97832,2,3,L,TRUE,,,Euless
+2021-city-championships,junior-varsity,373715,2021-03-21,16:00,playoffs,away,Prosper-JVS,114862,1,3,L,,,,McKinney
+2021-city-championships,varsity,373721,2021-03-23,20:45,playoffs,home,Richardson/Rockwall-VS,114850,5,4,W,,,,Euless
+2021-city-championships,varsity,373725,2021-03-25,19:00,playoffs,away,Grapevine/Colleyville-VS,114848,3,6,L,,,,McKinney
+2021-summer,junior-varsity,391091,2021-05-09,12:45,regular,home,Frisco Black-JVN,119980,3,8,L,,,,Plano
+2021-summer,varsity,391098,2021-05-09,14:30,regular,away,Flower Mound/Marcus-VN,120000,1,8,L,,,,Farmers Branch
+2021-summer,varsity,391125,2021-05-16,15:45,regular,home,Frisco Black-VN,120001,3,8,L,,,,Plano
+2021-summer,junior-varsity,391127,2021-05-16,16:15,regular,away,Highland Park-JVN,119981,2,4,L,,,,Richardson
+2021-summer,junior-varsity,391138,2021-05-23,12:45,regular,away,Flower Mound/Marcus-JVN,119979,1,7,L,,,,Fifth Third Arena (Frisco)
+2021-summer,varsity,391142,2021-05-23,14:15,regular,away,Frisco Red-VN,120002,3,1,W,,,,Plano
+2021-summer,varsity,391172,2021-06-06,15:45,regular,away,Frisco White-VN,120003,3,4,L,,,,Fifth Third Arena (Frisco)
+2021-summer,varsity,391194,2021-06-13,15:45,regular,home,Highland Park-VN,120004,1,10,L,,,,Plano
+2021-summer,junior-varsity,391198,2021-06-13,16:30,regular,away,McKinney Blue-JVN,119982,2,4,L,,,,McKinney
+2021-summer,junior-varsity,391205,2021-06-20,11:15,regular,home,Plano East Black-JVN,119983,8,1,W,,,,Plano
+2021-summer,varsity,391211,2021-06-20,14:15,regular,home,Jesuit-VN,120005,1,5,L,,,,Plano
+2021-summer,junior-varsity,391228,2021-06-27,11:15,regular,away,Prosper Green-JVN,119985,5,3,W,,,,Fifth Third Arena (Frisco)
+2021-summer,varsity,391239,2021-06-27,15:45,regular,home,McKinney-VN,120006,3,9,L,,,,Plano
+2021-summer,junior-varsity,391159,2021-07-09,19:00,regular,home,Allen Blue-JVN,119978,1,3,L,,,,Plano
+2021-summer,junior-varsity,391253,2021-07-11,12:45,regular,away,Frisco Black-JVN,119980,3,9,L,,,,Fifth Third Arena (Frisco)
+2021-summer,varsity,391271,2021-07-11,19:00,regular,away,Allen-VN,119999,0,7,L,,,,McKinney
+2021-summer,junior-varsity,391274,2021-07-18,11:15,regular,home,Highland Park-JVN,119981,4,0,W,,,,Plano
+2021-summer,varsity,391286,2021-07-18,15:45,regular,home,Plano West-VN,120009,4,1,W,,,,Plano
+2021-summer,junior-varsity,391298,2021-07-25,12:45,regular,home,Prosper Green-JVN,119985,3,5,L,,,,Plano
+2021-summer,varsity,391303,2021-07-25,14:15,regular,away,Prosper-VN,120010,5,6,L,TRUE,TRUE,,Plano
+2021-leveling-festival,varsity,428757,2021-09-11,08:45,regular,home,Southlake Carroll-VS,140871,2,5,L,,,,Plano
+2021-leveling-festival,varsity,428767,2021-09-11,13:00,regular,away,Plano West-VS,140862,4,3,W,,,,Plano
+2021-leveling-festival,junior-varsity,428792,2021-09-11,18:15,regular,home,Mansfield-JVS,140896,0,6,L,,,,Fifth Third Arena (Frisco)
+2021-leveling-festival,junior-varsity,428819,2021-09-12,12:00,regular,away,Flower Mound/Marcus-JVS,140894,0,5,L,,,,Richardson
+2021-leveling-festival,varsity,428822,2021-09-12,12:45,regular,home,Prosper-VS,140863,3,5,L,,,,Plano
+2021-leveling-festival,junior-varsity,428836,2021-09-12,15:45,regular,away,Plano West-JVS,140890,0,5,L,,,,McKinney
+2021-leveling-festival,varsity,428844,2021-09-12,18:15,regular,away,Plano East-VS,140860,2,3,L,,,,McKinney
+2021-2022,varsity,435284,2021-09-23,20:45,regular,home,Allen-VS,143559,2,7,L,,,,Plano
+2021-2022,junior-varsity,435373,2021-09-26,15:30,regular,away,Birdville-JVB,143601,6,1,W,,,,Euless
+2021-2022,varsity,435299,2021-09-30,20:30,regular,home,Plano East-VS,143568,4,13,L,,,,Plano
+2021-2022,junior-varsity,435389,2021-10-03,15:00,regular,home,Frisco-JVB,143604,6,3,W,,,,Plano
+2021-2022,varsity,435315,2021-10-07,20:00,regular,home,Grapevine/Colleyville-VS,143563,2,4,L,,,,Plano
+2021-2022,varsity,435325,2021-10-14,19:15,regular,away,Richardson/Rockwall-VS,143572,3,4,L,,,,Richardson
+2021-2022,junior-varsity,435401,2021-10-17,13:30,regular,away,Prosper-JVB,143612,2,4,L,,,,Plano
+2021-2022,varsity,435341,2021-10-21,19:30,regular,away,Prosper-VS,143571,0,6,L,,,,McKinney
+2021-2022,junior-varsity,435417,2021-10-24,13:30,regular,home,Lovejoy-JVB,143607,4,3,W,TRUE,,,Plano
+2021-2022,varsity,435360,2021-10-28,20:00,regular,home,Plano West-VS,143570,5,2,W,,,,Plano
+2021-2022,junior-varsity,435438,2021-10-31,17:00,regular,away,Plano East-JVB,143611,6,1,W,,,,Richardson
+2021-2022,varsity,447387,2021-11-04,21:00,regular,away,Lovejoy-VS,143565,1,3,L,,,,Richardson
+2021-2022,junior-varsity,450992,2021-11-07,16:15,regular,home,Prosper-JVB,143612,6,4,W,,,,Farmers Branch
+2021-2022,varsity,447392,2021-11-11,20:00,regular,home,Northwest-VS,143567,0,6,L,,,,Plano
+2021-2022,varsity,447400,2021-11-18,19:00,regular,away,Southlake Carroll-VS,143573,0,8,L,,,,Euless
+2021-2022,junior-varsity,450997,2021-11-28,13:30,regular,home,Allen-JVB,143600,2,3,L,TRUE,,,Plano
+2021-2022,varsity,447412,2021-12-02,20:00,regular,home,Birdville-VS,143560,2,3,L,,,,Plano
+2021-2022,junior-varsity,451008,2021-12-05,15:00,regular,away,Mansfield White-JVB,143609,6,2,W,,,,Mansfield
+2021-2022,varsity,447422,2021-12-09,19:15,regular,away,Coppell-VS,143561,4,7,L,,,,Richardson
+2021-2022,varsity,447436,2021-12-16,19:30,regular,away,Allen-VS,143559,0,4,L,,,,McKinney
+2021-2022,junior-varsity,451014,2021-12-19,11:30,regular,away,Shreveport-JVB,143613,6,0,W,,,,Richardson
+2021-2022,junior-varsity,451023,2022-01-02,13:30,regular,home,Team Texas Girls-JVB,143614,8,0,W,,,,Plano
+2021-2022,varsity,447443,2022-01-06,20:00,regular,away,Plano East-VS,143568,0,9,L,,,,Plano
+2021-2022,junior-varsity,451034,2022-01-09,15:00,regular,home,Richardson/Rockwall-JVB,143597,7,1,W,,,,Plano
+2021-2022,varsity,447454,2022-01-20,20:30,regular,home,Prosper-VS,143571,0,4,L,,,,Plano
+2021-2022,junior-varsity,451040,2022-01-23,13:30,regular,home,Mansfield Black-JVB,143608,4,0,W,,,,Plano
+2021-2022,varsity,447460,2022-01-27,19:00,regular,away,Mansfield-VS,143566,0,7,L,,,,Mansfield
+2021-2022,varsity,447473,2022-02-03,20:00,regular,home,Richardson/Rockwall-VS,143572,,,,,,Cancelled,Plano
+2021-2022,junior-varsity,451052,2022-02-06,15:15,regular,away,Highland Park-JVB,143605,3,0,W,,,,Farmers Branch
+2021-2022,varsity,447484,2022-02-10,20:00,regular,away,Plano West-VS,143570,2,6,L,,,,Plano
+2021-2022,junior-varsity,451058,2022-02-13,14:45,regular,away,Flower Mound/Marcus-JVB,143603,8,0,W,,,,Farmers Branch
+2021-2022,varsity,447495,2022-02-17,20:30,regular,home,Lovejoy-VS,143565,4,3,W,TRUE,,,Plano
+2021-2022,junior-varsity,451068,2022-02-27,14:45,regular,away,Denton County-JVB,143602,3,1,W,,,,Farmers Branch
+2021-2022,junior-varsity,451077,2022-03-06,15:00,regular,home,Northwest-JVB,143610,3,6,L,,,,Plano
+2021-2022,junior-varsity,451090,2022-03-20,18:15,regular,away,Frisco-JVB,143604,7,3,W,,,,Fifth Third Arena (Frisco)
+2021-2022,junior-varsity,451091,2022-03-27,13:30,regular,home,Lovejoy-JVB,143607,3,2,W,,,,Plano
+2022-city-championships,junior-varsity,490476,2022-03-31,20:45,playoffs,home,Allen-JVB,174788,4,1,W,,,,Richardson
+2022-city-championships,junior-varsity,490483,2022-04-03,18:00,playoffs,home,Birdville-JVB,174789,4,1,W,,,,Farmers Branch
+2022-city-championships,junior-varsity,490485,2022-04-07,19:30,playoffs,away,Keller-JVB,174790,5,6,L,,,,Farmers Branch
+2022-summer,junior-varsity,527551,2022-05-01,12:30,regular,home,Highland Park-JVC,181529,0,3,L,,,,Plano
+2022-summer,varsity,527557,2022-05-01,14:00,regular,away,Jesuit-VC,181556,1,2,L,,,,Farmers Branch
+2022-summer,junior-varsity,529516,2022-05-08,12:45,regular,away,Jesuit-JVC,181530,0,8,L,,,,Farmers Branch
+2022-summer,varsity,529521,2022-05-08,14:00,regular,home,Plano East-VC,181557,1,5,L,,,,Plano
+2022-summer,junior-varsity,529546,2022-05-15,14:00,regular,home,Plano East Black-JVC,181532,1,2,L,,,,Plano
+2022-summer,varsity,529548,2022-05-15,14:15,regular,away,Highland Park-VC,181555,3,5,L,,,,Richardson
+2022-summer,junior-varsity,529564,2022-05-22,12:45,regular,away,Coppell-JVC,181528,8,5,W,,,,Farmers Branch
+2022-summer,varsity,529576,2022-05-22,15:45,regular,away,Richardson/Rockwall Red-VC,181559,9,6,W,,,,Richardson
+2022-summer,junior-varsity,529587,2022-06-05,12:30,regular,home,Richardson/Rockwall-JVC,181535,7,2,W,,,,Plano
+2022-summer,varsity,529600,2022-06-05,15:15,regular,home,Richardson/Rockwall Black-VC,181560,13,0,W,,,,Plano
+2022-summer,junior-varsity,529614,2022-06-12,13:30,regular,away,Plano West-JVC,181534,3,13,L,,,,Plano
+2022-summer,varsity,529626,2022-06-12,17:00,regular,home,Jesuit-VC,181556,3,6,L,,,,Richardson
+2022-summer,junior-varsity,529634,2022-06-19,12:30,regular,away,Plano East Gold-JVC,181531,9,1,W,,,,Plano
+2022-summer,varsity,529646,2022-06-19,15:00,regular,away,Plano East-VC,181557,6,2,W,,,,Plano
+2022-summer,junior-varsity,529659,2022-06-26,13:00,regular,away,Highland Park-JVC,181529,1,6,L,,,,Richardson
+2022-summer,varsity,529660,2022-06-26,13:30,regular,home,Highland Park-VC,181555,6,4,W,,,,Richardson
+2022-summer,junior-varsity,529682,2022-07-10,12:30,regular,home,Coppell-JVC,181528,11,0,W,,,,Plano
+2022-summer,varsity,529698,2022-07-10,16:30,regular,home,Richardson/Rockwall Red-VC,181559,3,0,W,,,,Plano
+2022-summer,junior-varsity,529710,2022-07-17,13:30,regular,home,Plano East Gold-JVC,181531,2,5,L,,,,Plano
+2022-summer,varsity,529718,2022-07-17,15:45,regular,away,Richardson/Rockwall Black-VC,181560,14,1,W,,,,Richardson
+2022-summer,varsity,529735,2022-07-24,15:00,playoffs,away,Highland Park-VC,181555,1,5,L,,,,Plano
+2022-leveling-festival,junior-varsity,574906,2022-09-10,09:30,regular,away,Allen-JVE,208522,2,2,T,,,,Richardson
+2022-leveling-festival,varsity,574924,2022-09-10,15:45,regular,home,Denton County-VS,208496,0,2,L,,,,Richardson
+2022-leveling-festival,junior-varsity,574930,2022-09-10,16:30,regular,home,Frisco East-JVE,208523,3,2,W,,,,McKinney
+2022-leveling-festival,varsity,574952,2022-09-11,08:00,regular,away,Highland Park-VS,208497,1,6,L,,,,Richardson
+2022-leveling-festival,junior-varsity,574972,2022-09-11,11:45,regular,home,Frisco West-JVE,208524,2,1,W,,,,Plano
+2022-leveling-festival,varsity,574987,2022-09-11,15:15,regular,home,Mansfield-VS,208498,0,4,L,,,,Plano
+2022-2023,varsity,584498,2022-09-22,19:00,regular,away,Northwest-VS,213300,0,6,L,,,,Euless
+2022-2023,junior-varsity,584508,2022-09-25,13:30,regular,home,Plano West-JVN,213761,5,7,L,,,,Plano
+2022-2023,varsity,584534,2022-09-29,21:00,regular,away,Allen-VS,213295,3,6,L,,,,McKinney
+2022-2023,junior-varsity,584554,2022-10-02,18:15,regular,away,Frisco East-JVN,213756,5,2,W,,,,Fifth Third Arena (Frisco)
+2022-2023,varsity,584561,2022-10-06,19:45,regular,home,Plano West-VS,213302,5,4,W,TRUE,,,Plano
+2022-2023,varsity,584574,2022-10-13,21:00,regular,away,Prosper-VS,213303,1,3,L,,,,McKinney
+2022-2023,junior-varsity,584591,2022-10-16,16:30,regular,away,Allen-JVN,213757,2,3,L,,,,McKinney
+2022-2023,varsity,584605,2022-10-20,20:15,regular,home,Southlake Carroll-VS,213304,1,10,L,,,,Plano
+2022-2023,junior-varsity,584612,2022-10-23,13:30,regular,home,Plano East-JVN,213784,2,4,L,,,,Plano
+2022-2023,varsity,584638,2022-10-27,21:00,regular,away,Coppell-VS,213296,0,7,L,,,,Farmers Branch
+2022-2023,junior-varsity,584642,2022-10-30,13:30,regular,home,Flower Mound/Marcus-JVS,213766,3,6,L,,,,Plano
+2022-2023,varsity,584670,2022-11-03,20:15,regular,home,Denton County-VS,213297,3,2,W,,,,Plano
+2022-2023,junior-varsity,584682,2022-11-06,16:00,regular,away,Prosper-JVN,213762,2,5,L,,,,McKinney
+2022-2023,varsity,584703,2022-11-10,21:00,regular,away,Highland Park-VS,213298,1,6,L,,,,Plano
+2022-2023,junior-varsity,584725,2022-11-13,19:15,regular,away,Frisco West-JVN,213758,3,4,L,TRUE,TRUE,,Fifth Third Arena (Frisco)
+2022-2023,varsity,584733,2022-11-17,20:15,regular,home,Mansfield-VS,213299,5,4,W,TRUE,TRUE,,Plano
+2022-2023,junior-varsity,584751,2022-11-20,16:00,regular,home,Allen-JVN,213757,1,5,L,,,,Plano
+2022-2023,varsity,584768,2022-12-01,21:00,regular,home,Northwest-VS,213300,1,3,L,,,,Plano
+2022-2023,junior-varsity,584787,2022-12-04,18:00,regular,away,Birdville-JVS,213764,0,5,L,,,,Euless
+2022-2023,varsity,584796,2022-12-08,20:15,regular,home,Allen-VS,213295,2,1,W,,,,Plano
+2022-2023,junior-varsity,584822,2022-12-11,19:00,regular,away,McKinney-JVN,213782,4,2,W,,,,McKinney
+2022-2023,varsity,584830,2022-12-15,20:15,regular,away,Plano West-VS,213302,4,7,L,,,,Plano
+2022-2023,junior-varsity,584837,2022-12-18,13:30,regular,away,Plano West-JVN,213761,4,5,L,TRUE,,,Plano
+2022-2023,varsity,584863,2023-01-05,19:45,regular,home,Prosper-VS,213303,2,11,L,,,,Plano
+2022-2023,junior-varsity,584874,2023-01-08,15:00,regular,home,Frisco East-JVN,213756,5,3,W,,,,Plano
+2022-2023,varsity,584896,2023-01-19,20:45,regular,away,Southlake Carroll-VS,213304,3,7,L,,,,Richardson
+2022-2023,junior-varsity,584903,2023-01-22,13:30,regular,home,Highland Park-JVS,213759,3,4,L,TRUE,TRUE,,Plano
+2022-2023,varsity,584929,2023-01-26,20:30,regular,home,Coppell-VS,213296,6,5,W,TRUE,,,Plano
+2022-2023,varsity,584934,2023-02-02,19:15,regular,away,Denton County-VS,213297,,,,,,Cancelled,Farmers Branch
+2022-2023,junior-varsity,584948,2023-02-05,15:00,regular,away,Plano East-JVN,213784,4,5,L,TRUE,,,Plano
+2022-2023,varsity,584970,2023-02-09,19:45,regular,home,Highland Park-VS,213298,3,8,L,,,,Plano
+2022-2023,junior-varsity,584981,2023-02-12,11:45,regular,home,Prosper-JVN,213762,2,9,L,,,,Plano
+2022-2023,varsity,584998,2023-02-16,18:45,regular,away,Mansfield-VS,213299,2,7,L,,,,Mansfield
+2022-2023,junior-varsity,585014,2023-02-26,15:00,regular,home,Frisco West-JVN,213758,2,3,L,TRUE,,,Plano
+2022-2023,junior-varsity,585043,2023-03-05,16:30,regular,away,Northwest-JVS,213769,0,10,L,,,,Euless
+2022-2023,junior-varsity,585058,2023-03-19,13:30,regular,home,McKinney-JVN,213782,8,6,W,,,,Plano
+2023-summer,junior-varsity,676465,2023-04-30,15:30,regular,away,Frisco East Black-JVN,270538,3,4,L,,,,Fifth Third Arena (Frisco)
+2023-summer,varsity,676581,2023-04-30,17:15,regular,away,McKinney White-VN,270545,4,1,W,,,,McKinney
+2023-summer,varsity,676586,2023-05-07,17:15,regular,home,Prosper-VN,270557,1,5,L,,,,McKinney
+2023-summer,junior-varsity,676470,2023-05-07,18:30,regular,away,Frisco East White-JVN,270539,3,2,W,TRUE,TRUE,,Fifth Third Arena (Frisco)
+2023-summer,junior-varsity,676637,2023-05-14,13:30,regular,home,Plano East Gold-JVN,270551,2,3,L,TRUE,TRUE,,Plano
+2023-summer,varsity,676592,2023-05-14,18:45,regular,away,Allen Red-VN,270520,0,6,L,,,,McKinney
+2023-summer,varsity,676643,2023-05-21,15:00,regular,home,Frisco East-VN,270534,2,4,L,,,,Plano
+2023-summer,junior-varsity,676476,2023-05-21,20:00,regular,away,Frisco West White-JVN,270537,3,8,L,,,,Fifth Third Arena (Frisco)
+2023-summer,junior-varsity,676644,2023-06-04,12:30,regular,home,McKinney-JVN,270546,1,3,L,,,,Plano
+2023-summer,varsity,676645,2023-06-04,13:30,regular,away,Plano East-VN,270550,2,0,W,,,,Plano
+2023-summer,junior-varsity,676482,2023-06-11,14:00,regular,away,Frisco West Black-JVN,270536,1,7,L,,,,Fifth Third Arena (Frisco)
+2023-summer,varsity,676484,2023-06-11,17:00,regular,home,Frisco West-VN,270535,3,4,L,,,,Fifth Third Arena (Frisco)
+2023-summer,junior-varsity,676650,2023-06-18,14:00,regular,home,Allen Red-JVN,270522,5,3,W,,,,Plano
+2023-summer,varsity,676612,2023-06-18,17:30,regular,away,McKinney Blue-VN,270544,0,5,L,,,,McKinney
+2023-summer,junior-varsity,676652,2023-06-25,15:45,regular,home,Celina-JVN,270527,2,1,W,,,,Plano
+2023-summer,varsity,676653,2023-06-25,17:15,regular,home,Plano West-VN,270555,1,4,L,,,,Plano
+2023-summer,junior-varsity,676495,2023-07-09,14:00,regular,away,Prosper White-JVN,270559,2,8,L,,,,Fifth Third Arena (Frisco)
+2023-summer,varsity,676619,2023-07-09,17:00,regular,away,Allen Blue-VN,270521,1,6,L,,,,McKinney
+2023-summer,junior-varsity,676500,2023-07-16,12:30,regular,home,Plano West-JVN,270556,3,2,W,,,,Fifth Third Arena (Frisco)
+2023-summer,varsity,676505,2023-07-16,20:00,regular,home,McKinney White-VN,270545,11,4,W,,,,Fifth Third Arena (Frisco)
+2023-leveling-festival,junior-varsity,730752,2023-09-09,15:30,regular,away,Celina-JVB,311990,1,4,L,,,,Farmers Branch
+2023-leveling-festival,varsity,730756,2023-09-09,16:00,regular,away,Allen-VB,312015,3,1,W,,,,McKinney
+2023-leveling-festival,junior-varsity,730781,2023-09-10,12:30,regular,home,McKinney-JVB,311993,2,2,T,,,,Plano
+2023-leveling-festival,varsity,730789,2023-09-10,13:45,regular,home,Lovejoy-VB,312017,4,1,W,,,,Plano
+2023-2024,junior-varsity,743616,2023-09-24,14:45,regular,away,Lovejoy-JVB,318313,8,2,W,,,,Richardson
+2023-2024,varsity,743622,2023-09-24,16:15,regular,home,Plano East-VB,318280,2,3,L,TRUE,,,Plano
+2023-2024,junior-varsity,743650,2023-10-01,15:45,regular,away,Keller-JVB,318324,7,3,W,,,,Euless
+2023-2024,varsity,743658,2023-10-01,18:45,regular,away,Northwest-VB,318290,3,5,L,,,,Euless
+2023-2024,varsity,743685,2023-10-15,12:45,regular,away,Odessa-VB,318291,5,4,W,TRUE,,,Mansfield
+2023-2024,junior-varsity,743684,2023-10-15,14:00,regular,away,Richardson/Rockwall-JVB,318318,3,2,W,TRUE,,,Farmers Branch
+2023-2024,junior-varsity,743724,2023-10-22,14:15,regular,away,Arlington/Midlothian-JVB,318320,9,2,W,,,,Mansfield
+2023-2024,varsity,743727,2023-10-22,16:30,regular,home,Northwest-VB,318290,4,1,W,,,,Plano
+2023-2024,varsity,743747,2023-10-29,12:30,regular,away,Tulsa-VB,318292,5,3,W,,,,Farmers Branch
+2023-2024,junior-varsity,743752,2023-10-29,14:15,regular,away,Birdville-JVB,318321,1,2,L,,,,Euless
+2023-2024,junior-varsity,743792,2023-11-05,16:00,regular,home,McKinney-JVB,318314,1,6,L,,,,Plano
+2023-2024,varsity,743794,2023-11-05,16:30,regular,away,Birdville-VB,318285,0,6,L,,,,Euless
+2023-2024,junior-varsity,743822,2023-11-12,15:30,regular,away,Flower Mound/Marcus-JVB,318323,12,2,W,,,,Farmers Branch
+2023-2024,varsity,743835,2023-11-12,20:00,regular,away,Frisco West-VB,318278,2,1,W,TRUE,,,Fifth Third Arena (Frisco)
+2023-2024,junior-varsity,743855,2023-11-19,13:00,regular,home,Lovejoy-JVB,318313,15,1,W,,,,Plano
+2023-2024,varsity,743864,2023-11-19,18:45,regular,away,Lovejoy-VB,318279,4,1,W,,,,McKinney
+2023-2024,varsity,743882,2023-12-03,13:00,regular,home,Odessa-VB,318291,1,4,L,,,,Plano
+2023-2024,junior-varsity,743903,2023-12-03,21:00,regular,home,Keller-JVB,318324,7,3,W,,,,Fifth Third Arena (Frisco)
+2023-2024,junior-varsity,743928,2023-12-10,16:45,regular,home,Plano East-JVB,318315,9,2,W,,,,Plano
+2023-2024,varsity,743929,2023-12-10,17:15,regular,away,Birdville-VB,318285,1,4,L,,,,Euless
+2023-2024,varsity,743948,2023-12-17,13:15,regular,home,Tulsa-VB,318292,2,3,L,,,,Plano
+2023-2024,junior-varsity,743950,2023-12-17,14:30,regular,away,Arlington/Midlothian-JVB,318320,9,2,W,,,,Mansfield
+2023-2024,varsity,743983,2024-01-07,16:45,regular,home,Lovejoy-VB,318279,7,1,W,,,,Plano
+2023-2024,junior-varsity,743986,2024-01-07,18:00,regular,home,Birdville-JVB,318321,8,1,W,,,,McKinney
+2023-2024,junior-varsity,744019,2024-01-21,14:00,regular,away,McKinney-JVB,318314,7,2,W,,,,Richardson
+2023-2024,varsity,744024,2024-01-21,16:15,regular,home,Frisco West-VB,318278,8,1,W,,,,Plano
+2023-2024,junior-varsity,744072,2024-02-04,18:00,regular,home,Flower Mound/Marcus-JVB,318323,13,4,W,,,,Plano
+2023-2024,junior-varsity,744095,2024-02-11,14:45,regular,away,Richardson/Rockwall-JVB,318318,5,4,W,TRUE,,,Richardson
+2023-2024,varsity,744105,2024-02-11,15:00,regular,home,Birdville-VB,318285,3,2,W,TRUE,,,Plano
+2023-2024,varsity,744067,2024-02-21,19:00,regular,away,Plano East-VB,318280,1,3,L,,,,Fifth Third Arena (Frisco)
+2023-2024,varsity,744134,2024-02-25,13:30,regular,home,Odessa-VB,318291,3,2,W,,,,Plano
+2023-2024,junior-varsity,744145,2024-02-25,15:15,regular,home,Mansfield-JVB,318325,5,2,W,,,,Plano
+2023-2024,junior-varsity,744158,2024-03-03,13:30,regular,home,Lovejoy-JVB,318313,4,0,W,,,,Plano
+2023-2024,varsity,744167,2024-03-03,16:30,regular,home,Northwest-VB,318290,4,2,W,,,,Plano
+2023-2024,varsity,744180,2024-03-17,12:30,regular,away,Tulsa-VB,318292,4,3,W,,,,Farmers Branch
+2023-2024,junior-varsity,744188,2024-03-17,15:00,regular,home,Arlington/Midlothian-JVB,318320,5,0,W,,,,Plano
+2024-city-championships,varsity,821191,2024-03-24,13:30,playoffs,away,Birdville-VB,380279,4,3,W,TRUE,,,Farmers Branch
+2024-city-championships,junior-varsity,821201,2024-03-24,15:00,playoffs,home,Richardson/Rockwall-JVB,380278,3,0,W,,,,McKinney
+2024-city-championships,junior-varsity,821208,2024-03-27,20:45,playoffs,home,McKinney-JVB,380276,5,4,W,TRUE,,,McKinney
+2024-city-championships,varsity,821203,2024-03-27,20:45,playoffs,away,Plano East-VB,380280,0,3,L,,,,Plano
+2024-summer,varsity,856479,2024-05-05,15:00,regular,home,Plano West-VE,407802,8,4,W,,,,Plano
+2024-summer,junior-varsity,856485,2024-05-05,16:30,regular,home,Frisco Black-JVE,407829,5,6,L,TRUE,TRUE,,Plano
+2024-summer,junior-varsity,856501,2024-05-12,13:30,regular,home,Prosper White-JVE,407834,4,7,L,,,,Plano
+2024-summer,varsity,856507,2024-05-12,14:15,regular,home,McKinney-VE,407799,2,9,L,,,,Plano
+2024-summer,junior-varsity,856544,2024-05-19,16:00,regular,home,Celina White-JVE,407828,6,0,W,,,,Fifth Third Arena (Frisco)
+2024-summer,varsity,856550,2024-05-19,17:30,regular,away,Prosper White-VE,407804,1,3,L,,,,McKinney
+2024-summer,junior-varsity,856568,2024-06-02,14:15,regular,away,Plano West-JVE,407833,3,9,L,,,,Plano
+2024-summer,varsity,856573,2024-06-02,15:30,regular,away,Frisco White-VE,407798,8,4,W,,,,Fifth Third Arena (Frisco)
+2024-summer,junior-varsity,856591,2024-06-09,13:30,regular,away,Plano East-JVE,407831,3,2,W,TRUE,TRUE,,Plano
+2024-summer,varsity,856612,2024-06-09,18:30,regular,away,Allen Red-VE,407794,5,4,W,TRUE,TRUE,,McKinney
+2024-summer,junior-varsity,856620,2024-06-16,12:45,regular,home,Allen Blue-JVE,407827,0,7,L,,,,Plano
+2024-summer,varsity,856632,2024-06-16,15:30,regular,away,Frisco Black-VE,407797,4,6,L,,,,Fifth Third Arena (Frisco)
+2024-summer,varsity,856654,2024-06-23,14:15,regular,home,Prosper Green-VE,407803,5,7,L,,,,Plano
+2024-summer,junior-varsity,856659,2024-06-23,17:15,regular,away,Mckinney White-JVE,407830,1,2,L,,,,McKinney
+2024-summer,varsity,856679,2024-06-30,14:15,regular,home,Frisco Red-VE,407796,1,6,L,,,,Plano
+2024-summer,junior-varsity,856684,2024-06-30,15:00,regular,away,Frisco Black-JVE,407829,4,6,L,,,,Fifth Third Arena (Frisco)
+2024-summer,varsity,856709,2024-07-14,13:45,regular,away,Plano East-VE,407800,2,3,L,TRUE,TRUE,,Richardson
+2024-summer,junior-varsity,856721,2024-07-14,16:30,regular,away,Prosper White-JVE,407834,2,5,L,,,,McKinney
+2024-summer,junior-varsity,856731,2024-07-21,12:45,regular,home,Plano West-JVE,407833,3,8,L,,,,Plano
+2024-summer,varsity,856738,2024-07-21,14:15,regular,home,Allen Blue-VE,407795,2,9,L,,,,Plano
+2024-leveling-festival,varsity,917730,2024-09-07,14:45,regular,home,Birdville-VB,458773,5,10,L,,,,Plano
+2024-leveling-festival,junior-varsity,917741,2024-09-07,17:30,regular,away,Frisco-JVB,458815,1,1,T,,,,Fifth Third Arena (Frisco)
+2024-leveling-festival,junior-varsity,917763,2024-09-08,12:45,regular,home,Highland Park-JVB,458817,2,9,L,,,,Plano
+2024-leveling-festival,varsity,917762,2024-09-08,12:45,regular,away,Mansfield-VB,458779,11,0,W,,,,Mansfield
+2024-2025,junior-varsity,929936,2024-09-22,17:00,regular,away,Arlington/Midlothian-JVBW,464425,6,3,W,,,,Mansfield
+2024-2025,varsity,929946,2024-09-25,20:30,regular,away,Prosper-VSG,464365,3,9,L,,,,McKinney
+2024-2025,junior-varsity,932959,2024-09-29,15:00,regular,home,Richardson/Rockwall-JVBW,464441,3,4,L,TRUE,,,Plano
+2024-2025,varsity,933257,2024-10-02,20:45,regular,away,Southlake Carroll-VSG,464367,2,6,L,,,,Euless
+2024-2025,junior-varsity,932968,2024-10-06,19:45,regular,away,Frisco-JVBW,464430,2,0,W,,,,Fifth Third Arena (Frisco)
+2024-2025,varsity,933261,2024-10-09,21:15,regular,away,Frisco East-VSG,464359,8,2,W,,,,McKinney
+2024-2025,varsity,933264,2024-10-16,19:00,regular,home,Plano West-VSG,464364,3,7,L,,,,Plano
+2024-2025,junior-varsity,932971,2024-10-20,13:30,regular,home,Plano West-JVBW,464439,6,2,W,,,,Plano
+2024-2025,varsity,933273,2024-10-23,20:45,regular,home,Richardson/Rockwall-VSG,464366,3,6,L,,,,Plano
+2024-2025,junior-varsity,932975,2024-10-27,15:00,regular,home,Northwest-JVBW,464437,3,1,W,,,,Plano
+2024-2025,varsity,933277,2024-10-30,20:45,regular,home,Plano East-VSG,464363,0,1,L,,,,Plano
+2024-2025,junior-varsity,932983,2024-11-03,15:45,regular,home,Mansfield Yellow-JVBW,464435,4,0,W,,,,Plano
+2024-2025,varsity,933284,2024-11-06,20:45,regular,away,Plano West-VSG,464364,8,2,W,,,,Plano
+2024-2025,junior-varsity,932987,2024-11-10,15:00,regular,away,Coppell-JVBW,464427,4,2,W,,,,Plano
+2024-2025,varsity,933289,2024-11-17,12:00,regular,away,Odessa-VSG,464386,2,6,L,,,,Richardson
+2024-2025,junior-varsity,932993,2024-11-17,14:00,regular,away,Denton County-JVBW,464428,0,3,L,,,,Farmers Branch
+2024-2025,varsity,933294,2024-11-20,20:30,regular,home,Southlake Carroll-VSG,464367,2,5,L,,,,Richardson
+2024-2025,junior-varsity,933000,2024-11-24,16:45,regular,away,Mansfield Yellow-JVBW,464435,3,0,W,,,,Mansfield
+2024-2025,varsity,933298,2024-12-04,19:00,regular,home,Prosper-VSG,464365,5,9,L,,,,Plano
+2024-2025,junior-varsity,933006,2024-12-08,19:30,regular,away,Prosper-JVBW,464440,7,4,W,,,,Fifth Third Arena (Frisco)
+2024-2025,varsity,933306,2024-12-11,20:45,regular,home,Denton County-VSG,464358,3,7,L,,,,Plano
+2024-2025,junior-varsity,933009,2024-12-15,17:15,regular,home,Northwest-JVBW,464437,2,3,L,,,,Richardson
+2024-2025,varsity,933307,2024-12-18,19:00,regular,home,Mansfield-VSG,464362,6,4,W,,,,Plano
+2024-2025,varsity,933314,2025-01-08,20:30,regular,away,Birdville-VSG,464379,2,4,L,,,,McKinney
+2024-2025,varsity,933321,2025-01-15,19:30,regular,away,Denton County-VSG,464358,3,8,L,,,,Farmers Branch
+2024-2025,junior-varsity,933017,2025-01-15,20:30,regular,away,Prosper-JVBW,464440,8,2,W,,,,McKinney
+2024-2025,varsity,933324,2025-01-22,19:00,regular,away,Plano East-VSG,464363,0,6,L,,,,Plano
+2024-2025,varsity,933330,2025-01-29,19:00,regular,home,Richardson/Rockwall-VSG,464366,5,4,W,,,,Plano
+2024-2025,junior-varsity,933019,2025-02-02,13:30,regular,home,Frisco-JVBW,464430,7,5,W,,,,Plano
+2024-2025,junior-varsity,933026,2025-02-09,13:15,regular,home,Arlington/Midlothian-JVBW,464425,5,3,W,,,,Plano
+2024-2025,junior-varsity,933030,2025-02-23,13:15,regular,away,Richardson/Rockwall-JVBW,464441,2,3,L,TRUE,TRUE,,Richardson
+2024-2025,junior-varsity,933039,2025-03-02,16:30,regular,home,Shreveport-JVBW,464442,4,3,W,TRUE,TRUE,,Plano
+2025-city-championships,junior-varsity,988806,2025-03-08,13:15,playoffs,home,Frisco-JVBW,523486,7,3,W,,,,Euless
+2025-city-championships,junior-varsity,988808,2025-03-09,08:00,playoffs,away,Denton County-JVBW,523485,5,8,L,,,,Euless
+2025-summer,junior-varsity,1036867,2025-05-04,15:00,regular,home,Plano East Black-LJV,547517,1,8,L,,,,Plano
+2025-summer,varsity,1036869,2025-05-04,15:30,regular,away,Prosper White-LV,547486,12,2,W,,,,McKinney
+2025-summer,junior-varsity,1036892,2025-05-11,13:30,regular,away,Plano East White-LJV,547518,1,8,L,,,,Plano
+2025-summer,varsity,1036896,2025-05-11,14:15,regular,home,Plano West-LV,547485,4,1,W,,,,Plano
+2025-summer,junior-varsity,1044412,2025-05-18,15:00,regular,away,Plano West-LJV,547520,1,11,L,,,,Plano
+2025-summer,varsity,1044424,2025-05-18,17:45,regular,home,Celina-LV,547475,5,2,W,,,,Fifth Third Arena (Frisco)
+2025-summer,junior-varsity,1057962,2025-06-01,14:00,regular,home,McKinney-LJV,547498,1,6,L,,,,Plano
+2025-summer,varsity,1044453,2025-06-01,17:00,regular,home,Richardson/Rockwall-LV,547487,3,2,W,TRUE,TRUE,,Richardson
+2025-summer,junior-varsity,1057969,2025-06-08,12:45,regular,away,Allen-LJV,547505,4,11,L,,,,McKinney
+2025-summer,varsity,1044477,2025-06-08,15:00,regular,away,Plano East-LV,547483,2,8,L,,,,Plano
+2025-summer,junior-varsity,1057982,2025-06-15,14:30,regular,away,Frisco Black-LJV,547493,8,5,W,,,,Fifth Third Arena (Frisco)
+2025-summer,varsity,1044520,2025-06-15,20:30,regular,away,Frisco White-LV,547476,1,2,L,,,,Fifth Third Arena (Frisco)
+2025-summer,junior-varsity,1057994,2025-06-22,14:30,regular,home,Plano West-LJV,547520,2,12,L,,,,Plano
+2025-summer,varsity,1044548,2025-06-22,18:30,regular,away,McKinney Blue-LV,547481,7,6,W,,,,McKinney
+2025-summer,junior-varsity,1057998,2025-06-29,11:15,regular,home,Richardson/Rockwall-LJV,547521,3,11,L,,,,Plano
+2025-summer,varsity,1044567,2025-06-29,16:30,regular,home,McKinney White-LV,547482,0,7,L,,,,Plano
+2025-summer,junior-varsity,1058014,2025-07-13,14:00,regular,away,Lovejoy-LJV,547513,3,12,L,,,,McKinney
+2025-summer,varsity,1044609,2025-07-13,19:15,regular,home,Allen-LV,547468,4,2,W,,,,Plano
+2025-summer,junior-varsity,1058024,2025-07-20,14:15,regular,home,Highland Park-LJV,547512,1,8,L,,,,Plano
+2025-summer,varsity,1044646,2025-07-20,17:30,regular,away,McKinney Blue-LV,547481,7,1,W,,,,Fifth Third Arena (Frisco)
+2025-summer,varsity,1044651,2025-07-27,14:00,playoffs,away,Plano East-LV,547483,2,5,L,,,,McKinney
+2025-leveling-festival,varsity,1104371,2025-09-06,15:00,regular,away,Richardson/Rockwall-VS,583784,4,3,W,,,,Richardson
+2025-leveling-festival,junior-varsity,1104382,2025-09-06,16:45,regular,home,Celina-JVB,583812,2,8,L,,,,Farmers Branch
+2025-leveling-festival,junior-varsity,1104395,2025-09-07,08:00,regular,home,Prosper-JVB,583826,3,2,W,,,,Fifth Third Arena (Frisco)
+2025-leveling-festival,varsity,1104411,2025-09-07,11:30,regular,home,Plano West-VS,583783,0,2,L,,,,Plano
+2025-leveling-festival,junior-varsity,1104419,2025-09-07,13:30,regular,home,Plano West-JVB,583825,0,10,L,,,,Plano
+2025-leveling-festival,varsity,1104441,2025-09-07,16:30,regular,home,Coppell-VS,583771,8,1,W,,,,Plano
+2025-2026,varsity,1119472,2025-09-17,19:00,regular,home,Northwest-VS,592638,6,1,W,,,,Plano
+2025-2026,junior-varsity,1120330,2025-09-21,17:00,regular,away,Celina-JVB,592745,3,6,L,,,,McKinney
+2025-2026,varsity,1119496,2025-09-24,20:45,regular,away,Plano East-VS,592640,4,6,L,,,,Plano
+2025-2026,junior-varsity,1120335,2025-09-28,15:15,regular,home,Arlington/Midlothian-JVB,592742,2,8,L,,,,Plano
+2025-2026,varsity,1119517,2025-10-01,21:15,regular,away,Plano West-VS,592642,3,6,L,,,,Fifth Third Arena (Frisco)
+2025-2026,junior-varsity,1120353,2025-10-05,14:45,regular,away,Mansfield-JVB,592757,5,3,W,,,,Mansfield
+2025-2026,varsity,1119521,2025-10-05,16:15,regular,away,West Texas-VS,592645,3,10,L,,,,Euless
+2025-2026,varsity,1119528,2025-10-08,19:00,regular,away,Denton County-VS,592632,6,3,W,,,,Plano
+2025-2026,junior-varsity,1120368,2025-10-19,14:30,regular,home,Lovejoy-JVB,592756,3,8,L,,,,Plano
+2025-2026,varsity,1119563,2025-10-22,20:45,regular,away,Keller-VS,592636,6,2,W,,,,Euless
+2025-2026,junior-varsity,1120387,2025-10-26,14:45,regular,away,Grapevine/Colleyville-JVB,592752,3,5,L,,,,Farmers Branch
+2025-2026,varsity,1119577,2025-10-29,19:00,regular,home,Mansfield-VS,592637,6,3,W,,,,Plano
+2025-2026,junior-varsity,1120397,2025-11-02,13:30,regular,home,Frisco-JVB,592749,5,6,L,TRUE,TRUE,,Plano
+2025-2026,varsity,1119593,2025-11-05,19:00,regular,home,Keller-VS,592636,6,1,W,,,,Plano
+2025-2026,varsity,1119597,2025-11-09,13:00,regular,home,West Texas-VS,592645,0,1,,,,Forfeit,Mansfield
+2025-2026,junior-varsity,1140166,2025-11-09,15:00,regular,away,Flower Mound/Marcus-JVB,592748,12,6,W,,,,Farmers Branch
+2025-2026,junior-varsity,1140203,2025-11-16,17:00,regular,home,Coppell-JVB,592746,4,5,L,,,,Plano
+2025-2026,varsity,1140222,2025-11-19,20:45,regular,home,Allen-VS,592629,11,8,W,,,,Plano
+2025-2026,varsity,1140229,2025-11-23,13:00,regular,away,Austin-VS,592647,3,6,L,,,,Mansfield
+2025-2026,varsity,1140257,2025-12-03,20:45,regular,away,Northwest-VS,592638,3,2,W,TRUE,,,Euless
+2025-2026,junior-varsity,1140270,2025-12-07,15:15,regular,home,Richardson/Rockwall-JVB,592768,9,2,W,,,,Plano
+2025-2026,varsity,1140289,2025-12-10,19:00,regular,home,Plano East-VS,592640,3,2,W,,,,Plano
+2025-2026,junior-varsity,1140306,2025-12-14,15:15,regular,home,Team Texas Girls-JVB,592772,3,2,W,TRUE,TRUE,,Plano
+2025-2026,varsity,1140327,2025-12-17,20:45,regular,home,Plano West-VS,592642,4,5,L,,,,Plano
+2025-2026,junior-varsity,1140342,2026-01-04,16:00,regular,away,Northwest-JVB,592760,6,5,W,TRUE,,,Euless
+2025-2026,varsity,1140363,2026-01-07,20:45,regular,home,Denton County-VS,592632,3,8,L,,,,Plano
+2025-2026,junior-varsity,1140373,2026-01-11,14:30,regular,away,Prosper-JVB,592765,6,7,L,,,,Plano
+2025-2026,varsity,1140402,2026-01-14,21:30,regular,away,Allen-VS,592629,3,6,L,,,,McKinney
+2025-2026,junior-varsity,1140408,2026-01-21,19:30,regular,away,Flower Mound/Marcus-JVB,592748,1,7,L,,,,Farmers Branch
+2025-2026,varsity,1140441,2026-01-28,19:15,regular,away,Mansfield-VS,592637,1,8,L,,,,Mansfield
+2025-2026,junior-varsity,1140452,2026-02-01,15:30,regular,away,Arlington/Midlothian-JVB,592742,2,8,L,,,,Mansfield
+2025-2026,varsity,1140496,2026-02-08,09:00,regular,home,Austin-VS,592647,2,5,L,,,,Mansfield
+2025-2026,junior-varsity,1140487,2026-02-08,14:30,regular,home,Mansfield-JVB,592757,4,7,L,,,,Plano
+2025-2026,junior-varsity,1140521,2026-02-22,14:30,regular,away,Lovejoy-JVB,592756,2,6,L,,,,Plano
+2025-2026,junior-varsity,1140547,2026-03-01,15:15,regular,home,Grapevine/Colleyville-JVB,592752,0,6,L,,,,Plano
+2025-2026,junior-varsity,1140425,2026-03-04,20:30,regular,home,Celina-JVB,592745,0,8,L,,,,McKinney
+2026-texas-cup,varsity,1212117,2026-03-20,19:00,regular,home,Richardson/Rockwall,641854,6,3,W,,,,Mansfield
+2026-texas-cup,varsity,1212125,2026-03-21,12:00,regular,away,Plano East,641851,4,7,L,,,,Mansfield
+2026-texas-cup,varsity,1212132,2026-03-21,19:30,regular,home,Mansfield,641850,1,4,L,,,,Mansfield
+2026-texas-cup,varsity,1212138,2026-03-22,13:45,playoffs,away,OKC,641853,0,3,L,,,,Mansfield
+2026-summer,junior-varsity,1247750,2026-05-03,12:30,regular,home,McKinney-LJV,667035,1,4,L,,,,Plano
+2026-summer,varsity,1247763,2026-05-03,15:00,regular,home,McKinney-LV,667002,5,1,W,,,,Plano
+2026-summer,junior-varsity,1247781,2026-05-10,12:30,regular,away,Plano East-LJV,667036,0,8,L,,,,Plano
+2026-summer,varsity,1247788,2026-05-10,14:00,regular,away,Plano East-LV,667003,4,9,L,,,,Plano
+2026-summer,junior-varsity,1247810,2026-05-17,12:30,regular,home,Prosper-LJV,667038,0,6,L,,,,Plano
+2026-summer,varsity,1247817,2026-05-17,14:00,regular,home,Prosper-LV,667005,7,9,L,,,,Plano
+2026-summer,junior-varsity,1247847,2026-05-31,14:00,regular,away,Frisco Red-LJV,667032,5,3,W,,,,Fifth Third Arena (Frisco)
+2026-summer,varsity,1247862,2026-05-31,17:30,regular,away,Flower Mound/Marcus-LV,666999,3,10,L,,,,Farmers Branch
+2026-summer,junior-varsity,1247873,2026-06-07,13:30,regular,away,Richardson/Rockwall-LJV,667048,11,2,W,,,,Richardson
+2026-summer,varsity,1247896,2026-06-07,20:00,regular,home,Richardson/Rockwall-LV,667006,2,6,L,,,,Fifth Third Arena (Frisco)
+2026-summer,junior-varsity,1247905,2026-06-14,14:00,regular,home,Highland Park-LJV,667019,1,6,L,,,,Fifth Third Arena (Frisco)
+2026-summer,varsity,1247917,2026-06-14,15:45,regular,home,Frisco Black-LV,667001,3,2,W,,,,Plano
+2026-summer,junior-varsity,1247931,2026-06-21,12:45,regular,away,Lovejoy-LJV,667034,6,9,L,,,,McKinney
+2026-summer,varsity,1247955,2026-06-21,18:30,regular,away,Frisco Red-LV,667000,0,7,L,,,,Fifth Third Arena (Frisco)
+2026-summer,junior-varsity,1247964,2026-06-28,13:30,regular,home,Allen-LJV,667030,5,6,L,,,,Plano
+2026-summer,varsity,1247974,2026-06-28,15:15,regular,home,Allen-LV,666997,2,4,L,,,,Plano
+2026-summer,varsity,1247993,2026-07-12,14:00,regular,away,Celina-LV,666998,0,6,L,,,,Richardson
+2026-summer,junior-varsity,1247994,2026-07-12,15:00,regular,home,Frisco Black-LJV,667033,6,5,W,TRUE,,,Farmers Branch
+2026-summer,junior-varsity,1248025,2026-07-19,12:45,regular,away,McKinney-LJV,667035,6,5,W,TRUE,TRUE,,McKinney
+2026-summer,varsity,1248030,2026-07-19,14:00,regular,away,Prosper-LV,667005,4,5,L,TRUE,TRUE,,Fifth Third Arena (Frisco)
+2026-tshl-leveling,varsity,1322328,2026-09-12,13:30,other,home,Raiders VB,708050,3,2,W,,,,Plano
+2026-tshl-leveling,junior-varsity,1322314,2026-09-12,17:45,other,away,Northwest SB,708067,0,5,L,,,,Northlake
+2026-tshl-leveling,varsity,1322336,2026-09-12,17:45,other,home,Birdville VB,708032,4,2,W,,,,Richardson
+2026-tshl-leveling,junior-varsity,1322384,2026-09-13,12:45,other,home,Prosper SB,708071,1,8,L,,,,Plano
+2026-tshl-leveling,varsity,1322358,2026-09-13,12:45,other,away,McKinney VB,708044,5,3,W,,,,McKinney
+2026-tshl-leveling,junior-varsity,1322344,2026-09-13,17:00,other,away,Highland Park SB,708061,5,1,W,,,,Farmers Branch
+2026-2027,junior-varsity,1346921,2026-09-27,15:00,regular,home,Denton Co SB,724961,4,2,W,,,,Plano
+2026-2027,varsity,1346892,2026-09-27,19:45,regular,away,Southlake Carroll VB,725009,3,5,L,,,,NYTEX
+2026-2027,junior-varsity,1346923,2026-10-04,15:00,regular,home,Keller SB,724978,4,6,L,,,,Plano
+2026-2027,varsity,1346807,2026-10-04,20:00,regular,away,Frisco VB,724968,,,,,,Not Started,Frisco
+2026-2027,varsity,1346820,2026-10-18,16:15,regular,away,Arlington VB,724952,3,5,L,,,,Mansfield
+2026-2027,junior-varsity,1346911,2026-10-18,17:00,regular,home,Keller SB,724978,0,2,L,,,,Plano
+2026-2027,varsity,1346914,2026-10-25,16:00,regular,home,Birdville VB,724955,4,3,W,,,,Plano
+2026-2027,junior-varsity,1346797,2026-10-25,18:00,regular,away,Denton Co SB,724961,3,4,L,TRUE,,,Farmers Branch
+2026-2027,varsity,1346918,2026-11-01,16:00,regular,home,Mansfield VB,724984,7,6,W,,,,Plano
+2026-2027,junior-varsity,1346800,2026-11-01,16:30,regular,away,Highland Park SB,724973,1,0,W,TRUE,TRUE,,Farmers Branch
+2026-2027,varsity,1346941,2026-11-08,13:30,regular,away,Shreveport VB,725007,7,6,W,,,,Richardson
+2026-2027,junior-varsity,1346782,2026-11-08,16:00,regular,away,Birdville SB,724954,1,7,L,,,,Euless
+2026-2027,varsity,1374459,2026-11-15,16:00,regular,home,McKinney VB,724987,8,0,W,,,,Plano
+2026-2027,junior-varsity,1374454,2026-11-15,16:15,regular,home,Raiders SB,725003,1,6,L,,,,Plano
+2026-2027,varsity,1374348,2026-11-18,21:30,regular,away,Highland Park VB,724974,3,4,L,TRUE,TRUE,,Farmers Branch
+2026-2027,junior-varsity,1374394,2026-11-22,14:30,regular,away,Mansfield SB,724982,4,5,L,,,,Mansfield
+2026-2027,junior-varsity,1374455,2026-11-22,18:30,regular,home,Shreveport SB,725006,0,3,L,,,,Richardson
+2026-2027,varsity,1374460,2026-12-02,19:00,regular,home,Raiders VB,725004,10,8,W,,,,Plano
+2026-2027,junior-varsity,1374473,2026-12-06,14:30,regular,home,Raiders SB,725003,1,3,L,,,,Plano
+2026-2027,varsity,1374461,2026-12-06,14:30,regular,home,Shreveport VB,725007,3,5,L,,,,Euless
+2026-2027,junior-varsity,1374453,2026-12-20,11:00,regular,home,Mansfield SB,724982,3,2,W,,,,Richardson
+2026-2027,junior-varsity,1374525,2026-12-20,17:00,regular,away,Shreveport SB,725006,2,5,L,,,,Richardson
+2026-2027,varsity,1374378,2026-12-20,18:15,regular,away,Keller VB,724979,5,6,L,,,,NYTEX
+2026-2027,varsity,1374457,2027-01-06,21:30,regular,away,Frisco VB,724968,,,,,,Not Started,McKinney
+2026-2027,varsity,1374515,2027-01-10,15:30,regular,away,Raiders VB,725004,,,,,,Not Started,Richardson
+2026-2027,junior-varsity,1374341,2027-01-10,17:00,regular,away,Highland Park SB,724973,,,,,,Not Started,Richardson
+2026-2027,varsity,1374456,2027-01-13,21:30,regular,home,Arlington VB,724952,,,,,,Not Started,Farmers Branch
+2026-2027,junior-varsity,1374236,2027-01-24,17:30,regular,away,Birdville SB,724954,,,,,,Not Started,NYTEX
+2026-2027,varsity,1374421,2027-01-24,18:15,regular,away,McKinney VB,724987,,,,,,Not Started,Richardson
+2026-2027,varsity,1374462,2027-01-31,13:30,regular,home,Tulsa VB,725013,,,,,,Not Started,Plano
+2026-2027,junior-varsity,1374373,2027-01-31,15:00,regular,home,Keller SB,724978,,,,,,Not Started,Plano
+2026-2027,varsity,1374317,2027-02-03,20:45,regular,home,Frisco VB,724968,,,,,,Not Started,Plano
+2026-2027,junior-varsity,1374342,2027-02-07,14:00,regular,away,Highland Park SB,724973,,,,,,Not Started,Richardson
+2026-2027,varsity,1374458,2027-02-07,15:00,regular,home,Highland Park VB,724974,,,,,,Not Started,Plano
+2026-2027,junior-varsity,1374526,2027-02-21,12:30,regular,away,Shreveport SB,725006,,,,,,Not Started,Richardson
+2026-2027,varsity,1374567,2027-02-21,13:30,regular,away,Tulsa VB,725013,,,,,,Not Started,Plano
+2026-2027,junior-varsity,1374452,2027-02-28,14:30,regular,home,Birdville SB,724954,,,,,,Not Started,Plano

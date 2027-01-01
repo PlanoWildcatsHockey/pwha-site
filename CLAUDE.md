@@ -67,13 +67,143 @@ hold until they say to start. Plan we agreed on:
   `26_Ford_Hansard.jpeg`, `26_Felix_Rivest.jpeg`, `26-Brooks-Harsila.jpg`,
   `26-Rix-Birch.jpg`.
 
+## Brand colors and the pending logo update
+
+- Club colors are maroon and white, with silver-gray as the accent (not
+  gold). The accent token (`Accent` in `src/_data/designTokens/colorsBase.json`)
+  is `#c4c4c4`, matched to the school's 2026 logo update (switched from gold
+  2026-12-31).
+- **Keep the current maroon for now** (`#641529`, from the current hockey
+  logo; user decision 2026-12-31). The school's new logo uses a warmer,
+  browner maroon. Switch only when the hockey wildcat is redrawn to match.
+- School logo update palette (from `logos/drafts/2026-03-25-plano-senior-logo-update-draft.pdf`,
+  football's draft): maroon `#5d3837`, dark maroon `#3f171f` (outlines),
+  silver `#c4c4c4`, white.
+
+When the new hockey logo arrives:
+
+1. `colorsBase.json`: set `Maroon` to `#5d3837` (and update its description),
+   then `npm run colors`. Check the generated steps: `maroon-800` drives
+   `--color-primary` and `--color-primary-surface`, `maroon-300` is dark-mode
+   primary, `maroon-900` is the darkest. Consider `#3f171f` for the darkest
+   step or hard shadows.
+2. `src/_data/meta.js` `themeColor` (`#641529`): browser bar and web manifest.
+3. Replace `logos/planohockeylogo.svg` (header and Next Game cards; served
+   untouched, not through SVGO) and `logos/original4logo.svg` (footer crest),
+   both passed through in `eleventy.config.js`.
+4. Favicons: new `src/assets/images/favicon/favicon.svg`, then
+   `npm run favicons` (regenerates .ico, apple-touch, 192/512, maskable).
+5. Default post images `src/assets/images/default-logo-on-maroon.jpg` and
+   `default-logo-on-white.jpg` (`src/posts/posts.11tydata.js`), and the OG
+   image `src/assets/images/template/opengraph-default.jpg`.
+6. Re-check contrast: white and silver text on the new maroon (silver on
+   `#641529` is 6.6:1), and maroon text on light backgrounds in both themes.
+7. Update the player page mockup (claude.ai/artifact/VnaPiRnm92LQycmgzEeCa1)
+   and anything else with maroon hard-coded (`grep -ri 641529`).
+
+## League archive (ATT MHSHL history)
+
+- `sources/archive/att-mhshl-plano-senior.txt` is a dump of every Plano
+  Senior team in the ATT MHSHL archive (starcenter.hockeyshift.com/stats#/31,
+  league 31), 2014-15 through Summer 2026, pulled 2026-12-31. Format is
+  described at the top of `scripts/import-archive.py`.
+- `sources/archive/tshl-plano-senior.txt` is the same dump for TSHL (league
+  3964, texasscholastichockeyleague.com): the 2026 TSHL Leveling event and the
+  2026-27 regular season (played and upcoming games), pulled 2026-12-31. Its
+  first line `L|TSHL|3964` tells the importer which league it is. To refresh
+  mid-season, re-pull it the same way (team `scores/table` for played games,
+  `schedule/table` for upcoming) and re-run the importer.
+- Both leagues' season stats credit every dressed goalie with a game played.
+  The dumps also carry each game's goalie lines (`Z` for TSHL, compacted `Y`
+  for ATT, from the game page's Team Stats tab, `partials/stats/game/team-stats`),
+  and the importer sets goalie GP to the games where that goalie logged
+  minutes. W/L, shots and saves stay as the league reports them.
+- `python3 scripts/import-archive.py [--apply]` merges them into seasons,
+  players, roster, stats, coaches and coaching-staff CSVs and writes
+  `sources/games.csv` and `sources/standings.csv`. It never overwrites values
+  already filled in (grad years, schools, captains, photos).
+- The stats site needs the page's own `website_api_ticket` (localStorage) as
+  `authorization: ticket="..."`, so pulls run in a browser on that site, not
+  from the shell (the host isn't on the network allowlist either).
+- HockeyShift gives players a new person id most seasons; all of them are in
+  `players.csv` `league_player_ids`. Name variants are merged via
+  `PLAYER_ALIASES` in the script.
+- Unplayed games are "Not Started" in `games.csv`; `seasons.js` shows them as
+  Upcoming or, once the date has passed, Not played.
+- Records on the site come from the league's standings (`standings.csv`);
+  forfeits in `games.csv` keep their status but no W/L, because the score
+  doesn't say who was awarded the game.
+- New archive players have no grad year, so they get no profile page (status
+  is null) and show by name only on season rosters until one is added.
+
+## Player and season pages
+
+- Player pages (`partials/player-page.njk`, shared by `player-profile.njk`
+  and `alumni-profile.njk` via `isAlumni`) and season pages
+  (`history/season-profile.njk` + `partials/season-team.njk`) follow the
+  mockups on the design canvas (claude.ai/artifact/VnaPiRnm92LQycmgzEeCa1).
+  Blocks: `page-hero`, `stat-panel`, `stats-table`, `section-head`,
+  `side-card`, `story-card`, `season-history`.
+- Player season history groups by league; tournament rows hide behind a
+  CSS-only "Show tournaments" checkbox (`:has()`). Goalie-first players
+  (more goalie than skater appearances) get goalie tables and an SV% panel.
+- Player page photos (`players.csv`): `portrait` is a plain photo shown at a
+  fixed 2:3, cropped to fill and aimed by `photo_focus` (e.g. `50% 20%`).
+  Without one the page shows `headshot` (usually the 1:2 player card) whole,
+  since cropping a card cuts its name and logo. `hero_photo` is a background
+  for the maroon band under an 80% wash, aimed by `hero_focus` (no credit
+  line; the user decided against it). Specs: portrait at least
+  1000 x 1500; background landscape, at least 2400 px wide, player in the
+  right half (the name sits on the left). Mockups: the "Player photo hero"
+  section of the design canvas.
+- `players.csv` `bio` shows an About card; socials (instagram, twitter,
+  facebook, linkedin, website) show only when `show_socials` is TRUE.
+- Stories = our posts + `sources/season-links.csv` (outside links: video,
+  articles; columns `date,season,team,kind,title,source,url,players,game_id`,
+  players as slugs separated by spaces). A post counts for a season when
+  front matter has `season: <id>` (string or list), otherwise when it's
+  dated from the season's first game to a week after its last; for a player
+  when front matter lists them in `players:` or the post links
+  `/players/<slug>/`. `season` is also a global data file
+  (`src/_data/season.js`), so the filter ignores non-string values.
+- List pages use the same look: the Player Database (`players/index.njk`,
+  sortable-table.js; a cell's `data-sort` overrides its text for sorting)
+  and Alumni (`history/alumni.njk`, `alum-card` block, grouped by class).
+  Both go by `players.js` status, never a hard-coded year.
+- The importer marks a player G only when goalie appearances outnumber
+  skater appearances (skaters who filled in once or twice stay F/D/P).
+
+## Site header, footer and homepage hero
+
+- Header "A" from the design canvas ("Site navigation" section): the crest
+  alone (no wordmark; its alt text names the link), then Eleventy
+  Excellent's main nav. Don't replace that nav with a custom one; its
+  scripts (`nav-drawer.js`, `nav-sub.js`) handle the phone drawer,
+  dropdown buttons and Escape. Links live in `navigation.js` `top`: News,
+  Schedule, Teams/History/About dropdowns (`submenu`), Search
+  (`variant: 'icon'`) and Join (`variant: 'button'`). `meta.js`
+  `subMenu: true`. The drawer takes over below `viewports.navigation`
+  (900 px). Without JavaScript only the plain links show; the footer
+  carries every page.
+- Footer: dark maroon with the silver stripe on top, crest and club line,
+  sitemap columns from `navigation.js` `footer`, social icons and the
+  theme switch. It's dark in both themes.
+- Homepage hero: "Thirty Years. One Original." and the h1 stay; the lead is
+  "We are Plano Wildcats Hockey." The button says "Support the Club" and
+  goes to /support/. Background photos are every image in
+  `src/assets/images/home-hero/` (read by `src/_data/homeHero.js`, in
+  file-name order, centered): one per visit, the next on each reload (kept
+  in localStorage). Without JavaScript the first file shows. Downsize new
+  photos to about 2000-2600 px wide before adding them.
+
 ## Gotchas
 
 - `sources/*.csv` are CRLF + latin1. Edit bytes carefully and keep column
   counts equal.
-- Player nicknames live in the last column of `sources/players.csv`
-  (`nickname`, e.g. Hudson Mun = "No Mercy"). Use them now and then in
-  recaps, not every time.
+- Player nicknames live in the `nickname` column of `sources/players.csv`
+  ("Fearless Fowler", "No-Mercy Mun", "CT25", "Willie"). They show as a
+  tilted silver tag under the name on player pages. Use them now and then
+  in recaps, not every time.
 - Game recaps need `recap: true` in their front matter. Posts without an
   `image` get a default logo from `src/posts/posts.11tydata.js`: maroon
   (`default-logo-on-maroon.jpg`) for recaps, white for everything else.
@@ -104,3 +234,6 @@ hold until they say to start. Plan we agreed on:
   at 6 p.m. Central on Dec. 31. Local builds here run in Central time; test
   date logic with `TZ=UTC npm run build`. Alumni status comes from
   `players.js` (current roster wins over grad year), not from `alumni.js`.
+- `stats-table.css` loads before the global `table.css`, which styles
+  `th[scope=row]` and `td:last-child` at equal specificity, so those two
+  are restated in `stats-table.css`. Watch for this when adding overrides.

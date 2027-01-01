@@ -1,0 +1,156 @@
+/* Stat panel: a framed card with one big number and a row of smaller ones.
+   Used for a player's career and for each team's record on a season page.
+
+   <section class="stat-panel">
+     <div class="stat-panel__head"><h2>Career</h2><span>2022–2027</span></div>
+     <div class="stat-panel__main">
+       <div class="stat-panel__hero"><span class="stat-panel__hero-value">190</span>
+         <span class="stat-panel__hero-label">Points</span></div>
+       <dl class="stat-panel__list">…<div class="stat-panel__item"><dt>Games</dt><dd>139</dd></div></dl>
+     </div>
+     <div class="stat-panel__extra">…</div>
+   </section> */
+
+.stat-panel {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-m-l);
+  padding: var(--space-m-l);
+  background: var(--color-bg);
+  border: 2px solid var(--color-text);
+  box-shadow: var(--space-xs) var(--space-xs) 0 var(--color-primary-surface);
+}
+
+.stat-panel__head {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: var(--space-2xs) var(--space-s);
+  font-family: var(--font-condensed);
+  font-weight: var(--font-bold);
+  font-size: var(--size-step-min-2);
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--color-text-accent);
+}
+
+.stat-panel__head :is(h2, h3) {
+  font: inherit;
+  letter-spacing: inherit;
+  color: var(--color-text);
+}
+
+.stat-panel__main {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  gap: var(--space-m) var(--space-xl);
+}
+
+.stat-panel__hero {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-xs);
+}
+
+.stat-panel__hero-value {
+  font-family: var(--font-condensed);
+  font-style: italic;
+  font-weight: var(--font-extra-bold);
+  font-size: var(--size-step-6);
+  line-height: 0.8;
+  color: var(--color-primary);
+}
+
+.stat-panel__hero-label {
+  font-family: var(--font-condensed);
+  font-weight: var(--font-bold);
+  font-size: var(--size-step-min-2);
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+}
+
+/* Finish in the division, top right of a record panel ("4th of 8"). */
+.stat-panel__rank {
+  margin-inline-start: auto;
+  text-align: end;
+  font-size: var(--size-step-min-2);
+  color: var(--color-text-accent);
+}
+
+.stat-panel__rank strong {
+  display: block;
+  font-family: var(--font-condensed);
+  font-size: var(--size-step-3);
+  line-height: 1;
+  color: var(--color-text);
+}
+
+.stat-panel__list {
+  flex: 1 1 24rem;
+  display: flex;
+  flex-wrap: wrap;
+  margin: 0;
+  border-block-start: 1px solid var(--color-bg-accent-2);
+}
+
+.stat-panel__item {
+  display: flex;
+  flex: 1 0 auto;
+  flex-direction: column-reverse;
+  gap: var(--space-3xs);
+  padding: var(--space-s) var(--space-s) 0;
+  border-inline-start: 1px solid var(--color-bg-accent-2);
+}
+
+.stat-panel__item:first-child {
+  padding-inline-start: 0;
+  border-inline-start: 0;
+}
+
+.stat-panel__item dt {
+  font-size: var(--size-step-min-2);
+  font-weight: var(--font-bold);
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--color-text-accent);
+}
+
+.stat-panel__item dd {
+  margin: 0;
+  font-family: var(--font-condensed);
+  font-weight: var(--font-bold);
+  font-size: var(--size-step-4);
+  line-height: 1;
+  white-space: nowrap;
+}
+
+/* Secondary strip: special teams for skaters, points for goalies. */
+.stat-panel__extra {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: var(--space-xs) var(--space-l);
+  padding: var(--space-s) var(--space-m);
+  background: var(--color-bg-accent);
+  font-size: var(--size-step-min-1);
+}
+
+.stat-panel__extra-label {
+  font-family: var(--font-condensed);
+  font-weight: var(--font-bold);
+  font-size: var(--size-step-min-2);
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--color-text-accent);
+}
+
+.stat-panel__extra strong {
+  font-family: var(--font-condensed);
+  font-size: var(--size-step-1);
+}
+
+.stat-panel__extra-note {
+  margin-inline-start: auto;
+  color: var(--color-text-accent);
+}

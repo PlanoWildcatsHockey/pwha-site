@@ -36,7 +36,8 @@ class SortableTable extends HTMLElement {
 
   addSortButtons() {
     this.headers.forEach((th, index) => {
-      const label = th.textContent.trim();
+      if (th.hasAttribute('data-no-sort')) return;
+      const label = th.innerHTML.trim();
       th.textContent = '';
       th.setAttribute('aria-sort', 'none');
 
@@ -56,8 +57,10 @@ class SortableTable extends HTMLElement {
 
     const {collator} = this;
     this.rows.sort((a, b) => {
-      const aText = a.children[index]?.textContent.trim() ?? '';
-      const bText = b.children[index]?.textContent.trim() ?? '';
+      // A cell's data-sort value wins over its text (e.g. years, counts).
+      const key = cell => (cell?.dataset.sort ?? cell?.textContent ?? '').trim();
+      const aText = key(a.children[index]);
+      const bText = key(b.children[index]);
       const aEmpty = aText === '' || aText === '—';
       const bEmpty = bText === '' || bText === '—';
       if (aEmpty && bEmpty) return 0;

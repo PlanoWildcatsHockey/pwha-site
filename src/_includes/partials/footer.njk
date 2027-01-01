@@ -1,28 +1,9 @@
-<footer class="site-footer mt-l-xl p-s-m">
-  <div class="wrapper flow" style="--flow-space: var(--space-l)">
+<footer class="site-footer">
+  <div class="wrapper flow" style="--flow-space: var(--space-xl)">
 
-    {# ── Nav columns, crest bookends the row ── #}
-    <div class="grid footer-grid" style="--grid-min-item-size: 10rem; --grid-placement: auto-fit; --gutter: var(--space-l)">
-      {% for column in navigation.footer %}
-        <nav class="flow" style="--flow-space: var(--space-2xs)" aria-label="{{ column.heading }}">
-          <p class="footer-nav-heading">{{ column.heading }}</p>
-          {% for item in column.links %}
-            <a
-              href="{{ item.url }}"
-              class="footer-nav-link"
-              {{
-                helpers.getLinkActiveState(item.url,
-                page.url)
-                |
-                safe
-              }}
-              >{{ item.text }}</a
-            >
-          {% endfor %}
-        </nav>
-      {% endfor %}
-
-      <div class="footer-crest">
+    {# ── Crest and club line, then the sitemap columns ── #}
+    <div class="site-footer__top">
+      <div class="site-footer__brand flow" style="--flow-space: var(--space-s)">
         <img
           src="/logos/original4logo.svg"
           alt=""
@@ -32,13 +13,25 @@
           decoding="async"
           eleventy:ignore
         />
+        <p class="site-footer__tagline">Thirty years.<br>One Original.</p>
+        <a href="/support/" class="site-footer__cta">Support the club</a>
+      </div>
+
+      <div class="site-footer__columns">
+        {% for column in navigation.footer %}
+          <nav class="flow" style="--flow-space: var(--space-2xs)" aria-label="{{ column.heading }}">
+            <p class="footer-nav-heading">{{ column.heading }}</p>
+            {% for item in column.links %}
+              <a href="{{ item.url }}" class="footer-nav-link" {{ helpers.getLinkActiveState(item.url, page.url) | safe }}>{{ item.text }}</a>
+            {% endfor %}
+          </nav>
+        {% endfor %}
       </div>
     </div>
 
-    {# ── Bottom bar — legal/copyright gets the full row so it wraps as
-         little as possible; platforms + theme sit on their own row below ── #}
-    <div class="flow" style="--flow-space: var(--space-s)">
-      <p class="text-step-min-1 footer-legal">
+    {# ── Bottom bar: legal line, then social icons and the theme switch ── #}
+    <div class="site-footer__bottom">
+      <p class="footer-legal">
         <span class="cluster gutter-xs">
           <span>&copy; {% year %} {{ meta.siteName }}</span>
           {% for item in navigation.bottom %}
@@ -58,7 +51,7 @@
         Student-initiated, non-curricular club. Not affiliated with Plano ISD or Plano Senior High School.
       </p>
 
-      <div class="repel" aria-label="{{ meta.navigation.ariaBottom }}">
+      <div class="site-footer__icons" aria-label="{{ meta.navigation.ariaBottom }}">
         <nav class="cluster" aria-label="{{ meta.navigation.ariaPlatforms }}">
           <!-- gets the first item from the feed loop set in meta -->
           <a

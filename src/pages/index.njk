@@ -14,27 +14,48 @@ news:
   {# ── Hero ── #}
   <header class="full | section hero-section" style="--spot-color: var(--color-primary-surface)">
     <div class="section__inner">
-      {%
-        imageKeys {
-          "src": "/assets/images/IMG_9055.jpeg",
-          "alt": "",
-          "loading": "eager",
-          "containerClass": "hero-bg",
-          "imageClass": "hero-bg__img",
-          "widths": [650, 960, 1400, 1920, 2560],
-          "sizes": "100vw"
-        }
-      %}
+      {# Rotating background: one photo per visit, the next on each reload
+         (src/_data/homeHero.js). Without JavaScript the first one shows. #}
+      {% asyncEach photo in homeHero %}
+        <div class="hero-bg" data-hero-slide{% if not loop.first %} hidden{% endif %} style="--hero-focus: {{ photo.focus or 'center' }}">
+          {%
+            imageKeys {
+              "src": photo.src,
+              "alt": "",
+              "loading": "eager" if loop.first else "lazy",
+              "imageClass": "hero-bg__img",
+              "widths": [650, 960, 1400, 1920, 2560],
+              "sizes": "100vw"
+            }
+          %}
+        </div>
+      {% endeach %}
+      {% if homeHero.length > 1 %}
+        <script>
+          (() => {
+            const slides = document.querySelectorAll('[data-hero-slide]');
+            let i = 0;
+            try {
+              const last = localStorage.getItem('pwha-hero');
+              i = last === null ? Math.floor(Math.random() * slides.length) : (Number(last) + 1) % slides.length;
+              if (!Number.isInteger(i)) i = 0;
+              localStorage.setItem('pwha-hero', i);
+            } catch {
+              i = Math.floor(Math.random() * slides.length);
+            }
+            slides.forEach((s, n) => (s.hidden = n !== i));
+            slides[i].querySelector('img')?.setAttribute('loading', 'eager');
+          })();
+        </script>
+      {% endif %}
       <div class="wrapper">
         <div class="hero-content flow" style="--flow-space: var(--space-m-l)">
           {# Season mark — retires after the 2026-27 30th-anniversary season. The h1 below is the standing identity line and stays. #}
           <p class="hero-kicker">Thirty Years. One Original.</p>
           <h1 style="color: var(--color-light); --flow-space: var(--space-3xs)">Tradition. Pride. Plano.</h1>
-          <p class="hero-lead">
-            Supporting Plano Senior High School hockey — Varsity, Scholastic, players, families, and alumni.
-          </p>
+          <p class="hero-lead">We are Plano Wildcats Hockey.</p>
           <div class="cluster" style="--gutter: var(--space-s)">
-            <a href="/support/" class="button hero-btn-primary">Join the Club</a>
+            <a href="/support/" class="button hero-btn-primary">Support the Club</a>
           </div>
         </div>
       </div>

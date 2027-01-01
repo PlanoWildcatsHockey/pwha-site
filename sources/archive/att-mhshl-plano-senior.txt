@@ -1,0 +1,3947 @@
+F|9|Valley Ranch
+F|8|Mansfield
+F|7|NYTEX Sports Centre
+F|6|
+F|5|Richardson
+F|4|Fifth Third Arena (Frisco)
+F|3|Farmers Branch
+F|2|Plano
+F|1|McKinney
+F|0|Euless
+O|667048|Richardson/Rockwall-LJV
+O|667038|Prosper-LJV
+O|667036|Plano East-LJV
+O|667035|McKinney-LJV
+O|667034|Lovejoy-LJV
+O|667033|Frisco Black-LJV
+O|667032|Frisco Red-LJV
+O|667030|Allen-LJV
+O|667019|Highland Park-LJV
+O|667006|Richardson/Rockwall-LV
+O|667005|Prosper-LV
+O|667003|Plano East-LV
+O|667002|McKinney-LV
+O|667001|Frisco Black-LV
+O|667000|Frisco Red-LV
+O|666999|Flower Mound/Marcus-LV
+O|666998|Celina-LV
+O|666997|Allen-LV
+O|641854|Richardson/Rockwall
+O|641853|OKC
+O|641851|Plano East
+O|641850|Mansfield
+O|592772|Team Texas Girls-JVB
+O|592768|Richardson/Rockwall-JVB
+O|592765|Prosper-JVB
+O|592760|Northwest-JVB
+O|592757|Mansfield-JVB
+O|592756|Lovejoy-JVB
+O|592752|Grapevine/Colleyville-JVB
+O|592749|Frisco-JVB
+O|592748|Flower Mound/Marcus-JVB
+O|592746|Coppell-JVB
+O|592745|Celina-JVB
+O|592742|Arlington/Midlothian-JVB
+O|592647|Austin-VS
+O|592645|West Texas-VS
+O|592642|Plano West-VS
+O|592640|Plano East-VS
+O|592638|Northwest-VS
+O|592637|Mansfield-VS
+O|592636|Keller-VS
+O|592632|Denton County-VS
+O|592629|Allen-VS
+O|583826|Prosper-JVB
+O|583825|Plano West-JVB
+O|583812|Celina-JVB
+O|583784|Richardson/Rockwall-VS
+O|583783|Plano West-VS
+O|583771|Coppell-VS
+O|547521|Richardson/Rockwall-LJV
+O|547520|Plano West-LJV
+O|547518|Plano East White-LJV
+O|547517|Plano East Black-LJV
+O|547513|Lovejoy-LJV
+O|547512|Highland Park-LJV
+O|547505|Allen-LJV
+O|547498|McKinney-LJV
+O|547493|Frisco Black-LJV
+O|547487|Richardson/Rockwall-LV
+O|547486|Prosper White-LV
+O|547485|Plano West-LV
+O|547483|Plano East-LV
+O|547482|McKinney White-LV
+O|547481|McKinney Blue-LV
+O|547476|Frisco White-LV
+O|547475|Celina-LV
+O|547468|Allen-LV
+O|523486|Frisco-JVBW
+O|523485|Denton County-JVBW
+O|464442|Shreveport-JVBW
+O|464441|Richardson/Rockwall-JVBW
+O|464440|Prosper-JVBW
+O|464439|Plano West-JVBW
+O|464437|Northwest-JVBW
+O|464435|Mansfield Yellow-JVBW
+O|464430|Frisco-JVBW
+O|464428|Denton County-JVBW
+O|464427|Coppell-JVBW
+O|464425|Arlington/Midlothian-JVBW
+O|464386|Odessa-VSG
+O|464379|Birdville-VSG
+O|464367|Southlake Carroll-VSG
+O|464366|Richardson/Rockwall-VSG
+O|464365|Prosper-VSG
+O|464364|Plano West-VSG
+O|464363|Plano East-VSG
+O|464362|Mansfield-VSG
+O|464359|Frisco East-VSG
+O|464358|Denton County-VSG
+O|458817|Highland Park-JVB
+O|458815|Frisco-JVB
+O|458779|Mansfield-VB
+O|458773|Birdville-VB
+O|407834|Prosper White-JVE
+O|407833|Plano West-JVE
+O|407831|Plano East-JVE
+O|407830|Mckinney White-JVE
+O|407829|Frisco Black-JVE
+O|407828|Celina White-JVE
+O|407827|Allen Blue-JVE
+O|407804|Prosper White-VE
+O|407803|Prosper Green-VE
+O|407802|Plano West-VE
+O|407800|Plano East-VE
+O|407799|McKinney-VE
+O|407798|Frisco White-VE
+O|407797|Frisco Black-VE
+O|407796|Frisco Red-VE
+O|407795|Allen Blue-VE
+O|407794|Allen Red-VE
+O|380280|Plano East-VB
+O|380279|Birdville-VB
+O|380278|Richardson/Rockwall-JVB
+O|380276|McKinney-JVB
+O|318325|Mansfield-JVB
+O|318324|Keller-JVB
+O|318323|Flower Mound/Marcus-JVB
+O|318321|Birdville-JVB
+O|318320|Arlington/Midlothian-JVB
+O|318318|Richardson/Rockwall-JVB
+O|318315|Plano East-JVB
+O|318314|McKinney-JVB
+O|318313|Lovejoy-JVB
+O|318292|Tulsa-VB
+O|318291|Odessa-VB
+O|318290|Northwest-VB
+O|318285|Birdville-VB
+O|318280|Plano East-VB
+O|318279|Lovejoy-VB
+O|318278|Frisco West-VB
+O|312017|Lovejoy-VB
+O|312015|Allen-VB
+O|311993|McKinney-JVB
+O|311990|Celina-JVB
+O|270559|Prosper White-JVN
+O|270557|Prosper-VN
+O|270556|Plano West-JVN
+O|270555|Plano West-VN
+O|270551|Plano East Gold-JVN
+O|270550|Plano East-VN
+O|270546|McKinney-JVN
+O|270545|McKinney White-VN
+O|270544|McKinney Blue-VN
+O|270539|Frisco East White-JVN
+O|270538|Frisco East Black-JVN
+O|270537|Frisco West White-JVN
+O|270536|Frisco West Black-JVN
+O|270535|Frisco West-VN
+O|270534|Frisco East-VN
+O|270527|Celina-JVN
+O|270522|Allen Red-JVN
+O|270521|Allen Blue-VN
+O|270520|Allen Red-VN
+O|213784|Plano East-JVN
+O|213782|McKinney-JVN
+O|213769|Northwest-JVS
+O|213766|Flower Mound/Marcus-JVS
+O|213764|Birdville-JVS
+O|213762|Prosper-JVN
+O|213761|Plano West-JVN
+O|213759|Highland Park-JVS
+O|213758|Frisco West-JVN
+O|213757|Allen-JVN
+O|213756|Frisco East-JVN
+O|213304|Southlake Carroll-VS
+O|213303|Prosper-VS
+O|213302|Plano West-VS
+O|213300|Northwest-VS
+O|213299|Mansfield-VS
+O|213298|Highland Park-VS
+O|213297|Denton County-VS
+O|213296|Coppell-VS
+O|213295|Allen-VS
+O|208524|Frisco West-JVE
+O|208523|Frisco East-JVE
+O|208522|Allen-JVE
+O|208498|Mansfield-VS
+O|208497|Highland Park-VS
+O|208496|Denton County-VS
+O|181560|Richardson/Rockwall Black-VC
+O|181559|Richardson/Rockwall Red-VC
+O|181557|Plano East-VC
+O|181556|Jesuit-VC
+O|181555|Highland Park-VC
+O|181535|Richardson/Rockwall-JVC
+O|181534|Plano West-JVC
+O|181532|Plano East Black-JVC
+O|181531|Plano East Gold-JVC
+O|181530|Jesuit-JVC
+O|181529|Highland Park-JVC
+O|181528|Coppell-JVC
+O|174790|Keller-JVB
+O|174789|Birdville-JVB
+O|174788|Allen-JVB
+O|143614|Team Texas Girls-JVB
+O|143613|Shreveport-JVB
+O|143612|Prosper-JVB
+O|143611|Plano East-JVB
+O|143610|Northwest-JVB
+O|143609|Mansfield White-JVB
+O|143608|Mansfield Black-JVB
+O|143607|Lovejoy-JVB
+O|143605|Highland Park-JVB
+O|143604|Frisco-JVB
+O|143603|Flower Mound/Marcus-JVB
+O|143602|Denton County-JVB
+O|143601|Birdville-JVB
+O|143600|Allen-JVB
+O|143597|Richardson/Rockwall-JVB
+O|143573|Southlake Carroll-VS
+O|143572|Richardson/Rockwall-VS
+O|143571|Prosper-VS
+O|143570|Plano West-VS
+O|143568|Plano East-VS
+O|143567|Northwest-VS
+O|143566|Mansfield-VS
+O|143565|Lovejoy-VS
+O|143563|Grapevine/Colleyville-VS
+O|143561|Coppell-VS
+O|143560|Birdville-VS
+O|143559|Allen-VS
+O|140896|Mansfield-JVS
+O|140894|Flower Mound/Marcus-JVS
+O|140890|Plano West-JVS
+O|140871|Southlake Carroll-VS
+O|140863|Prosper-VS
+O|140862|Plano West-VS
+O|140860|Plano East-VS
+O|120010|Prosper-VN
+O|120009|Plano West-VN
+O|120006|McKinney-VN
+O|120005|Jesuit-VN
+O|120004|Highland Park-VN
+O|120003|Frisco White-VN
+O|120002|Frisco Red-VN
+O|120001|Frisco Black-VN
+O|120000|Flower Mound/Marcus-VN
+O|119999|Allen-VN
+O|119985|Prosper Green-JVN
+O|119983|Plano East Black-JVN
+O|119982|McKinney Blue-JVN
+O|119981|Highland Park-JVN
+O|119980|Frisco Black-JVN
+O|119979|Flower Mound/Marcus-JVN
+O|119978|Allen Blue-JVN
+O|114862|Prosper-JVS
+O|114850|Richardson/Rockwall-VS
+O|114848|Grapevine/Colleyville-VS
+O|97863|Southlake Carroll-JVS
+O|97862|Prosper-JVS
+O|97860|Highland Park-JVS
+O|97859|Grapevine/Colleyville-JVS
+O|97858|Frisco West-JVS
+O|97857|Flower Mound/Marcus-JVS
+O|97856|Coppell-JVS
+O|97838|Plano East-VS
+O|97837|Prosper-VS
+O|97836|Arlington/Midlothian-VS
+O|97835|Frisco Red-VS
+O|97834|Richardson/Rockwall-VS
+O|97832|Grapevine/Colleyville-VS
+O|97831|Frisco Black-VS
+O|97830|Birdville-VS
+O|97829|Allen-VS
+O|94071|Frisco East-JVS
+O|94070|Flower Mound/Marcus-JVS
+O|94069|Coppell-JVS
+O|94033|Denton County-VS
+O|94032|Birdville-VS
+O|94031|Allen-VS
+O|82438|McKinney-JVN
+O|82437|Frisco White-JVN
+O|82436|Frisco Red-JVN
+O|82435|Frisco Black-JVN
+O|82434|Plano East-JVN
+O|82433|Allen-JVN
+O|82432|Prosper White-JVN
+O|82431|Prosper Green-JVN
+O|82430|Plano West-JVN
+O|82429|Jesuit-JVN
+O|82426|McKinney-VN
+O|82425|Frisco White-VN
+O|82424|Frisco Black-VN
+O|82423|Frisco Red-VN
+O|82422|Plano East-VN
+O|82421|Allen-VN
+O|82420|Lovejoy-VN
+O|82419|Prosper-VN
+O|82418|Plano West-VN
+O|82417|Jesuit-VN
+O|74127|Highland Park-JVG
+O|65428|Plano West-JVG
+O|65426|McKinney-JVG
+O|65425|Highland Park-JVG
+O|65424|Flower Mound/Marcus Silver-JVG
+O|65423|Frisco Red-JVG
+O|65422|Jesuit-JVG
+O|65421|Frisco Black-JVG
+O|65420|Flower Mound/Marcus Black-JVG
+O|65419|Allen-JVG
+O|65413|Plano East-VS2
+O|65412|Arlington/Midlothian-VS2
+O|65411|Grapevine/Colleyville-VS2
+O|65410|Texas Girls HS Hockey-VS2
+O|65408|Birdville-VS2
+O|65407|Denton County-VS2
+O|62977|McKinney-JVS
+O|62976|Keller-JVS
+O|62975|Highland Park-JVS
+O|62955|Mansfield-VS
+O|62954|Keller-VS
+O|62953|Frisco-VS
+O|54943|Frisco Red-VN
+O|54942|Frisco Black-VN
+O|54941|Jesuit-VN
+O|54940|John Paul II-VN
+O|54938|Plano East-VN
+O|54937|McKinney-VN
+O|54936|Highland Park-VN
+O|54935|Allen-VN
+O|54934|Prosper-VN
+O|54924|Frisco White-JVN
+O|54923|Frisco Red-JVN
+O|54922|Frisco Black-JVN
+O|54921|Jesuit-JVN
+O|54919|Lovejoy-JVN
+O|54917|McKinney-JVN
+O|54916|Highland Park-JVN
+O|54915|Allen-JVN
+O|54914|Prosper-JVN
+O|54913|Plano West-JVN
+O|49439|Southlake Carroll-VS
+O|41136|Southlake Carroll-JVG
+O|41135|Richardson/Rockwall-JVG
+O|41119|Plano West-JVG
+O|41118|McKinney-JVG
+O|41117|Jesuit-JVG
+O|41116|Birdville-JVG
+O|41115|Frisco-JVG
+O|41103|Southlake Carroll-VS
+O|41101|Mansfield-VS
+O|41098|Frisco-VS
+O|41097|Denton County-VS
+O|41096|Flower Mound/Marcus-VS
+O|38949|Lovejoy-JVS
+O|38947|Highland Park-JVS
+O|38945|Frisco-JVS
+O|38920|Highland Park-VS
+O|38919|Frisco-VS
+O|38917|Denton County-VS
+O|32647|Frisco White-VN
+O|32646|Frisco Red-VN
+O|32645|Plano East-VN
+O|32644|Prosper-VN
+O|32643|Plano West-VN
+O|32641|McKinney Gray-VN
+O|32640|McKinney Blue-VN
+O|32609|Frisco Black-JVN
+O|32608|Frisco White-JVN
+O|32607|Frisco Red-JVN
+O|32606|Plano East-JVN
+O|32605|Prosper-JVN
+O|32604|Plano West-JVN
+O|32602|McKinney-JVN
+O|24131|Richardson/Rockwall-JVS
+O|24125|Mansfield-JVS
+O|24124|Keller-JVS
+O|24119|Flower Mound/Marcus-JVS
+O|24117|Birdville-JVS
+O|24104|Plano East-VS
+O|24103|Mansfield-VS
+O|24101|Grapevine/Colleyville-VS
+O|24100|Frisco-VS
+O|24099|Flower Mound/Marcus-VS
+O|24098|Denton County-VS
+O|24097|Allen-VS
+O|24096|Coppell-VS
+O|22017|Frisco-JV
+O|22016|Flower Mound/Marcus-JV
+O|22015|Denton County-JV
+O|21997|Plano East-VS
+O|21994|Grapevine/Colleyville-VS
+O|21993|Frisco-VS
+O|18740|Plano West-JVN
+O|18739|Prosper-JVN
+O|18738|McKinney-JVN
+O|18737|Plano East-JVN
+O|18736|Allen-JVN
+O|18735|Frisco White-JVN
+O|18734|Frisco Red-JVN
+O|18725|Plano West-VN
+O|18724|Lovejoy-VN
+O|18722|McKinney Gray-VN
+O|18721|McKinney Blue-VN
+O|18720|Plano East-VN
+O|18719|Allen-VN
+O|18718|Frisco White-VN
+O|18717|Frisco Black-VN
+O|18716|Frisco Red-VN
+O|17166|Mansfield-VS
+O|17161|Frisco-VS
+O|13797|Prosper-VS
+O|13795|Plano East-VS
+O|13794|McKinney-VS
+O|13793|Mansfield-VS
+O|13792|Highland Park-VS
+O|13791|Frisco-VS
+O|13790|Flower Mound/Marcus-VS
+O|12945|Frisco-VS
+O|12944|Flower Mound/Marcus-VS
+O|12943|Denton County-VS
+O|10169|Prosper-JVN
+O|10168|Plano West-JVN
+O|10165|McKinney 2-JVN
+O|10164|McKinney 1-JVN
+O|10163|Lovejoy-JVN
+O|10162|John Paul II-JVN
+O|10161|Frisco Black-JVN
+O|10160|Frisco White-JVN
+O|10159|Frisco Red-JVN
+O|10158|Allen-JVN
+O|10152|Plano West-VN
+O|10150|Plano East-VN
+O|10149|McKinney 2-VN
+O|10148|McKinney 1-VN
+O|10147|Lovejoy-VN
+O|10146|Frisco White-VN
+O|10145|Frisco Red-VN
+O|8766|Arlington/Midlothian-JVG
+O|8765|Southlake Carroll-JVG
+O|6195|Southlake Carroll-JVG
+O|6190|Plano West-JVG
+O|6186|Lovejoy-JVG
+O|6181|Keller-JVG
+O|6178|Jesuit-JVG
+O|6167|Arlington/Midlothian-JVG
+O|5765|Plano East-JVS
+O|5764|Keller-JVG
+O|5763|Arlington/Midlothian-JVG
+O|5762|Plano West-JVG
+O|3015|Jesuit-JV
+O|3014|Highland Park-JV
+O|3013|Flower Mound/Marcus-JV
+O|3011|Denton County-JV-1
+O|3007|McKinney-JV-Gray
+O|3006|McKinney-JV-Blue
+O|3005|Richardson/Rockwall-JV
+O|3004|Lovejoy-JV
+O|3001|Plano West-JV
+O|3000|John Paul 2-JV
+O|2997|Flower Mound/Marcus-VAR
+O|2996|Denton County-VAR
+O|2995|Coppell-VAR
+O|2993|McKinney-VAR-Gray
+O|2992|McKinney-VAR-Blue
+O|2990|Frisco-VAR-White
+O|2989|Frisco-VAR-Red
+O|2988|Plano West-VAR
+O|2987|John Paul 2-VAR
+O|2093|Jesuit-JVS
+O|2091|Allen-JVS
+O|882|Mid-Cities-JVS
+O|881|Mansfield-JVS
+O|880|Allen-JVS
+O|879|Highland Park-JVS
+O|878|John Paul II-JVS
+O|877|Denton County-JV
+O|876|Richardson/Rockwall-JVS
+O|875|Frisco-JVS
+O|874|Keller-JVS
+O|872|McKinney-JVS
+O|871|Jesuit-JVS
+O|870|Southlake Carroll-JVS
+O|869|Plano West-JVS
+P|3814044|Jupillo, Kamren
+P|3742530|Ogle, Trey
+P|3708725|Paziuk, Mykhailo
+P|3708721|Ysasaga, Braeden
+P|3708708|CLARKE, CONNOR
+P|3708701|Shobe, Ayden
+P|3708700|Veyan, Ulysse
+P|3708691|Kelly, Gianni
+P|3708688|Zavala-Dzhyoyeva, Martin
+P|3708651|Peperis, Abel
+P|3584418|Gatewood, Gram
+P|3478187|McGee, Matthew
+P|3478184|Doyle, Carter
+P|3478183|Downum, Tyler
+P|3478180|Bywater, Isaac
+P|3474439|Doyle, Carter
+P|3465070|Rodriguez, Luciano
+P|3429084|Herr-E, Iverson
+P|3094876|Vesel, Jaqueline
+P|3063273|Vesel, Jacqueline
+P|3015242|Paziuk, Mykhailo
+P|3012033|Harsila, Brooks
+P|2996093|Roodgarmi, Raudeen
+P|2996087|Smith, Peyton
+P|2996080|Ysasaga, Braeden
+P|2996068|Yu, David
+P|2996067|Riska, Brett
+P|2996066|Trainer, Cody
+P|2996064|Rivest, Felix
+P|2996063|Medushevski, Sergey
+P|2996061|Fowler, Isiah
+P|2996059|Barton, Ethan
+P|2996054|Shobe, Ayden
+P|2996049|Jupillo, Kamren
+P|2996030|Brandt, Maxton
+P|2994481|CLARKE, CONNOR
+P|2914868|Veyan, Ulysse
+P|2914808|Bywater, Isaac
+P|2914775|Herr, Iverson
+P|2914645|Reiff, Miranda
+P|2860866|Weed, Logan
+P|2809131|Thomas, Cole
+P|2809123|Hu, Kai
+P|2799391|Wolfe, Ben
+P|2799387|Mun, Hudson
+P|2799384|Matson, Kien
+P|2799383|Litaker, Zachary
+P|2799379|Hansard, Ford
+P|2799376|Birch, Rex
+P|2599895|Medusevschi, Sergey
+P|2599894|Cox, Julian
+P|2593025|McMahon, Luke
+P|2593015|Thomas, Cole
+P|2593007|Hu, Kai
+P|2573900|Wallace, William
+P|2573882|Herr, Iverson
+P|2573865|ONeill, Nolan
+P|2571501|Rivest, Felix
+P|2571488|Hansard, Ford
+P|2571484|Ysasaga, Braeden
+P|2571480|Lee, Stephen
+P|2571479|Mun, Hudson
+P|2571476|Shobe, Ayden
+P|2571452|Rivett, Ryder
+P|2571420|Pannell, Cyle
+P|2571413|Plate, Flynn
+P|2381081|Rivett, Ryder
+P|2381073|Ahn, Jacob
+P|2381072|Litaker, Zach
+P|2357757|Herr, Iverson
+P|2357619|Kennington, Charlie
+P|2352545|Huntting, David
+P|2299765|Gamache, Kyle
+P|2261447|Perry, Jackson
+P|2260287|Ysasaga, Braeden
+P|2250767|Martinez, Dominic
+P|2177152|Hu, Kai
+P|2177149|Fowler, Isiah
+P|2177148|Hansard, Ford
+P|2177147|Rivest, Felix
+P|2177054|Thomas, Cole
+P|2176574|Doyle, Carter
+P|2176572|Riska, Brett
+P|2176441|Clarke, Connor
+P|2175461|Johnston, Noah
+P|2175132|Yu, David
+P|2064300|McMahon, Luke
+P|2064190|Miyamoto, Anthony
+P|2047186|Pace, Gavin
+P|2047185|McGee, Michael
+P|2047184|Harsila, Brooks
+P|2047181|Drake, Andrew
+P|2047178|Birch, Rex
+P|2047177|Barton, Ethan
+P|2047176|Mun, Hudson
+P|1886626|Kelley, Spencer
+P|1886619|Thomas, Tanner
+P|1871585|Fowler, Isaih
+P|1858587|Pace, Zander
+P|1858403|McMahon, Luke
+P|1858073|Lee, Stephen
+P|1857915|Chen, Leon
+P|1857826|Zheng, Landon
+P|1857610|Cancelmi, Anthony
+P|1856726|Thomas, Cole
+P|1843000|Rivest, Felix
+P|1842998|Rivest, Remi
+P|1842993|Hu, Kai
+P|1842992|Hansard, Ford
+P|1842988|Drake, Andrew
+P|1842984|Birch, Rex
+P|1842857|Barton, Ethan
+P|1842719|Riska, Brett
+P|1842714|Doyle, Carter
+P|1842708|Yu, David
+P|1842703|McElrath, James
+P|1756894|Deraleau, Derrick
+P|1688432|Ysasaga, Braden
+P|1688431|Lee, Steve
+P|1683210|Heise, Carter
+P|1635056|Hu, Kai
+P|1635055|Hansard, Ford
+P|1634890|Cancelmi, Anthony
+P|1634889|Mun, Hudson
+P|1634887|Perry, Jackson
+P|1634883|Birch, Rex
+P|1600789|Rivest, Felix
+P|1600785|Rivest, Remi
+P|1600772|Miyamoto, Anthony
+P|1600767|Chen, Leon
+P|1600756|Barton, Ethan
+P|1600751|Ysasaga, Braeden
+P|1600747|Drake, Andrew
+P|1600726|Clarke, Connor
+P|1599363|O'Neill, Nolan
+P|1518397|McGee, Michael
+P|1467481|Harris, Archer
+P|1467386|Morel, Sasha
+P|1467102|Pace, Gavin
+P|1466829|Wallace, William
+P|1466433|Yu, David
+P|1465688|Figuerola, Sergi
+P|1431029|Thomas, Cole
+P|1423143|Perez, Jackson
+P|1423135|Hageman, Gage
+P|1275512|Shelton, Joshua
+P|1274283|Pace, Zander
+P|1269922|Gonzalez, Christian
+P|1269921|Fowler, Asa
+P|1258326|Henke, Luke
+P|1257923|Perry, Jackson
+P|1257919|Drake, Andrew
+P|1257268|CHEN, LEON
+P|1257251|Barton, Ethan
+P|1255924|Morel, Sasha
+P|1142264|Markowitz , Yehuda Zev
+P|1142263|Birch , Rex
+P|1125652|Hansard, Ford
+P|1121724|Harris, Archer
+P|1097377|Mcgee, Michael
+P|1097075|MIYAMOTO, ANTHONY
+P|1097057|Ysasaga, Braeden
+P|1097042|Henke, Luke
+P|1097040|Drake, Andrew
+P|1097037|Barton, Ethan
+P|1056912|Goeters, Evan
+P|1056657|Cancelmi, Anthony
+P|1056650|Thomas, Cole
+P|1056481|Perry, Payton
+P|1056371|Leclair, Anabelle
+P|1056246|Downum, Tyler
+P|1056213|Zheng, Landon
+P|1056208|Rivest, Remi
+P|1056206|Pace, Zander
+P|1054947|Rivest, Felix
+P|1054943|Gageby, Derick
+P|1054879|Pierce, Brendan
+P|1054868|Perry, Jackson
+P|995284|Shelton, Joshua
+P|984591|Newbold, Darin
+P|984590|Harsila, Brooks
+P|979549|Litaker, Zachary
+P|979372|Wolfe, Benjamin
+P|979371|Weedon, Cal
+P|979368|Perez, Jackson
+P|979365|Morel, Sasha
+P|979364|McMahon, Luke
+P|979361|Hageman, Gage
+P|979356|Griffith, Christian
+P|949322|Kirk, Bailin
+P|862236|Scanlon, Jake
+P|862232|Pierce, Brendan
+P|862224|Pace, Zander
+P|862220|Rivest, Remi
+P|862217|Zheng, Landon
+P|772272|Hosack, Lucas
+P|772271|Caldwell, Kaine
+P|767566|McGee, Matthew
+P|767516|Hansard, Ford
+P|763113|Laue, Madison
+P|753989|Birch, Rex
+P|753983|Barton, Ethan
+P|753913|Perdomo, Alexander
+P|753524|Henke, Luke
+P|753522|Newbold, Darin
+P|753518|Rivest, Felix
+P|753517|Rivest, Remi
+P|753148|Thomas, Cole
+P|753012|Scanlon, Jake
+P|753010|Pierce, Brendan
+P|711122|Shelton, Joshua
+P|709651|Pampillonia, Brady
+P|709587|Fowler, Isiah
+P|702121|Matson, Kien
+P|702032|Watrous, Matthew
+P|702030|Hageman, Gage
+P|702028|Wolfe, Benjamin
+P|702027|Scott, Zane
+P|702025|Goeters, Evan
+P|702024|Smith, Rial
+P|702023|Weedon, Cal
+P|702022|Mcmahon, Luke
+P|702020|Kirk, Bailin
+P|702019|Gageby, Derick
+P|702018|Matlock, Mk
+P|702017|Pace, Zander
+P|693697|Griffith, Christian
+P|693661|Markowitz, Yehuda
+P|666776|Perry, Payton
+P|665338|Sobieski, Jake
+P|626160|Williams-FVS, Sam
+P|553607|Gageby, Derrick
+P|553606|Morel, Alexandre "Sasha"
+P|553605|Waltrous, Matthew
+P|553604|Waltrous, Matthew
+P|552223|Hollingshead-FVS, Darian
+P|552196|Kirk, Bailin
+P|552192|Day Jr, Jason
+P|530005|Drake, Andrew
+P|526803|Johnston, Brayden
+P|525435|Innes, Oliver
+P|524397|Mun, Hudson
+P|523750|Rivest, Felix
+P|523749|Mcmahon, Luke
+P|523741|Wolfe, Benjamin
+P|523706|Newbold, Darin
+P|523705|Harsila, Brooks
+P|523522|Zheng, Landon
+P|523421|Matlock, Mk
+P|523342|Griffith, Patrick
+P|523301|Pace, Zander
+P|523299|Rivest, Remi
+P|523294|Goeters, Evan
+P|523292|Weedon, Cal
+P|522980|Machness-FVS, Tom
+P|502943|Shelton, Joshua
+P|497049|Hamilton-FVS, Dylan
+P|497032|Roberts-FVS, Jack
+P|497012|Norkiewicz-FVS, Grant
+P|496934|Thompson, Jacob
+P|485992|Norkiewicz, Grant
+P|471720|Hageman, Gage
+P|460136|Reagan, Brodie
+P|451194|Newbold, Darin
+P|448218|Yu, David
+P|433952|Jones, Isaiah
+P|433318|Shelton - U, Joshua
+P|433317|Norkiewicz - U, Grant
+P|433316|Vandergriff - U, Andrew
+P|433315|Nygaard - F, Xander
+P|433314|Hatch - F, William (Liam)
+P|433313|Perry - F, Seth
+P|433312|Zvezdin - F, Michael
+P|433311|Tucker - F, Mason
+P|433309|Lelko - F, Koby
+P|433308|Shelton - U, Joshua
+P|433307|Rose - F, Jake
+P|433306|Roberts - F, Jack
+P|433305|Norkiewicz - F, Grant
+P|433304|Aragon - F, Camden
+P|433303|Pladsen - F, Brett
+P|433302|Vandergriff - U, Andrew
+P|428761|Rose-FVS, Jake
+P|428546|Monzingo, Kimberly
+P|427653|Zheng, Landon
+P|409283|Pace, Zander
+P|385762|Williams, Trey
+P|379845|Rose, Maxwell (Max)
+P|379844|Rose, Maxwell (Max)
+P|379843|Plandsen, Brett
+P|379842|Hatch, William (Liam)
+P|379841|Roberts, Jack
+P|379839|Figueres-FVS, Jose "Marti"
+P|361792|Hu, Kai
+P|361703|Zvezdin, Michael
+P|361696|Hopson, Toby
+P|348242|Matlock, MK
+P|346686|Kirk, Bailin
+P|346683|Wolfe, Zak
+P|346505|Perez, Jackson
+P|346061|Scott, Zane
+P|346060|Pace, Zander
+P|346059|Watrous, Matthew
+P|345143|Monzingo, Kimberly
+P|344781|Wolfe, Ben
+P|344779|Weedon, Cal
+P|344775|Rivest, Remi
+P|344132|Pierce, Brendan
+P|344028|Gageby, Derick
+P|333666|Vandergriff, Andrew
+P|333519|Hale, Sebastian
+P|272018|Matlock, MK
+P|270957|Robertson-U, Karter
+P|270503|Williams, Trey
+P|270487|Coon, Brenden
+P|270368|Hale-U, Sebastian
+P|270246|Lelko, Koby
+P|270193|Priest, Ryan
+P|269469|Norkiewicz, Grant
+P|269466|Shelton, Joshua
+P|260127|Fowler, Isiah
+P|243710|Mchenry, Strummer
+P|243709|Salvidar, Rico
+P|242579|Laidlaw, Grady
+P|227769|Pace, Zander
+P|226319|Williams, Samuel
+P|226231|Zheng, Landon
+P|226227|Goeters, Evan
+P|224558|Shelton, Joshua
+P|213450|Norkiewicz, Grant
+P|213389|Crawford, Colton
+P|204019|Shelton-FVS, Josh
+P|198595|Machness, Tom
+P|198592|Dalton-FVS, Aidan
+P|198583|Scott, Zane
+P|198542|Morel, Sasha
+P|191319|Shelton, Joshua
+P|190583|Kelly, Grant
+P|180248|Fowler-U, Asa
+P|177586|Dalton, Aidan
+P|177079|Matlock, MK
+P|177031|Kirk, Bailin
+P|170709|Stout, Logan
+P|157042|Fulton AC 218294, Joseph
+P|157041|Love AC 449874, Cory
+P|150848|Rose-U, Jake
+P|150598|Rose Ac, Tommy
+P|150597|Rosen HC 444111, Nathaniel
+P|150596|Roberston, Karter
+P|150595|Shelton, Josh
+P|150594|Bruner, Jodie
+P|150593|Rose Ac, Tommy
+P|150592|Rosen AC 444111, Nathaniel
+P|150590|Mcclelland, Lian
+P|150589|Marshall, Sam
+P|144379|Rea, Jessica
+P|144356|Perry-U, Seth
+P|144354|Machness, Tom
+P|144340|Monzingo, Kimberly
+P|144320|Gorley, Alex
+P|143285|Pace, Zander
+P|142601|Dalton, Aidan
+P|122282|Perry-FVS, Seth
+P|121813|Smith, Rial
+P|120800|Trylovich, Elizabeth
+P|115107|Zvezdin, Michael
+P|115093|Pladsen, Brett
+P|115085|Aragon, Camden
+P|112631|Saldivar Jr, Ricardo
+P|102808|Teeling, Robert
+P|100929|Nygaard, Xander
+P|99990|Goeters, Evan
+P|99337|Moyer, Gil
+P|97549|Coon, Brenden
+P|97224|Coon, Brenden
+P|90938|Stevens, Matthew
+P|82908|Rehkemper, Austin
+P|81548|Duong, Jason
+P|81545|Duong, Jason
+P|81397|Bissell, Andrew
+P|81241|Rogers, Daimin
+P|81240|Warriner, Zachary
+P|81239|Aragon, Camden
+P|81103|Rea, James
+P|81101|Harrison, Ethan
+P|81100|Ferkany, Andrew
+P|81081|Machness, Tom
+P|81077|Watrous, Matthew
+P|81074|Monzingo, Kimberly
+P|71817|Rose, Max
+P|66254|Pierce, Brendan
+P|64626|Percy, Jack
+P|56392|Chen, Ryan
+P|55944|Rose, Thomas
+P|55943|Marshall, Samuel
+P|55942|Priest, Ryan
+P|55941|Saldivar, Ricardo
+P|55940|Schleicher, Noah
+P|55939|Rose-U, Maxwell
+P|55938|Stevens, Matthew
+P|55937|norkiewicz, Joshua
+P|55936|Luong, Jason
+P|55934|Norkiewicz, Jacob
+P|55933|Buchanan, Hunter
+P|55932|Burns, Hayden
+P|55931|Kelly, Grant
+P|55930|Harrison, Ethan
+P|55929|Herd, Dylan
+P|55928|Weerasinghe, Dilanka
+P|55926|Ellis, Dalton
+P|55925|Burns, Collin
+P|55924|Jeanes, Blake
+P|55923|Ferkany, Andrew
+P|52968|Rose, Max
+P|52967|Harrison, Ethan
+P|52966|Ferkany, AJ
+P|52247|Norkiewicz, Grant
+P|51906|Riddle, Sam
+P|51721|Williams, Trey
+P|51717|Rose, Jake
+P|51713|Methvin, Brayden
+P|51708|Crawford, Colton
+P|51660|Lelko, Koby
+P|51558|Hatch, William
+P|51501|Veyan, Nahuel
+P|51419|Schleicher, Noah
+P|51383|Priest, Ryan
+P|41585|Burns, Hayden
+P|41270|Marshall, Samuel
+P|41268|Weerasinghe, Dilanka
+P|41267|Dykstra, Cameron
+P|40903|Stevens, Mathew
+P|40901|Hatch, Liam
+P|39464|Smith, Rial
+P|32982|Williams, Trey
+P|32977|Roberts-U, Jack
+P|32968|Crawford, Colton
+P|32855|Priest, Ryan
+P|32830|Lelko, Koby
+P|32790|Norkiewicz, Joshua
+P|32789|Norkiewicz, Jacob
+P|32341|Robertson, Karter
+P|32256|Laidlaw, Grady
+P|28296|Stevens, Matthew
+P|26737|Schleicher, Noah
+P|26340|Norkiewicz, Jacob
+P|18444|Burns, Collin
+P|17891|Stevens, Matthew
+P|17887|Herd, Dylan
+P|17370|Shelton, Jarod
+P|17324|Teeling-FVS, Robert
+P|17323|Zvezdin, Michael
+P|17319|Pladsen, Brett
+P|16604|Boulanger, Luc
+P|16602|Kelly, Grant
+P|16599|Rose, Thomas
+P|16592|Sylvester, Sam
+P|16589|Nygaard, Xander
+P|16536|Caldwell-FVS, Kaine
+P|16216|Harrison, Ethan
+P|15036|Buchanan, Hunter
+P|15035|Christian, Jordan
+P|15034|Boulanger, Luc
+P|15033|Ebert, Ryan
+P|15032|Warriner, Zach
+P|15031|Saldivar, Rico
+P|15030|Kelly, Grant
+P|15029|Sylvester, Sam
+P|15028|Ellis, Dalton
+P|15026|Burns, Hayden
+P|15025|Luong, Jason
+P|15024|Winkler, Garrett
+P|15023|Rose, Thomas
+P|15022|Weersinghe, Dilanka
+T|873|74|Plano Senior-JVS|JV-Silver
+W|873|R|14|1|20|16|1|0|1|2|52|122|38|213:00
+K|873|R|16216|5|P|16|30|12|02:00|3|3|6
+K|873|R|15026|10|F|18|18|14|06:00|3|0|2
+K|873|R|81103|51|F|19|13|17|08:00|0|1|1
+K|873|R|15028|12|F|15|10|11|22:00|0|0|2
+K|873|R|15036|66|F|18|8|12|04:00|2|0|2
+K|873|R|15031|19|F|18|9|8|42:00|0|0|1
+K|873|R|15030|18|D|19|8|8|12:00|3|1|0
+K|873|R|15022|2|F|17|5|9|04:00|0|0|0
+K|873|R|15023|6|F|19|7|5|16:00|0|1|2
+K|873|R|144379|97|D|17|2|10|04:00|0|0|0
+K|873|R|15025|9|D|18|1|10|14:00|0|1|0
+K|873|R|18444|77|P|17|6|4|00:00|0|0|0
+K|873|R|15035|53|F|9|3|6|08:00|0|0|0
+K|873|R|15034|40|G|4|1|3|16:00|0|0|0
+K|873|R|15032|24|F|18|1|2|34:00|0|0|0
+K|873|R|15029|14|F|16|0|2|07:00|0|0|0
+K|873|R|15024|8|D|5|0|0|12:00|0|0|0
+G|873|R|15033|35|13|1|0|0|0|160|11|0|323:31|00:00|0|0
+G|873|R|15034|40|14|5|1|0|1|263|27|0|554:32|00:00|0|1
+C|873|Bateman AC 192742-4 MD, Paul @15039|
+C|873|Boulanger, Luc @15034|40
+C|873|Buchanan, Hunter @15036|66
+C|873|Burns, Collin @18444|77
+C|873|Burns, Hayden @15026|10
+C|873|Christian, Jordan @15035|53
+C|873|Ebert, Ryan @15033|35
+C|873|Ellis, Dalton @15028|12
+C|873|Harrison, Ethan @16216|5
+C|873|Kelly, Grant @15030|18
+C|873|Luong, Jason @15025|9
+C|873|Rea, James @81103|51
+C|873|Rea, Jessica @144379|97
+C|873|Rose, Thomas @15023|6
+C|873|Saldivar, Rico @15031|19
+C|873|Sammon HC 044561-4 MD, Brett @15038|
+C|873|Smith AC 160299-3, Rob @15040|
+C|873|Sylvester, Sam @15029|14
+C|873|Warriner, Zach @15032|24
+C|873|Weersinghe, Dilanka @15022|2
+C|873|Winkler, Garrett @15024|8
+M|873|8335|2014-10-05|19:45|R|881|A|5|2||||0
+M|873|8352|2014-10-12|19:30|R|882|H|12|1||||1
+M|873|8363|2014-10-19|16:30|R|874|H|6|1||||1
+M|873|8383|2014-10-26|16:30|R|872|A|7|0||||1
+M|873|8407|2014-11-02|18:00|R|877|H|4|8||||1
+M|873|8427|2014-11-09|18:00|R|878|A|10|2||||2
+M|873|8451|2014-11-16|18:45|R|879|H|4|0||||2
+M|873|8475|2014-11-23|21:00|R|880|A|4|3||||1
+M|873|8487|2014-12-07|18:00|R|869|A|3|2||1||2
+M|873|8513|2014-12-14|18:45|R|876|H|8|3||||2
+M|873|8533|2014-12-21|19:30|R|871|H|1|2||1|1|1
+M|873|8544|2015-01-04|18:15|R|870|A|3|4||1|1|0
+M|873|8561|2015-01-11|18:00|R|880|A|6|0||||1
+M|873|8594|2015-01-25|21:00|R|875|H|4|2||||1
+M|873|8610|2015-02-01|18:00|R|879|A|14|0||||1
+M|873|8629|2015-02-08|18:00|R|877|H|6|4||||1
+M|873|8656|2015-02-22|18:15|R|878|H|11|1||||2
+M|873|8680|2015-03-01|19:30|R|872|A|6|2||||1
+M|873|8690|2015-03-08|18:15|R|874|A|8|3||||0
+M|873|8704|2015-03-15|19:30|R|882|H|1|0|Forfeit|||1
+T|2092|108|Plano Senior-JVS|JV-Silver
+K|2092|R|16216|5|P|1|2|1|00:00|0|0|0
+K|2092|R|15028|12|F|2|2|1|00:00|0|0|0
+K|2092|R|15036|66|F|2|1|2|00:00|0|0|0
+K|2092|R|15030|18|D|2|1|0|00:00|0|0|0
+K|2092|R|15025|9|D|2|1|0|12:00|1|0|1
+K|2092|R|15026|10|F|2|0|1|02:00|0|0|0
+K|2092|R|15022|2|F|2|0|1|02:00|0|0|0
+K|2092|R|81103|51|F|1|0|0|15:00|0|0|0
+K|2092|R|15024|8|D|1|0|0|00:00|0|0|0
+K|2092|R|18444|77|P|2|0|0|12:00|0|0|0
+K|2092|R|144379|97|D|2|0|0|00:00|0|0|0
+K|2092|R|15023|6|F|2|0|0|00:00|0|0|0
+K|2092|R|15031|19|F|2|0|0|04:00|0|0|0
+K|2092|R|15029|14|F|2|0|0|00:00|0|0|0
+K|2092|R|15032|24|F|2|0|0|04:00|0|0|0
+G|2092|R|15034|40|2|1|1|0|0|40|4|0|90:00|00:00|0|0
+C|2092|Bateman AC 192742-4 MD, Paul @15039|
+C|2092|Boulanger, Luc @15034|40
+C|2092|Buchanan, Hunter @15036|66
+C|2092|Burns, Collin @18444|77
+C|2092|Burns, Hayden @15026|10
+C|2092|Christian, Jordan @15035|53
+C|2092|Ebert, Ryan @15033|35
+C|2092|Ellis, Dalton @15028|12
+C|2092|Harrison, Ethan @16216|5
+C|2092|Kelly, Grant @15030|18
+C|2092|Luong, Jason @15025|9
+C|2092|Rea, James @81103|51
+C|2092|Rea, Jessica @144379|97
+C|2092|Rose, Thomas @15023|6
+C|2092|Saldivar, Rico @15031|19
+C|2092|Sammon HC 044561-4 MD, Brett @15038|
+C|2092|Smith AC 160299-3, Rob @15040|
+C|2092|Sylvester, Sam @15029|14
+C|2092|Warriner, Zach @15032|24
+C|2092|Weersinghe, Dilanka @15022|2
+C|2092|Winkler, Garrett @15024|8
+M|2092|16439|2015-03-22|19:45|R|2091|H|7|2||||3
+M|2092|16824|2015-03-29|16:45|R|2093|H|0|2||||0
+T|2994|138|Plano Senior-VAR|Varsity
+W|2994|R|14|14|10|0|0|0|8|2|2|11|38|62:00
+K|2994|R|41267|45|P|4|4|1|06:00|0|0|0
+K|2994|R|16216|10|P|6|2|3|00:00|1|0|0
+K|2994|R|16599|6|P|8|0|3|00:00|0|0|0
+K|2994|R|41268|36|P|8|2|0|00:00|0|0|0
+K|2994|R|32790|31|P|8|0|2|04:00|0|0|0
+K|2994|R|15026|34|P|7|1|0|05:00|0|0|0
+K|2994|R|15028|46|P|7|1|0|14:00|0|0|0
+K|2994|R|81103|49|P|9|1|0|02:00|0|0|0
+K|2994|R|55924|32|P|6|0|1|00:00|0|0|0
+K|2994|R|32855|15|P|6|0|1|00:00|0|0|0
+K|2994|R|40901|13|P|1|0|0|00:00|0|0|0
+K|2994|R|665338|25|P|1|0|0|00:00|0|0|0
+K|2994|R|17891|5|P|1|0|0|00:00|0|0|0
+K|2994|R|16592|47|P|1|0|0|00:00|0|0|0
+K|2994|R|32830|8|P|3|0|0|00:00|0|0|0
+K|2994|R|41270|19|P|3|0|0|00:00|0|0|0
+K|2994|R|144379|11|P|5|0|0|00:00|0|0|0
+K|2994|R|32789|17|P|6|0|0|00:00|0|0|0
+K|2994|R|15036|44|P|7|0|0|08:00|0|0|0
+K|2994|R|15035|43|P|7|0|0|21:00|0|0|0
+K|2994|R|16602|48|P|7|0|0|00:00|0|0|0
+K|2994|R|18444|29|P|9|0|0|00:00|0|0|0
+G|2994|R|16604|40|3|0|0|0|0|0|0|0|00:00|00:00|0|0
+G|2994|R|1756894|30|9|0|7|0|2|488|38|0|404:00|00:00|0|0
+C|2994|Boulanger, Luc @16604|40
+C|2994|Buchanan, Hunter @15036|44
+C|2994|Burns, Collin @18444|29
+C|2994|Burns, Hayden @15026|34
+C|2994|Christian, Jordan @15035|43
+C|2994|Deraleau, Derrick @1756894|30
+C|2994|Dykstra, Cameron @41267|45
+C|2994|Ellis, Dalton @15028|46
+C|2994|Harrison, Ethan @16216|10
+C|2994|Hatch, Liam @40901|13
+C|2994|Jeanes, Blake @55924|32
+C|2994|Kelly, Grant @16602|48
+C|2994|Lelko, Koby @32830|8
+C|2994|Marshall, Samuel @41270|19
+C|2994|Norkiewicz, Jacob @32789|17
+C|2994|Norkiewicz, Joshua @32790|31
+C|2994|Priest, Ryan @32855|15
+C|2994|Rea, James @81103|49
+C|2994|Rea, Jessica @144379|11
+C|2994|Rose, Thomas @16599|6
+C|2994|Smith AC 160299-3, Rob @15040|
+C|2994|Sobieski, Jake @665338|25
+C|2994|Stevens, Matthew @17891|5
+C|2994|Sylvester, Sam @16592|47
+C|2994|Weerasinghe, Dilanka @41268|36
+M|2994|21218|2015-05-07|18:30|R|2987|H|1|4||||1
+M|2994|21660|2015-05-14|20:15|R|2996|A|2|3||1|1|3
+M|2994|21666|2015-05-21|19:00|R|2997|A|4|6||||0
+M|2994|21670|2015-05-28|18:30|R|2988|H|0|7||||1
+M|2994|21677|2015-06-04|18:30|R|2995|A|0|1|Forfeit|||3
+M|2994|21688|2015-06-11|18:30|R|2993|H|1|2||1|1|2
+M|2994|21691|2015-06-18|18:30|R|2992|A|2|5||||1
+M|2994|21704|2015-06-25|19:45|R|2993|A|0|6||||4
+M|2994|21707|2015-07-09|18:45|R|2989|H|0|1||||1
+M|2994|21718|2015-07-16|20:30|R|2990|A|1|6||||4
+T|3009|138|Plano Senior-JV|JV
+W|3009|R|17|4|13|8|0|1|4|0|26|59|27|118:00
+K|3009|R|16216|10|P|9|15|7|04:00|3|0|3
+K|3009|R|81103|49|P|13|7|6|02:00|0|2|0
+K|3009|R|41585|34|P|9|5|7|02:00|2|0|0
+K|3009|R|40901|13|P|13|5|5|16:00|0|0|1
+K|3009|R|32789|17|P|13|4|6|38:00|0|0|0
+K|3009|R|32855|15|P|12|4|4|00:00|0|0|0
+K|3009|R|55924|32|P|12|5|2|08:00|0|0|2
+K|3009|R|41270|19|P|11|2|5|12:00|0|0|0
+K|3009|R|32830|8|P|12|2|3|04:00|0|0|0
+K|3009|R|17887|2|P|11|2|1|02:00|0|0|1
+K|3009|R|15032|4|P|11|1|1|02:00|0|0|0
+K|3009|R|32790|31|P|13|1|1|20:00|0|0|0
+K|3009|R|40903|5|P|6|0|0|00:00|0|0|0
+K|3009|R|16592|47|P|11|0|0|00:00|0|0|0
+K|3009|R|17370|23|P|12|0|0|00:00|0|0|0
+G|3009|R|16604|40|2|0|0|0|0|0|0|0|00:00|02:00|0|0
+G|3009|R|1756894|30|13|9|4|0|0|287|26|3|583:53|00:00|0|0
+C|3009|Boulanger, Luc @16604|40
+C|3009|Burns, Hayden @41585|34
+C|3009|Deraleau, Derrick @1756894|30
+C|3009|Harrison, Ethan @16216|10
+C|3009|Hatch, Liam @40901|13
+C|3009|Herd, Dylan @17887|2
+C|3009|Jeanes, Blake @55924|32
+C|3009|Lelko, Koby @32830|8
+C|3009|Marshall, Samuel @41270|19
+C|3009|Norkiewicz, Jacob @32789|17
+C|3009|Norkiewicz, Joshua @32790|31
+C|3009|Priest, Ryan @32855|15
+C|3009|Rea, James @81103|49
+C|3009|Shelton, Jarod @17370|23
+C|3009|Stevens, Mathew @40903|5
+C|3009|Sylvester, Sam @16592|47
+C|3009|Warriner, Zach @15032|4
+M|3009|21214|2015-05-03|15:30|R|3000|H|8|0||||1
+M|3009|21655|2015-05-10|20:00|R|3005|A|5|1||||1
+M|3009|21728|2015-05-17|15:30|R|3001|H|5|2||||1
+M|3009|21738|2015-05-31|18:00|R|3011|A|6|3||||3
+M|3009|21750|2015-06-07|19:45|R|3007|H|6|1||||1
+M|3009|21751|2015-06-14|16:00|R|3004|A|0|1||||1
+M|3009|21760|2015-06-21|16:00|R|3015|H|2|6||||1
+M|3009|21770|2015-06-28|18:15|R|3014|A|11|0||||3
+M|3009|21775|2015-07-05|16:00|R|3006|A|3|2||||1
+M|3009|21794|2015-07-18|17:45|R|3007|H|2|4||||4
+M|3009|34935|2015-07-21|19:45|R|3004|H|6|0||||4
+M|3009|34938|2015-07-26|18:30|R|3013|A|5|4||1|1|4
+M|3009|34940|2015-07-28|18:30|R|3015|A|1|3||||4
+T|5766|230|Plano Senior-JVG|JV Gold
+W|5766|R|7|1|4|4|0|0|0|0|12|14|2|56:00
+K|5766|R|52967|5|F|4|5|3|02:00|0|0|2
+K|5766|R|81103|51|F|4|2|2|02:00|0|0|2
+K|5766|R|15036|66|F|4|1|2|02:00|1|0|0
+K|5766|R|15031|19|F|4|1|1|02:00|0|0|0
+K|5766|R|15028|12|F|3|1|0|14:00|0|0|0
+K|5766|R|52966|21|F|4|1|0|24:00|0|0|0
+K|5766|R|32789|17|F|4|1|0|00:00|1|0|0
+K|5766|R|28296|91|P|4|1|0|00:00|0|0|0
+K|5766|R|15025|9|D|3|0|1|00:00|0|0|0
+K|5766|R|41585|10|F|4|0|1|00:00|0|0|0
+K|5766|R|16602|18|D|4|0|1|04:00|0|0|0
+K|5766|R|32790|89|D|3|0|0|00:00|0|0|0
+K|5766|R|16599|6|F|3|0|0|02:00|0|0|0
+K|5766|R|51419|75|F|3|0|0|00:00|0|0|0
+K|5766|R|18444|77|D|4|0|0|00:00|0|0|0
+K|5766|R|17887|11|F|4|0|0|00:00|0|0|0
+K|5766|R|55924|3|D|4|0|0|00:00|0|0|0
+K|5766|R|41270|4|F|4|0|0|02:00|0|0|0
+K|5766|R|51383|44|D|4|0|0|00:00|0|0|0
+K|5766|R|41268|2|P|4|0|0|02:00|0|0|0
+G|5766|R|1756894|29|4|4|0|0|0|69|2|3|144:00|00:00|0|0
+G|5766|R|52968|68|1|0|0|0|0|0|0|0|00:00|00:00|1|0
+C|5766|Daniel Marks 357383|Head Coach
+C|5766|Michael Rosen 149969|Assistant Coach
+M|5766|37388|2015-09-12|13:00|R|5762|H|3|0||||5
+M|5766|37398|2015-09-12|16:30|R|5765|A|4|0||||4
+M|5766|37414|2015-09-13|10:30|R|5763|H|4|2||||5
+M|5766|37424|2015-09-13|13:30|R|5764|A|3|0||||2
+T|6189|238|Plano Senior-JVG|JV Gold
+W|6189|R|7|1|20|19|0|0|1|0|57|116|25|229:00
+K|6189|R|55930|5|P|18|33|22|02:00|3|1|6
+K|6189|R|55932|10|P|18|17|12|06:00|2|1|2
+K|6189|R|81103|51|P|20|7|17|16:00|2|0|1
+K|6189|R|55933|66|P|19|8|9|12:00|0|1|0
+K|6189|R|55926|12|P|18|8|5|08:00|2|0|2
+K|6189|R|55938|91|P|20|4|9|04:00|0|1|0
+K|6189|R|55931|18|P|20|9|1|12:00|0|0|3
+K|6189|R|55923|21|P|11|5|5|12:00|1|0|2
+K|6189|R|55928|2|P|18|5|4|04:00|0|0|0
+K|6189|R|55925|77|P|20|2|7|00:00|0|1|0
+K|6189|R|55934|17|P|17|4|4|71:00|1|1|1
+K|6189|R|55942|44|P|17|3|5|18:00|1|0|0
+K|6189|R|55943|4|P|14|2|6|14:00|1|0|0
+K|6189|R|55924|3|P|19|2|6|00:00|0|0|0
+K|6189|R|55941|19|P|20|2|4|12:00|0|0|1
+K|6189|R|55944|6|P|16|2|3|18:00|0|0|1
+K|6189|R|55929|11|P|7|1|2|00:00|0|0|0
+K|6189|R|55937|89|P|19|0|3|14:00|0|0|0
+K|6189|R|55936|9|P|16|1|1|02:00|0|0|0
+K|6189|R|55940|75|P|6|1|0|02:00|0|0|0
+G|6189|R|55939|68|11|2|0|0|0|34|4|0|167:11|00:00|0|1
+G|6189|R|1756894|29|18|16|1|0|0|315|20|5|726:53|00:00|0|1
+C|6189|Daniel Marks|Head Coach
+C|6189|Michael Rosen|Assistant Coach
+C|6189|Nathaniel Rosen|Assistant Coach
+M|6189|39445|2015-10-04|15:00|R|6167|A|4|1||||0
+M|6189|39475|2015-10-11|19:30|R|6181|H|4|2||||2
+M|6189|39487|2015-10-18|16:00|R|6178|A|7|2||||5
+M|6189|39513|2015-10-25|19:30|R|6190|A|6|0||||2
+M|6189|39532|2015-11-01|19:30|R|6195|H|1|0||||2
+M|6189|39552|2015-11-08|19:30|R|6186|H|4|0||||1
+M|6189|39590|2015-11-22|18:00|R|6167|H|6|0||||2
+M|6189|39603|2015-12-06|15:00|R|6181|A|8|4||||0
+M|6189|39619|2015-12-10|20:30|R|6178|H|7|0||||1
+M|6189|39630|2015-12-13|18:00|R|6178|H|7|0||||2
+M|6189|39652|2015-12-20|19:30|R|6190|H|9|1||||2
+M|6189|39657|2016-01-03|17:00|R|6195|A|4|1||||0
+M|6189|39680|2016-01-10|19:30|R|6186|A|7|1||||1
+M|6189|39688|2016-01-14|20:30|R|6186|A|8|1||||1
+M|6189|39729|2016-01-31|19:30|R|6167|H|5|2||||2
+M|6189|39739|2016-02-07|15:00|R|6181|A|5|3||||0
+M|6189|39774|2016-02-21|18:00|R|6178|H|10|1||||2
+M|6189|39804|2016-02-28|18:00|R|6190|A|5|1||||2
+M|6189|39815|2016-03-06|19:30|R|6195|H|0|3||||2
+M|6189|39822|2016-03-13|17:30|R|6186|A|9|2||||5
+T|8763|323|Plano Senior-JVG|JV Gold
+K|8763|P|55930|5|P|2|2|2|02:00|1|0|0
+K|8763|P|55932|10|P|2|3|0|02:00|0|0|1
+K|8763|P|55923|21|P|2|0|2|00:00|0|0|0
+K|8763|P|55942|44|P|2|0|2|02:00|0|0|0
+K|8763|P|81103|51|P|2|0|2|00:00|0|0|0
+K|8763|P|55933|66|P|2|1|0|00:00|0|0|1
+K|8763|P|55938|91|P|2|1|0|00:00|0|0|0
+K|8763|P|55943|4|P|2|0|1|00:00|0|0|0
+K|8763|P|55937|89|P|2|0|1|02:00|0|0|0
+K|8763|P|55925|77|P|2|0|0|00:00|0|0|0
+K|8763|P|55926|12|P|2|0|0|00:00|0|0|0
+K|8763|P|55924|3|P|2|0|0|00:00|0|0|0
+K|8763|P|55931|18|P|2|0|0|00:00|0|0|0
+K|8763|P|55936|9|P|2|0|0|00:00|0|0|0
+K|8763|P|55934|17|P|2|0|0|12:00|0|0|0
+K|8763|P|55944|6|P|2|0|0|00:00|0|0|0
+K|8763|P|55941|19|P|2|0|0|00:00|0|0|0
+K|8763|P|55928|2|P|2|0|0|00:00|0|0|0
+G|8763|P|55939|68|2|0|0|0|0|0|0|0|00:00|00:00|0|0
+G|8763|P|1756894|29|2|2|0|0|0|44|4|0|76:34|00:00|0|0
+C|8763|Buchanan, Hunter @55933|66
+C|8763|Burns, Collin @55925|77
+C|8763|Burns, Hayden @55932|10
+C|8763|Deraleau, Derrick @1756894|29
+C|8763|Ellis, Dalton @55926|12
+C|8763|Ferkany, Andrew @55923|21
+C|8763|Harrison, Ethan @55930|5
+C|8763|Jeanes, Blake @55924|3
+C|8763|Kelly, Grant @55931|18
+C|8763|Luong, Jason @55936|9
+C|8763|Marshall, Samuel @55943|4
+C|8763|Norkiewicz, Jacob @55934|17
+C|8763|Priest, Ryan @55942|44
+C|8763|Rea, James @81103|51
+C|8763|Rose, Thomas @55944|6
+C|8763|Rose-U, Maxwell @55939|68
+C|8763|Saldivar, Ricardo @55941|19
+C|8763|Stevens, Matthew @55938|91
+C|8763|Weerasinghe, Dilanka @55928|2
+C|8763|norkiewicz, Joshua @55937|89
+M|8763|65028|2016-03-23|18:30|P|8766|H|4|2||||2
+M|8763|65036|2016-03-29|20:30|P|8765|H|3|2||1||1
+T|10151|410|Plano Senior-VN|Varsity-North
+W|10151|R|9|7|10|2|0|0|8|0|6|11|73|38:00
+W|10151|P|9|5|0|0|0|0|0|0|0|0|0|00:00
+K|10151|R|81103|51|F|10|2|2|02:00|1|0|0
+K|10151|R|55924|3|D|8|1|3|00:00|0|0|0
+K|10151|R|52967|5|F|6|3|0|02:00|1|0|1
+K|10151|R|55938|91|F|8|1|1|00:00|0|0|1
+K|10151|R|15031|19|F|9|1|1|06:00|0|0|0
+K|10151|R|55928|2|P|9|1|0|00:00|1|0|0
+K|10151|R|52966|21|F|10|1|0|12:00|1|0|0
+K|10151|R|55944|6|F|10|1|0|02:00|0|0|0
+K|10151|R|55931|18|D|7|0|1|04:00|0|0|0
+K|10151|R|81239|34|D|2|0|0|00:00|0|0|0
+K|10151|R|81545|11|F/D|2|0|0|00:00|0|0|0
+K|10151|R|40901|32|F|2|0|0|00:00|0|0|0
+K|10151|R|51660|15|F|2|0|0|00:00|0|0|0
+K|10151|R|17319|31|F|2|0|0|00:00|0|0|0
+K|10151|R|32977|13|F|2|0|0|00:00|0|0|0
+K|10151|R|51717|7|F|2|0|0|00:00|0|0|0
+K|10151|R|17370|23|D|2|0|0|00:00|0|0|0
+K|10151|R|496934|8|F|2|0|0|00:00|0|0|0
+K|10151|R|81240|24|D|2|0|0|00:00|0|0|0
+K|10151|R|55943|4|F|3|0|0|00:00|0|0|0
+K|10151|R|55934|17|F|4|0|0|00:00|0|0|0
+K|10151|R|55937|89|D|4|0|0|00:00|0|0|0
+K|10151|R|3742530|36|F/D|5|0|0|00:00|0|0|0
+K|10151|R|55925|77|D|8|0|0|00:00|0|0|0
+K|10151|R|55926|12|F|8|0|0|02:00|0|0|0
+K|10151|R|55936|9|D|9|0|0|06:00|0|0|0
+K|10151|R|55942|44|D|9|0|0|02:00|0|0|0
+G|10151|R|71817|68|2|0|0|0|0|0|0|0|00:00|00:00|0|0
+G|10151|R|51501|30|9|2|6|0|0|328|61|0|351:00|00:00|0|0
+G|10151|R|82908|32|2|0|1|0|0|29|12|0|39:00|00:00|0|0
+C|10151|Daniel Marks|Assistant Coach
+C|10151|Michael Rosen|Assistant Coach
+C|10151|Nathaniel Rosen|Head Coach
+M|10151|70190|2016-05-01|16:15|R|10148|A|0|6||||1
+M|10151|70207|2016-05-08|16:30|R|10149|H|2|1||||2
+M|10151|70230|2016-05-15|18:00|R|10146|A|0|9||||4
+M|10151|70245|2016-05-22|18:00|R|10148|H|1|14||||2
+M|10151|70266|2016-06-05|20:45|R|10145|H|1|11||||1
+M|10151|70278|2016-06-12|17:45|R|10149|A|3|2||||1
+M|10151|70297|2016-06-19|18:00|R|10147|H|2|6||||2
+M|10151|70318|2016-06-26|19:30|R|10150|A|0|3||||1
+M|10151|70323|2016-07-10|16:00|R|10152|H|0|12||||4
+M|10151|70342|2016-07-17|16:30|R|10146|H|2|9||||2
+T|10167|410|Plano Senior-JVN|JV-North
+W|10167|R|12|11|10|1|0|0|8|1|4|26|59|82:00
+W|10167|P|12|10|0|0|0|0|0|0|0|0|0|00:00
+K|10167|R|55934|17|F|10|5|4|06:00|0|0|0
+K|10167|R|3742530|36|F/D|8|5|3|10:00|0|0|0
+K|10167|R|40901|32|F|9|4|3|02:00|0|0|0
+K|10167|R|51660|15|F|8|2|4|02:00|0|0|0
+K|10167|R|55937|89|D|9|1|4|14:00|0|1|0
+K|10167|R|55943|4|F|10|1|4|32:00|0|0|0
+K|10167|R|32977|13|F|4|3|1|00:00|0|0|0
+K|10167|R|496934|8|F|5|1|1|00:00|1|0|0
+K|10167|R|17319|31|F|9|1|1|00:00|0|0|0
+K|10167|R|52966|21|F|3|1|0|02:00|0|1|0
+K|10167|R|51717|7|F|8|1|0|04:00|0|0|0
+K|10167|R|81548|11|F/D|10|1|0|00:00|0|0|1
+K|10167|R|55936|9|D|3|0|1|00:00|0|0|0
+K|10167|R|81103|51|F|3|0|1|00:00|0|0|0
+K|10167|R|55926|12|F|1|0|0|00:00|0|0|0
+K|10167|R|52967|5|F|1|0|0|00:00|0|0|0
+K|10167|R|55931|18|D|1|0|0|00:00|0|0|0
+K|10167|R|55942|44|D|1|0|0|00:00|0|0|0
+K|10167|R|15031|19|F|1|0|0|00:00|0|0|0
+K|10167|R|55938|91|F|1|0|0|00:00|0|0|0
+K|10167|R|55928|2|P|1|0|0|00:00|0|0|0
+K|10167|R|55925|77|D|2|0|0|00:00|0|0|0
+K|10167|R|55924|3|D|2|0|0|00:00|0|0|0
+K|10167|R|55944|6|F|2|0|0|00:00|0|0|0
+K|10167|R|81397|50|P|3|0|0|00:00|0|0|0
+K|10167|R|81239|34|D|8|0|0|00:00|0|0|0
+K|10167|R|17370|23|D|9|0|0|02:00|0|0|0
+K|10167|R|81240|24|D|10|0|0|06:00|0|0|0
+G|10167|R|51501|30|2|0|2|0|0|54|11|0|78:00|00:00|0|0
+G|10167|R|71817|68|8|1|5|0|1|167|48|1|312:00|00:00|0|0
+C|10167|Daniel Marks|Assistant Coach
+C|10167|Michael Rosen|Assistant Coach
+C|10167|Nathaniel Rosen|Head Coach
+M|10167|70191|2016-05-01|17:00|R|10159|A|3|11||||1
+M|10167|70211|2016-05-08|17:30|R|10158|H|4|5||||4
+M|10167|70224|2016-05-15|16:30|R|10163|H|2|3||||2
+M|10167|70234|2016-05-22|15:00|R|10162|A|2|9||||2
+M|10167|70256|2016-06-05|16:15|R|10164|A|2|6||||1
+M|10167|70279|2016-06-12|18:00|R|10165|H|9|0||||2
+M|10167|70288|2016-06-19|16:00|R|10160|A|2|3||1|1|4
+M|10167|70304|2016-06-26|15:00|R|10168|A|1|5||||2
+M|10167|70331|2016-07-10|18:00|R|10169|H|0|10||||2
+M|10167|70346|2016-07-17|17:30|R|10161|H|1|8||||4
+T|12951|514|Plano Senior-VS|Varsity Silver
+W|12951|E|12|12|3|0|0|0|3|0|0|2|21|12:00
+K|12951|E|52966|21|F|3|1|0|00:00|1|0|0
+K|12951|E|81103|51|F|3|1|0|04:00|0|0|0
+K|12951|E|55925|77|D|2|0|1|00:00|0|0|0
+K|12951|E|55931|18|D|3|0|1|02:00|0|0|0
+K|12951|E|55942|44|D|3|0|1|00:00|0|0|0
+K|12951|E|51717|7|F|2|0|0|00:00|0|0|0
+K|12951|E|81548|14|D|3|0|0|00:00|0|0|0
+K|12951|E|55926|12|F|3|0|0|02:00|0|0|0
+K|12951|E|55924|3|D|3|0|0|00:00|0|0|0
+K|12951|E|55936|9|D|3|0|0|00:00|0|0|0
+K|12951|E|55934|17|F|3|0|0|00:00|0|0|0
+K|12951|E|55937|89|D|3|0|0|00:00|0|0|0
+K|12951|E|81241|4|D|3|0|0|00:00|0|0|0
+K|12951|E|55944|6|F|3|0|0|00:00|0|0|0
+K|12951|E|15031|19|F|3|0|0|02:00|0|0|0
+K|12951|E|17370|27|D|3|0|0|00:00|0|0|0
+K|12951|E|90938|91|F|3|0|0|00:00|0|0|0
+K|12951|E|55928|2|F|3|0|0|02:00|0|0|0
+G|12951|E|71817|68|3|0|1|0|0|38|12|0|62:30|00:00|0|0
+G|12951|E|51501|81|3|0|1|0|0|49|8|0|44:51|00:00|0|0
+R|12951|5|81101|F
+C|12951|Daniel Marks|Head Coach
+C|12951|Jodie Bruner|Assistant Coach
+C|12951|Michael Rosen|Assistant Coach
+C|12951|Nathaniel Rosen|Assistant Coach
+M|12951|86884|2016-09-10|14:15|E|12943|A|0|13||||3
+M|12951|86906|2016-09-11|09:45|E|12944|H|1|4||||4
+M|12951|86927|2016-09-11|16:45|E|12945|A|1|4||||4
+T|13796|542|Plano Senior-VS|Varsity | Silver
+W|13796|R|8|5|18|9|0|1|7|1|30|69|70|157:00
+K|13796|R|81101|5|P|14|25|13|02:00|3|3|4
+K|13796|R|55924|3|P|16|12|11|04:00|2|0|0
+K|13796|R|55926|12|P|17|6|9|16:00|2|0|1
+K|13796|R|90938|91|P|17|5|7|04:00|0|0|1
+K|13796|R|55942|44|P|14|1|8|12:00|0|0|0
+K|13796|R|81103|51|P|16|4|4|10:00|0|0|1
+K|13796|R|112631|19|P|16|4|4|10:00|0|0|2
+K|13796|R|55928|2|P|17|2|6|00:00|1|0|0
+K|13796|R|55934|17|P|12|2|5|06:00|1|0|0
+K|13796|R|55936|9|P|13|1|5|12:00|1|0|0
+K|13796|R|55944|6|P|15|3|2|08:00|0|0|0
+K|13796|R|55931|18|P|15|2|2|08:00|1|0|0
+K|13796|R|3742530|82|P|16|1|3|34:00|0|0|0
+K|13796|R|55937|89|P|15|0|4|11:00|0|0|0
+K|13796|R|55925|77|P|7|0|2|12:00|0|0|0
+K|13796|R|81548|14|P|16|1|0|00:00|0|0|0
+K|13796|R|51717|7|P|3|0|0|00:00|0|0|0
+K|13796|R|81241|4|P|5|0|0|00:00|0|0|0
+K|13796|R|81100|21|P|6|0|0|02:00|0|0|0
+K|13796|R|17370|27|P|15|0|0|00:00|0|0|0
+G|13796|R|51501|81|16|10|4|0|1|453|55|1|688:54|00:00|0|2
+G|13796|R|71817|68|8|0|2|0|0|49|14|0|89:14|02:00|0|0
+C|13796|Daniel Marks|Head Coach
+C|13796|Jodie Bruner|Assistant Coach
+C|13796|Michael Rosen|Assistant Coach
+C|13796|Nathaniel Rosen|Assistant Coach
+M|13796|90682|2016-09-29|21:00|R|13794|A|4|0||||1
+M|13796|92195|2016-10-06|20:45|R|13795|A|5|7||||5
+M|13796|92215|2016-10-13|21:00|R|13791|A|0|7||||1
+M|13796|92232|2016-10-20|20:15|R|13793|H|0|11||||2
+M|13796|92251|2016-10-27|20:00|R|13797|A|7|1||||1
+M|13796|92270|2016-11-03|19:00|R|13792|A|4|3||||5
+M|13796|92287|2016-11-10|18:30|R|13790|H|2|6||||2
+M|13796|92308|2016-11-17|18:30|R|13794|H|7|1||||2
+M|13796|92327|2016-12-01|18:30|R|13795|H|2|5||||2
+M|13796|92348|2016-12-08|18:30|R|13791|H|3|2||||2
+M|13796|92369|2016-12-15|19:00|R|13793|A|0|1|Forfeit|||6
+M|13796|92392|2017-01-05|20:15|R|13797|H|6|3||||2
+M|13796|92409|2017-01-19|19:00|R|13792|H|5|4||||5
+M|13796|92427|2017-01-26|18:30|R|13790|A|6|3||||3
+M|13796|92455|2017-02-02|21:00|R|13794|A|1|2||1|1|1
+M|13796|92473|2017-02-09|20:45|R|13795|A|6|3||||5
+M|13796|92488|2017-02-23|18:30|R|13791|H|4|6||||2
+M|13796|92512|2017-03-02|19:15|R|13793|A|8|7||1|1|7
+T|17177|691|Plano Senior-VS|Varsity | Silver
+K|17177|P|81101|5|P|2|2|0|00:00|0|0|1
+K|17177|P|55924|3|P|2|0|2|00:00|0|0|0
+K|17177|P|55931|18|P|2|1|0|00:00|0|0|0
+K|17177|P|55934|17|P|2|0|1|00:00|0|0|0
+K|17177|P|55944|6|P|2|0|1|02:00|0|0|0
+K|17177|P|55928|2|P|2|0|1|00:00|0|0|0
+K|17177|P|55925|77|P|1|0|0|00:00|0|0|0
+K|17177|P|81548|14|P|1|0|0|00:00|0|0|0
+K|17177|P|81100|21|P|1|0|0|00:00|0|0|0
+K|17177|P|81241|4|P|1|0|0|00:00|0|0|0
+K|17177|P|51717|7|P|1|0|0|00:00|0|0|0
+K|17177|P|55926|12|P|2|0|0|02:00|0|0|0
+K|17177|P|55936|9|P|2|0|0|00:00|0|0|0
+K|17177|P|55937|89|P|2|0|0|04:00|0|0|0
+K|17177|P|3742530|82|P|2|0|0|04:00|0|0|0
+K|17177|P|55942|44|P|2|0|0|02:00|0|0|0
+K|17177|P|81103|51|P|2|0|0|00:00|0|0|0
+K|17177|P|112631|19|P|2|0|0|00:00|0|0|0
+K|17177|P|17370|27|P|2|0|0|00:00|0|0|0
+K|17177|P|90938|91|P|2|0|0|00:00|0|0|0
+G|17177|P|71817|68|1|0|0|0|0|0|0|0|00:00|00:00|0|0
+G|17177|P|51501|81|2|1|1|0|0|56|8|0|100:26|00:00|0|0
+M|17177|107609|2017-03-20|20:45|P|17161|A|3|2||1||5
+M|17177|107610|2017-03-21|19:00|P|17166|A|0|6||||5
+T|18723|736|Plano Senior-VN|Varsity-North
+W|18723|R|10|7|10|3|0|2|4|1|14|33|40|124:00
+W|18723|P|10|8|0|0|0|0|0|0|0|0|0|00:00
+K|18723|R|81101|5|P|7|15|3|04:00|2|0|1
+K|18723|R|55924|3|P|8|5|5|02:00|1|1|0
+K|18723|R|51558|39|P|10|0|10|20:00|0|0|0
+K|18723|R|97224|29|P|5|4|1|12:00|1|0|1
+K|18723|R|26737|45|P|6|4|1|04:00|0|0|1
+K|18723|R|150590|41|P|9|1|4|14:00|0|0|0
+K|18723|R|55942|44|P|6|2|1|02:00|2|0|0
+K|18723|R|115093|6|P|7|0|3|00:00|0|0|0
+K|18723|R|15031|19|P|7|0|3|06:00|0|0|0
+K|18723|R|16589|34|P|5|1|0|00:00|0|0|0
+K|18723|R|17370|27|P|10|1|0|00:00|0|0|0
+K|18723|R|81241|43|P|7|0|1|08:00|0|0|0
+K|18723|R|55937|89|P|9|0|1|28:00|0|0|0
+K|18723|R|150593|001|P|2|0|0|00:00|0|0|0
+K|18723|R|150592|000|P|2|0|0|00:00|0|0|0
+K|18723|R|55931|18|P|3|0|0|04:00|0|0|0
+K|18723|R|3742530|82|P|3|0|0|00:00|0|0|0
+K|18723|R|32968|8|P|4|0|0|10:00|0|0|0
+K|18723|R|150589|4|P|4|0|0|02:00|0|0|0
+K|18723|R|32977|11|P|5|0|0|00:00|0|0|0
+K|18723|R|32982|10|P|5|0|0|02:00|0|0|0
+K|18723|R|150848|7|P|6|0|0|00:00|0|0|0
+K|18723|R|115085|36|P|7|0|0|00:00|0|0|0
+K|18723|R|90938|91|P|10|0|0|02:00|0|0|0
+G|18723|R|51501|81|8|4|2|0|1|225|26|1|312:00|00:00|0|0
+G|18723|R|71817|68|5|0|0|0|0|24|6|0|39:00|00:00|0|1
+G|18723|R|144356|30|3|0|0|0|0|34|8|0|39:00|00:00|0|0
+R|18723||150594|
+R|18723||157042|P
+R|18723||157041|P
+R|18723||99337|
+M|18723|114490|2017-04-30|13:30|R|18722|A|0|4||||1
+M|18723|114502|2017-05-07|18:00|R|18716|A|5|4||1|1|2
+M|18723|114513|2017-05-14|19:30|R|18725|H|4|7||||2
+M|18723|114516|2017-05-21|15:00|R|18724|H|6|0||||1
+M|18723|114526|2017-06-04|15:30|R|18718|A|5|6||||4
+M|18723|114533|2017-06-11|14:45|R|18719|H|4|3||||4
+M|18723|114549|2017-06-18|19:30|R|18720|A|4|3||1|1|2
+M|18723|114558|2017-06-25|19:15|R|18717|H|3|4||1|1|1
+M|18723|114560|2017-07-09|13:45|R|18721|A|3|2||||1
+M|18723|114577|2017-07-16|19:30|R|18718|H|1|8||||2
+T|18741|736|Plano Senior-JVN|JV-North
+W|18741|R|8|6|10|3|0|1|6|0|11|38|44|130:00
+W|18741|P|8|6|0|0|0|0|0|0|0|0|0|00:00
+K|18741|R|32977|11|P|8|7|4|12:00|0|0|0
+K|18741|R|51708|8|P|9|5|6|14:00|2|0|1
+K|18741|R|150595|4|P|10|5|3|04:00|1|0|1
+K|18741|R|2299765|13|P|10|2|3|04:00|0|0|0
+K|18741|R|51717|7|P|6|4|0|00:00|2|0|1
+K|18741|R|97549|29|P|5|3|0|04:00|0|0|0
+K|18741|R|51906|31|P|7|1|2|14:00|0|0|0
+K|18741|R|150596|3|P|10|1|2|18:00|0|0|0
+K|18741|R|64626|46|P|9|2|0|34:00|0|1|0
+K|18741|R|32256|5|P|7|1|1|02:00|0|0|0
+K|18741|R|51721|10|P|9|1|1|18:00|1|0|0
+K|18741|R|71817|68|G|1|1|0|00:00|0|0|0
+K|18741|R|150598|222|P|2|1|0|00:00|1|0|0
+K|18741|R|100929|34|P|6|1|0|00:00|0|0|0
+K|18741|R|39464|2|P|6|1|0|00:00|0|0|0
+K|18741|R|102808|20|P|9|1|0|00:00|0|0|0
+K|18741|R|115107|23|P|10|1|0|02:00|0|0|0
+K|18741|R|142601|19|P|10|0|1|00:00|0|0|0
+K|18741|R|157041|333|P|1|0|0|00:00|0|0|0
+K|18741|R|150597|111|P|3|0|0|00:00|0|0|0
+K|18741|R|115085|36|P|5|0|0|00:00|0|0|0
+K|18741|R|115093|6|P|5|0|0|00:00|0|0|0
+K|18741|R|170709|32|P|5|0|0|00:00|0|0|0
+K|18741|R|144354|15|P|8|0|0|00:00|0|0|0
+K|18741|R|16536|17|P|10|0|0|00:00|0|0|0
+G|18741|R|97549|29|1|1|0|0|0|26|4|0|39:00|00:00|0|0
+G|18741|R|144356|30|8|3|1|0|0|69|15|0|156:00|00:00|0|0
+G|18741|R|71817|68|7|0|5|0|0|99|24|0|193:58|00:00|0|0
+R|18741||157042|P
+M|18741|114495|2017-04-30|19:15|R|18737|A|4|8||||1
+M|18741|114503|2017-05-07|19:30|R|18734|H|2|5||||2
+M|18741|114506|2017-05-14|14:15|R|18735|A|0|6||||4
+M|18741|114523|2017-05-21|18:15|R|18736|H|9|2||||2
+M|18741|114529|2017-06-04|18:00|R|18739|H|4|9||||2
+M|18741|114536|2017-06-11|17:00|R|18738|A|4|3||||1
+M|18741|114547|2017-06-18|18:00|R|18740|H|1|2||||2
+M|18741|114551|2017-06-25|14:45|R|18734|A|2|4||||4
+M|18741|114567|2017-07-09|19:30|R|18735|H|5|4||1|1|2
+M|18741|114574|2017-07-16|18:00|R|18736|A|8|1||||1
+T|21998|874|Plano Senior-VS|Varsity-Silver
+W|21998|R|10|10|3|0|0|0|3|0|0|2|33|18:00
+K|21998|R|15031|19|P|3|2|0|18:00|0|0|0
+K|21998|R|100929|34|P|1|0|1|00:00|0|0|0
+K|21998|R|52967|5|P|2|0|1|00:00|0|0|0
+K|21998|R|97549|29|P|1|0|0|00:00|0|0|0
+K|21998|R|3742530|82|P|1|0|0|00:00|0|0|0
+K|21998|R|115085|24|P|2|0|0|00:00|0|0|0
+K|21998|R|115093|43|P|2|0|0|00:00|0|0|0
+K|21998|R|32977|14|P|2|0|0|00:00|0|0|0
+K|21998|R|55940|45|P|2|0|0|00:00|0|0|0
+K|21998|R|51721|22|P|2|0|0|00:00|0|0|0
+K|21998|R|55937|89|P|3|0|0|00:00|0|0|0
+K|21998|R|150848|6|P|3|0|0|00:00|0|0|0
+K|21998|R|17370|27|P|3|0|0|00:00|0|0|0
+K|21998|R|90938|91|P|3|0|0|00:00|0|0|0
+G|21998|R|144356|30|2|0|0|0|0|0|0|0|00:00|00:00|0|0
+G|21998|R|71817|68|3|0|1|0|0|91|33|0|108:00|00:00|0|0
+C|21998|Cory Love 449874|Assistant Coach
+C|21998|Joseph Fulton 218294|Head Coach
+C|21998|Michael Soulen|Assistant Coach
+C|21998|Samuel Roberts 457940|Assistant Coach
+M|21998|134729|2017-09-09|15:00|R|21993|H|0|13||||1
+M|21998|134755|2017-09-10|10:45|R|21997|H|2|8||||2
+M|21998|134770|2017-09-10|15:00|R|21994|A|0|12||||0
+T|22027|874|Plano Senior-JV|Junior Varsity
+W|22027|R|16|15|3|0|0|0|3|0|0|5|19|02:00
+K|22027|R|115085|24|P|3|3|0|00:00|0|0|0
+K|22027|R|115093|43|P|3|2|0|00:00|0|0|0
+K|22027|R|2299765|13|P|3|0|1|00:00|0|0|0
+K|22027|R|121813|16|P|3|0|1|00:00|0|0|0
+K|22027|R|120800|20|P|3|0|1|00:00|0|0|0
+K|22027|R|16536|66|P|1|0|0|00:00|0|0|0
+K|22027|R|51558|39|P|1|0|0|00:00|0|0|0
+K|22027|R|16589|15|P|1|0|0|00:00|0|0|0
+K|22027|R|150848|6|P|2|0|0|00:00|0|0|0
+K|22027|R|144354|11|P|3|0|0|00:00|0|0|0
+K|22027|R|115107|8|P|3|0|0|02:00|0|0|0
+G|22027|R|71817|68|2|0|2|0|0|53|11|0|72:00|00:00|0|0
+G|22027|R|144356|30|3|0|1|0|0|21|8|0|36:00|00:00|0|0
+R|22027|10|97549|P
+R|22027|14|32977|P
+R|22027|22|51721|P
+C|22027|Cory Love 449874|Head Coach
+C|22027|Joseph Fulton 218294|Assistant Coach
+C|22027|Michael Soulen|Assistant Coach
+C|22027|Samuel Roberts 457940|Assistant Coach
+M|22027|134718|2017-09-09|06:45|R|22017|A|0|6||||4
+M|22027|134724|2017-09-09|12:45|R|22015|H|2|8||||5
+M|22027|134765|2017-09-10|13:30|R|22016|H|3|5||||4
+T|24105|903|Plano Senior-VS|Varsity-Silver
+W|24105|R|9|9|18|0|0|0|17|1|1|30|164|149:00
+K|24105|R|32977|14|P|16|10|5|08:00|1|0|0
+K|24105|R|15031|19|P|18|5|7|32:00|0|0|0
+K|24105|R|97549|29|P|13|6|5|16:00|3|0|0
+K|24105|R|190583|18|P|12|4|1|08:00|0|0|0
+K|24105|R|51721|22|P|14|0|3|02:00|0|0|0
+K|24105|R|55940|45|P|4|2|0|16:00|0|0|0
+K|24105|R|3742530|82|P|10|1|1|06:00|0|0|0
+K|24105|R|90938|91|P|18|1|1|12:00|0|0|0
+K|24105|R|17370|27|P|13|1|0|00:00|0|0|0
+K|24105|R|150848|6|P|16|0|1|02:00|0|0|0
+K|24105|R|204019|29|P|3|0|0|00:00|0|0|0
+K|24105|R|100929|34|P|4|0|0|00:00|0|0|0
+K|24105|R|52967|5|P|7|0|0|00:00|0|0|0
+K|24105|R|26340|17|P|16|0|0|13:00|0|0|0
+K|24105|R|115085|24|P|17|0|0|00:00|0|0|0
+K|24105|R|115093|43|P|17|0|0|04:00|0|0|0
+K|24105|R|55937|89|P|18|0|0|26:00|0|0|0
+G|24105|R|144356|30|17|0|3|0|0|254|52|0|285:31|00:00|0|0
+G|24105|R|763113|25|2|0|1|0|0|10|10|0|45:00|00:00|0|0
+G|24105|R|71817|68|15|0|9|0|1|405|102|0|480:36|00:00|0|0
+C|24105|Cory Love 449874|Assistant Coach
+C|24105|Joseph Fulton 218294|Head Coach
+C|24105|Michael Soulen|Assistant Coach
+C|24105|Samuel Roberts 457940|Assistant Coach
+M|24105|137796|2017-09-28|20:45|R|24100|A|3|5||||4
+M|24105|137815|2017-10-05|19:15|R|24097|H|6|7||1||2
+M|24105|139759|2017-10-12|21:00|R|24096|H|2|9||||2
+M|24105|139780|2017-10-19|21:00|R|24098|H|0|12||||2
+M|24105|139800|2017-10-26|20:45|R|24103|A|0|9||||0
+M|24105|139839|2017-11-09|19:30|R|24104|A|0|8||||2
+M|24105|139855|2017-11-12|19:30|R|24097|H|1|13||||2
+M|24105|139859|2017-11-16|19:00|R|24101|A|1|10||||0
+M|24105|139894|2017-11-30|19:15|R|24099|H|2|12||||2
+M|24105|139916|2017-12-07|20:30|R|24100|H|1|8||||3
+M|24105|139939|2017-12-14|20:45|R|24097|A|1|11||||5
+M|24105|139954|2018-01-04|18:45|R|24096|A|3|8||||3
+M|24105|139978|2018-01-11|19:15|R|24099|H|1|8||||2
+M|24105|139982|2018-01-18|18:45|R|24098|A|3|10||||3
+M|24105|140000|2018-01-21|19:30|R|24104|A|0|7||||2
+M|24105|140010|2018-01-25|21:00|R|24103|H|4|9||||2
+M|24105|140032|2018-02-01|21:00|R|24101|H|1|11||||2
+M|24105|140071|2018-02-15|19:15|R|24104|H|1|7||||2
+T|24128|903|Plano Senior-JVS|JV-Silver
+W|24128|R|6|6|18|3|1|1|12|1|14|53|87|98:00
+K|24128|R|97549|10|P|4|10|3|02:00|0|0|2
+K|24128|R|150848|6|P|11|7|4|06:00|2|0|0
+K|24128|R|191319|29|P|9|7|3|02:00|0|1|1
+K|24128|R|2299765|13|P|17|6|3|22:00|1|2|0
+K|24128|R|32977|14|P|5|3|6|02:00|0|0|1
+K|24128|R|121813|16|P|17|3|6|00:00|0|0|0
+K|24128|R|115085|24|P|16|2|7|08:00|0|0|0
+K|24128|R|115093|43|P|13|5|3|20:00|1|0|0
+K|24128|R|16589|15|P|15|2|5|06:00|0|0|0
+K|24128|R|115107|8|P|15|3|3|08:00|1|0|0
+K|24128|R|144354|11|P|16|2|3|00:00|0|0|0
+K|24128|R|51721|22|P|5|2|1|02:00|0|0|0
+K|24128|R|16536|66|P|17|1|2|02:00|0|0|0
+K|24128|R|120800|20|P|14|0|0|16:00|0|0|0
+G|24128|R|144356|30|16|5|9|0|1|386|68|0|629:55|00:00|0|0
+G|24128|R|71817|68|6|0|1|0|0|50|12|0|118:28|00:00|0|0
+G|24128|R|763113|90|2|0|1|0|0|12|5|0|26:10|00:00|0|0
+C|24128|Cory Love 449874|Head Coach
+C|24128|Joseph Fulton 218294|Assistant Coach
+C|24128|Michael Soulen|Assistant Coach
+C|24128|Samuel Roberts 457940|Assistant Coach
+M|24128|137783|2017-09-24|18:00|R|24131|H|5|4||1||2
+M|24128|137811|2017-10-01|20:00|R|24117|A|6|5||1|1|0
+M|24128|139745|2017-10-08|17:00|R|24119|A|6|4||||3
+M|24128|139760|2017-10-15|15:30|R|24124|A|3|4||||0
+M|24128|139786|2017-10-22|18:00|R|24125|H|4|6||||2
+M|24128|139812|2017-10-29|19:00|R|24131|A|2|4||||5
+M|24128|139833|2017-11-05|19:30|R|24117|H|0|6||||2
+M|24128|139850|2017-11-12|18:00|R|24119|H|4|2||||4
+M|24128|139875|2017-11-19|19:30|R|24124|H|5|6||1|1|2
+M|24128|139880|2017-11-26|17:00|R|24125|A|1|8||||0
+M|24128|139908|2017-12-03|19:30|R|24131|H|9|3||||2
+M|24128|139924|2017-12-10|17:30|R|24117|H|3|7||||2
+M|24128|139948|2017-12-17|18:30|R|24119|A|0|3||||3
+M|24128|139961|2018-01-07|15:30|R|24124|A|1|5||||0
+M|24128|139993|2018-01-21|17:00|R|24125|A|0|0|Forfeit|||0
+M|24128|140020|2018-01-28|19:00|R|24131|A|4|8||||5
+M|24128|140045|2018-02-04|19:30|R|24119|H|1|5||||2
+M|24128|140061|2018-02-11|18:00|R|24125|H|0|8||||2
+T|32603|1156|Plano Senior-JVN|JV North
+W|32603|R|8|6|10|3|0|0|5|2|11|26|30|73:00
+W|32603|P|8|5|0|0|0|0|0|0|0|0|0|00:00
+K|32603|R|224558|41|P|9|5|4|04:00|2|0|2
+K|32603|R|2299765|13|P|10|4|4|18:00|1|0|0
+K|32603|R|213450|7|P|10|3|4|10:00|1|0|1
+K|32603|R|226319|31|P|10|4|1|02:00|1|0|0
+K|32603|R|180248|47|F|9|3|2|02:00|1|0|0
+K|32603|R|242579|39|P|9|2|1|04:00|1|0|0
+K|32603|R|32341|6|P|9|2|1|21:00|0|0|0
+K|32603|R|121813|16|P|10|1|2|00:00|0|0|0
+K|32603|R|56392|48|P|7|0|2|00:00|0|0|0
+K|32603|R|144340|36|P|7|1|0|02:00|0|0|0
+K|32603|R|66254|44|P|8|1|0|00:00|0|0|0
+K|32603|R|226231|2|P|7|0|1|00:00|0|0|0
+K|32603|R|115107|8|P|7|0|1|04:00|0|0|0
+K|32603|R|198595|11|P|9|0|1|00:00|0|0|0
+K|32603|R|177031|46|P|10|0|1|02:00|0|0|0
+K|32603|R|16536|66|D|7|0|0|04:00|0|0|0
+K|32603|R|198583|49|P|9|0|0|00:00|0|0|0
+G|32603|R|763113|25|7|3|3|0|1|153|17|1|254:24|00:00|0|0
+G|32603|R|144356|30|4|0|0|0|1|21|3|0|39:00|00:00|0|0
+G|32603|R|243710|1|4|0|1|0|0|38|6|0|57:23|00:00|0|0
+G|32603|R|71817|68|3|0|1|0|0|19|4|0|37:55|00:00|0|0
+C|32603|Cory Love AC 449874-3 MD|Assistant Coach
+C|32603|Mike Soulen HC 467635-1 MD|Head Coach
+M|32603|169499|2018-04-29|18:15|R|32607|A|4|2||||2
+M|32603|169516|2018-05-06|18:00|R|32606|H|3|0||||2
+M|32603|169524|2018-05-13|15:30|R|32608|A|2|8||||1
+M|32603|169544|2018-05-20|17:45|R|32609|H|1|3||||1
+M|32603|169565|2018-06-03|18:00|R|32605|H|2|4||||2
+M|32603|169585|2018-06-10|18:00|R|32604|A|1|3||1|1|2
+M|32603|169597|2018-06-17|16:45|R|32602|A|3|4||1|1|1
+M|32603|169615|2018-06-24|16:00|R|32607|H|2|3||||5
+M|32603|169628|2018-07-08|15:30|R|32606|A|8|1||||5
+M|32603|169650|2018-07-15|15:30|R|32602|H|0|4||||5
+T|32642|1156|Plano Senior-VN|Varsity North
+W|32642|R|8|5|10|4|0|0|5|1|13|41|54|78:00
+W|32642|P|8|6|0|0|0|0|0|0|0|0|0|00:00
+K|32642|R|81101|5|P|8|18|8|02:00|1|0|1
+K|32642|R|32977|14|P|5|2|8|00:00|1|0|1
+K|32642|R|40901|45|P|9|2|5|00:00|0|1|1
+K|32642|R|100929|15|P|9|5|1|00:00|0|0|0
+K|32642|R|97549|10|P|5|5|0|00:00|1|0|1
+K|32642|R|243709|19|P|8|1|4|14:00|0|0|0
+K|32642|R|150848|6|P|8|2|2|04:00|1|0|0
+K|32642|R|55942|44|P|8|1|1|02:00|0|0|0
+K|32642|R|2299765|13|P|9|1|1|02:00|0|0|0
+K|32642|R|55934|17|P|10|1|1|06:00|0|0|0
+K|32642|R|55937|89|P|10|1|1|42:00|0|0|0
+K|32642|R|115093|43|P|7|1|0|04:00|0|0|0
+K|32642|R|115085|24|P|8|1|0|00:00|0|0|0
+K|32642|R|90938|91|P|6|0|1|02:00|0|0|0
+K|32642|R|51721|22|P|2|0|0|00:00|0|0|0
+G|32642|R|144356|30|10|3|5|0|1|213|40|0|330:50|00:00|0|0
+G|32642|R|71817|68|2|1|0|0|0|37|14|0|58:41|00:00|0|0
+R|32642|25|763113|G
+R|32642|81|51501|G
+C|32642|Joseph Fulton HC 218294-4 MD|Head Coach
+C|32642|Mike Soulen AC 467635-1 MD|Assistant Coach
+M|32642|169502|2018-04-29|19:45|R|32645|H|7|2||||2
+M|32642|169503|2018-05-06|14:00|R|32646|A|4|5||1|1|4
+M|32642|169520|2018-05-13|14:00|R|32644|H|5|1||||4
+M|32642|169548|2018-05-20|19:00|R|32647|A|2|3||||1
+M|32642|169568|2018-06-03|19:15|R|32640|A|7|4||||1
+M|32642|169588|2018-06-10|19:30|R|32641|H|1|5||||1
+M|32642|169605|2018-06-17|19:15|R|32643|H|4|8||||2
+M|32642|169608|2018-06-24|12:15|R|32646|A|1|6||||4
+M|32642|169639|2018-07-08|19:00|R|32645|H|10|2||||5
+M|32642|169660|2018-07-15|18:15|R|32643|A|0|19||||3
+T|38923|1316|Plano Senior-VS|Varsity Silver
+W|38923|E|8|8|3|0|0|0|3|0|0|4|17|23:00
+K|38923|E|115093|43|P|3|1|1|12:00|0|0|0
+K|38923|E|150848|6|P|3|1|1|00:00|0|0|0
+K|38923|E|270193|44|P|3|0|2|02:00|0|0|0
+K|38923|E|270368|86|P|3|1|0|00:00|1|0|0
+K|38923|E|55934|17|P|3|1|0|00:00|1|0|0
+K|38923|E|51558|18|P|3|0|1|02:00|0|0|0
+K|38923|E|15031|19|P|3|0|1|05:00|0|0|0
+K|38923|E|32977|14|P|1|0|0|00:00|0|0|0
+K|38923|E|115085|24|P|3|0|0|00:00|0|0|0
+K|38923|E|2299765|13|P|3|0|0|00:00|0|0|0
+K|38923|E|55937|89|P|3|0|0|02:00|0|0|0
+K|38923|E|100929|15|P|3|0|0|00:00|0|0|0
+K|38923|E|270957|85|P|3|0|0|00:00|0|0|0
+K|38923|E|90938|91|P|3|0|0|00:00|0|0|0
+G|38923|E|144356|30|2|0|2|0|0|38|7|0|71:00|00:00|0|0
+G|38923|E|55939|68|3|0|1|0|0|26|10|0|36:00|00:00|0|0
+C|38923|Joseph Fulton HC 218294-4 MD|Assistant Coach
+C|38923|Mike Soulen AC 467635-1 MD|Assistant Coach
+M|38923|194109|2018-09-08|12:30|E|38919|H|1|2||||2
+M|38923|194140|2018-09-09|07:30|E|38917|H|2|5||||5
+M|38923|194151|2018-09-09|11:15|E|38920|A|1|10||||5
+T|38952|1316|Plano Senior-JVS|JV SIlver
+W|38952|E|17|3|3|2|0|1|0|0|6|18|6|20:00
+K|38952|E|180248|36|P|3|3|3|00:00|0|1|0
+K|38952|E|270957|85|P|2|4|1|00:00|0|1|0
+K|38952|E|150848|6|P|2|3|0|04:00|0|0|0
+K|38952|E|2299765|13|P|3|3|0|00:00|1|0|1
+K|38952|E|198592|32|P|3|2|0|00:00|0|0|0
+K|38952|E|270368|86|P|2|1|1|00:00|0|0|0
+K|38952|E|16536|66|P|3|1|1|00:00|0|0|1
+K|38952|E|115107|8|P|3|1|1|12:00|0|0|0
+K|38952|E|272018|21|P|3|0|2|02:00|0|0|0
+K|38952|E|198595|11|P|3|1|0|00:00|0|0|1
+K|38952|E|177031|88|P|3|0|1|00:00|0|0|0
+K|38952|E|198583|9|P|3|0|1|00:00|0|0|0
+K|38952|E|227769|97|P|1|0|0|00:00|0|0|0
+K|38952|E|32977|14|P|1|0|0|00:00|0|0|0
+K|38952|E|121813|16|P|3|0|0|00:00|0|0|0
+G|38952|E|55939|68|2|2|0|0|0|21|3|0|72:00|00:00|0|0
+G|38952|E|144356|30|3|1|0|0|0|34|3|0|36:00|00:00|0|1
+C|38952|Mike Soulen HC 467635-1 MD|Assistant Coach
+M|38952|194135|2018-09-08|19:45|E|38945|A|7|1||||4
+M|38952|194154|2018-09-09|12:00|E|38947|H|4|3||1|1|2
+M|38952|194166|2018-09-09|15:30|E|38949|A|8|2||||5
+T|41102|1366|Plano Senior-VS|Varsity Silver
+W|41102|R|6|4|18|5|1|0|11|1|18|52|88|235:00
+K|41102|R|150848|6|P|17|7|11|00:00|1|2|1
+K|41102|R|32977|14|P|13|10|6|16:00|1|0|1
+K|41102|R|51558|18|P|18|10|6|32:00|1|0|1
+K|41102|R|270368|86|P|17|7|6|04:00|0|0|0
+K|41102|R|270193|44|P|15|6|4|00:00|1|0|1
+K|41102|R|15031|19|P|16|3|6|41:00|1|0|2
+K|41102|R|115093|43|P|16|1|6|16:00|0|0|0
+K|41102|R|55934|17|P|11|3|1|32:00|0|0|0
+K|41102|R|55937|89|P|17|2|1|54:00|0|1|0
+K|41102|R|90938|91|P|17|0|3|06:00|0|0|0
+K|41102|R|2299765|13|P|15|1|1|02:00|0|0|0
+K|41102|R|115085|24|P|17|1|1|12:00|0|0|0
+K|41102|R|100929|15|P|17|1|0|14:00|0|0|0
+K|41102|R|270957|85|P|9|0|1|04:00|0|0|0
+K|41102|R|81081|11|P|2|0|0|00:00|0|0|0
+K|41102|R|17323|8|P|3|0|0|00:00|0|0|0
+G|41102|R|81077|20|1|0|0|0|0|0|0|0|00:00|00:00|0|0
+G|41102|R|144356|30|17|5|10|0|1|435|72|0|721:08|00:00|0|0
+G|41102|R|55939|68|13|0|1|0|0|67|16|0|91:15|00:00|0|0
+C|41102|Austin Rea Pending MD18|Assistant Coach
+C|41102|Joseph Fulton HC 218294-4 MD|Head Coach
+C|41102|Mike Soulen AC 467635-1 MD|Assistant Coach
+M|41102|198242|2018-09-20|20:30|R|41096|A|3|6||||3
+M|41102|198269|2018-09-27|19:15|R|41103|A|1|5||||8
+M|41102|198295|2018-10-04|20:00|R|41097|H|2|6||||2
+M|41102|203502|2018-10-11|19:15|R|41101|A|5|4||||8
+M|41102|203506|2018-10-18|20:00|R|41098|A|6|5||||2
+M|41102|203508|2018-10-25|20:00|R|41096|H|5|3||||2
+M|41102|203511|2018-11-01|20:30|R|41103|H|0|4||||2
+M|41102|203514|2018-11-08|20:30|R|41097|A|1|8||||3
+M|41102|203516|2018-11-15|20:00|R|41101|H|0|5||||2
+M|41102|203520|2018-11-29|20:00|R|41098|H|3|8||||2
+M|41102|203522|2018-12-06|18:45|R|41096|A|3|4||||3
+M|41102|203527|2018-12-13|20:45|R|41103|A|1|7||||0
+M|41102|203529|2019-01-03|20:00|R|41097|H|0|7||||2
+M|41102|203532|2019-01-10|20:00|R|41101|H|6|3||||2
+M|41102|203536|2019-01-24|20:45|R|41098|A|2|5||||1
+M|41102|203539|2019-01-31|20:30|R|41096|H|8|2||||2
+M|41102|203540|2019-02-07|20:00|R|41097|H|3|4||1||2
+M|41102|203544|2019-02-14|19:15|R|41101|A|3|2||1||8
+T|41133|1366|Plano Senior-JVG|JV Gold
+W|41133|R|8|7|18|2|0|0|16|0|6|50|111|104:00
+K|41133|R|270368|86|P|18|19|6|02:00|1|0|0
+K|41133|R|150848|6|P|18|10|3|04:00|1|0|0
+K|41133|R|2299765|13|P|17|5|8|06:00|0|1|0
+K|41133|R|52247|46|P|6|3|2|06:00|1|0|0
+K|41133|R|115107|8|P|16|3|1|16:00|0|0|1
+K|41133|R|198592|32|P|17|1|3|00:00|0|0|0
+K|41133|R|270957|85|P|14|0|4|52:00|0|0|0
+K|41133|R|180248|36|P|15|2|1|08:00|1|0|0
+K|41133|R|227769|97|P|15|2|1|00:00|0|0|1
+K|41133|R|16536|66|P|18|2|1|00:00|1|0|0
+K|41133|R|177031|88|P|17|1|2|00:00|0|0|0
+K|41133|R|191319|27|P|6|1|1|02:00|0|0|0
+K|41133|R|198583|9|P|18|1|1|00:00|0|0|0
+K|41133|R|272018|21|P|15|0|2|00:00|0|0|0
+K|41133|R|121813|16|P|18|0|1|02:00|0|0|0
+K|41133|R|32977|14|P|4|0|0|00:00|0|0|0
+K|41133|R|198595|11|P|16|0|0|04:00|0|0|0
+K|41133|R|144340|23|P|16|0|0|02:00|0|0|0
+G|41133|R|144356|30|13|0|3|0|0|143|19|0|157:29|00:00|0|0
+G|41133|R|55939|68|14|1|7|0|0|231|61|0|426:44|00:00|0|0
+G|41133|R|81077|20|10|1|5|0|0|140|24|0|177:50|00:00|0|0
+C|41133|Austin Rea Pending MD18|Assistant Coach
+C|41133|Joseph Fulton 218294|Assistant Coach
+C|41133|Mike Soulen HC 467635-1 MD|Head Coach
+M|41133|198250|2018-09-23|16:00|R|41119|H|0|6||||5
+M|41133|198277|2018-09-30|15:30|R|41116|A|2|12||||0
+M|41133|198312|2018-10-07|19:30|R|41115|H|1|8||||2
+M|41133|203731|2018-10-14|17:30|R|41117|A|5|6||||5
+M|41133|203736|2018-10-21|19:15|R|41136|A|2|4||||3
+M|41133|203741|2018-10-28|18:00|R|41118|H|1|5||||2
+M|41133|203744|2018-11-04|16:30|R|41135|A|3|6||||5
+M|41133|203750|2018-11-11|18:30|R|41119|A|3|5||||2
+M|41133|203753|2018-11-18|18:00|R|41116|H|1|9||||2
+M|41133|203756|2018-11-25|17:00|R|41115|A|1|6||||4
+M|41133|203762|2018-12-02|19:30|R|41117|H|3|10||||2
+M|41133|203766|2018-12-09|19:15|R|41136|H|4|7||||4
+M|41133|203768|2018-12-16|16:15|R|41118|A|4|2||||1
+M|41133|203771|2019-01-06|18:00|R|41135|H|7|4||||2
+M|41133|203778|2019-01-13|18:00|R|41119|H|2|3||||2
+M|41133|203779|2019-01-27|15:30|R|41116|A|5|9||||0
+M|41133|203786|2019-02-03|15:00|R|41115|H|5|6||||2
+M|41133|203787|2019-02-10|14:15|R|41117|A|1|3||||2
+T|49798|1597|Plano Senior-VS|Varsity Silver
+K|49798|P|115085|24|P|1|0|0|00:00|0|0|0
+K|49798|P|2299765|13|P|1|0|0|00:00|0|0|0
+K|49798|P|270368|86|P|1|0|0|00:00|0|0|0
+K|49798|P|51558|18|P|1|0|0|00:00|0|0|0
+K|49798|P|55934|17|P|1|0|0|02:00|0|0|0
+K|49798|P|55937|89|P|1|0|0|12:00|0|0|0
+K|49798|P|100929|15|P|1|0|0|00:00|0|0|0
+K|49798|P|115093|43|P|1|0|0|02:00|0|0|0
+K|49798|P|270193|44|P|1|0|0|00:00|0|0|0
+K|49798|P|270957|85|P|1|0|0|00:00|0|0|0
+K|49798|P|32977|14|P|1|0|0|00:00|0|0|0
+K|49798|P|150848|6|P|1|0|0|00:00|0|0|0
+K|49798|P|15031|19|P|1|0|0|00:00|0|0|0
+K|49798|P|90938|91|P|1|0|0|00:00|0|0|0
+G|49798|P|55939|68|1|0|0|0|0|5|2|0|13:00|00:00|0|0
+G|49798|P|144356|30|1|0|1|0|0|27|6|0|32:00|00:00|0|0
+R|49798|11|81081|P
+R|49798|20|81077|G
+R|49798|8|17323|P
+C|49798|Austin Rea Pending MD18|Assistant Coach
+C|49798|Joseph Fulton HC 218294-4 MD|Head Coach
+C|49798|Mike Soulen AC 467635-1 MD|Assistant Coach
+M|49798|227378|2019-02-21|18:45|P|49439|A|0|8||||3
+T|54920|1762|Plano Senior-JVN|JV North
+W|54920|R|12|1|10|9|0|0|1|0|27|54|14|40:00
+W|54920|P|12|12|1|0|0|0|1|0|0|3|5|14:00
+K|54920|R|269466|27|P|9|15|8|02:00|1|2|4
+K|54920|R|2299765|13|P|9|9|4|00:00|1|2|3
+K|54920|R|121813|16|P|10|2|7|02:00|0|0|0
+K|54920|R|333666|19|P|8|4|3|06:00|0|0|1
+K|54920|R|346060|97|P|10|4|3|00:00|1|0|0
+K|54920|R|226227|17|P|9|2|5|00:00|0|0|0
+K|54920|R|348242|21|P|8|2|4|00:00|0|0|1
+K|54920|R|269469|46|P|8|4|1|02:00|1|0|0
+K|54920|R|180248|36|P|8|3|2|20:00|0|0|0
+K|54920|R|16536|66|P|10|2|3|00:00|0|0|0
+K|54920|R|345143|23|P|7|0|5|00:00|0|0|0
+K|54920|R|346686|88|P|9|3|1|02:00|2|0|0
+K|54920|R|346061|9|P|10|2|2|00:00|1|0|0
+K|54920|R|344775|7|P|9|1|1|02:00|0|0|0
+K|54920|R|333519|86|P|4|1|0|00:00|0|0|0
+K|54920|R|144320|47|P|2|0|0|00:00|0|0|0
+G|54920|R|122282|30|2|0|0|0|0|0|0|0|00:00|00:00|0|0
+G|54920|R|379845|68|1|0|0|0|0|0|0|0|00:00|00:00|0|0
+G|54920|R|346059|20|10|8|1|0|0|166|14|4|390:00|00:00|0|0
+K|54920|P|269466|27|P|1|2|0|00:00|0|1|0
+K|54920|P|269469|46|P|1|1|0|10:00|0|0|0
+K|54920|P|333666|19|P|1|0|1|00:00|0|0|0
+K|54920|P|16536|66|P|1|0|0|00:00|0|0|0
+K|54920|P|180248|36|P|1|0|0|02:00|0|0|0
+K|54920|P|2299765|13|P|1|0|0|00:00|0|0|0
+K|54920|P|346686|88|P|1|0|0|00:00|0|0|0
+K|54920|P|348242|21|P|1|0|0|02:00|0|0|0
+K|54920|P|346060|97|P|1|0|0|00:00|0|0|0
+K|54920|P|344775|7|P|1|0|0|00:00|0|0|0
+K|54920|P|346061|9|P|1|0|0|00:00|0|0|0
+K|54920|P|121813|16|P|1|0|0|00:00|0|0|0
+G|54920|P|122282|30|1|0|1|0|0|3|1|0|12:10|00:00|0|0
+G|54920|P|346059|20|1|0|0|0|0|13|4|0|25:19|00:00|0|0
+C|54920|Austin Rea AC 488095 - 1 MD|Assistant Coach
+C|54920|Collin Hesse AC 405845 - 4 MD|Assistant Coach
+C|54920|Guy Perry AC 436195 - 3|Assistant Coach
+C|54920|Tyler Fulton HC 218294- 4 MD|Head Coach
+M|54920|242340|2019-04-28|16:30|R|54922|A|5|0||||4
+M|54920|242347|2019-05-05|13:30|R|54923|A|0|2||||4
+M|54920|242360|2019-05-12|15:00|R|54924|H|6|3||||4
+M|54920|242369|2019-05-19|13:45|R|54916|H|6|3||||2
+M|54920|242386|2019-06-02|18:30|R|54921|A|4|3||||1
+M|54920|242389|2019-06-09|13:15|R|54919|H|5|1||||2
+M|54920|242408|2019-06-16|18:00|R|54917|A|7|2||||1
+M|54920|242413|2019-06-23|13:45|R|54915|H|9|0||||2
+M|54920|242422|2019-06-30|13:00|R|54914|H|8|0||||2
+M|54920|242434|2019-07-14|13:00|R|54913|A|4|0||||2
+M|54920|255185|2019-07-21|16:45|P|54921|H|3|5||||1
+T|54939|1762|Plano Senior-VN|Varsity North
+W|54939|R|10|9|10|1|0|1|7|1|6|41|59|48:00
+W|54939|P|10|8|0|0|0|0|0|0|0|0|0|00:00
+K|54939|R|333519|86|P|10|13|9|02:00|1|0|1
+K|54939|R|270487|10|P|8|9|4|16:00|0|0|0
+K|54939|R|51717|6|P|9|6|3|00:00|0|0|0
+K|54939|R|379842|18|P|8|3|4|04:00|0|0|0
+K|54939|R|269466|27|P|9|3|2|08:00|0|0|1
+K|54939|R|379841|14|P|4|0|4|00:00|0|0|0
+K|54939|R|385762|22|P|3|1|1|00:00|1|0|0
+K|54939|R|361703|8|P|5|1|1|00:00|0|0|0
+K|54939|R|270246|39|P|6|1|1|02:00|1|0|0
+K|54939|R|269469|46|P|9|1|1|06:00|0|0|0
+K|54939|R|115085|24|P|10|1|1|02:00|0|0|0
+K|54939|R|2299765|13|P|10|1|1|02:00|0|0|0
+K|54939|R|379843|43|P|10|1|1|06:00|0|0|0
+K|54939|R|213389|44|P|3|0|2|00:00|0|0|0
+K|54939|R|32341|85|P|1|0|0|00:00|0|0|0
+K|54939|R|198595|11|P|6|0|0|00:00|0|0|0
+K|54939|R|100929|15|P|9|0|0|00:00|0|0|0
+K|54939|R|346683|45|P|9|0|0|00:00|0|0|0
+G|54939|R|122282|30|7|1|3|0|1|162|24|0|203:14|00:00|0|0
+G|54939|R|346059|20|2|0|1|0|0|46|10|0|66:45|00:00|0|0
+G|54939|R|379844|68|7|1|3|0|0|72|25|0|119:53|00:00|0|0
+C|54939|Austin Rea AC 488095 - 1 MD|Assistant Coach
+C|54939|Collin Hesse AC 405845 - 4 MD|Assistant Coach
+C|54939|Guy Perry AC 436195 - 4 MD18|Assistant Coach
+C|54939|Tyler Fulton HC 218294- 4 MD|Head Coach
+M|54939|242338|2019-04-28|15:00|R|54937|H|1|4||||4
+M|54939|242354|2019-05-05|17:45|R|54934|A|6|9||||1
+M|54939|242359|2019-05-12|15:00|R|54938|A|5|6||1|1|2
+M|54939|242371|2019-05-19|15:00|R|54940|H|9|4||||2
+M|54939|242382|2019-06-02|15:00|R|54936|H|4|5||||2
+M|54939|242391|2019-06-09|13:45|R|54941|H|3|10||||2
+M|54939|242410|2019-06-16|20:45|R|54935|A|4|3||1|1|1
+M|54939|242417|2019-06-23|16:30|R|54942|A|4|6||||4
+M|54939|242428|2019-06-30|16:30|R|54943|A|4|5||||4
+M|54939|242436|2019-07-14|13:45|R|54942|H|2|8||||2
+T|62956|1993|Plano Senior-VS|Varsity Silver
+W|62956|R|12|10|3|0|0|0|2|0|1|7|12|26:00
+K|62956|R|433307|6|P|3|2|1|00:00|0|0|0
+K|62956|R|433309|39|P|3|2|0|00:00|0|0|0
+K|62956|R|433306|14|P|3|2|0|00:00|2|0|0
+K|62956|R|2299765|13|P|3|1|1|00:00|1|0|0
+K|62956|R|433308|27|P|3|0|2|08:00|0|0|0
+K|62956|R|433314|18|P|3|0|1|06:00|0|0|0
+K|62956|R|433305|89|P|3|0|1|02:00|0|0|0
+K|62956|R|433304|24|P|3|0|0|02:00|0|0|0
+K|62956|R|433315|15|P|3|0|0|00:00|0|0|0
+K|62956|R|433303|43|P|3|0|0|06:00|0|0|0
+K|62956|R|433311|45|P|3|0|0|00:00|0|0|0
+K|62956|R|433312|8|P|3|0|0|00:00|0|0|0
+G|62956|R|433313|30|3|0|2|1|0|84|12|0|108:00|00:00|0|0
+R|62956|66|16536|
+R|62956|36|180248|
+R|62956|41|344028|
+R|62956|1|361696|G
+R|62956|9|346061|
+R|62956|19|433302|
+R|62956|20|346059|G
+C|62956|Adam Armstrong AC 457910- 3 MD|Assistant Coach
+C|62956|Tyler Fulton HC 218294- 4 MD|Head Coach
+M|62956|267804|2019-09-07|12:30|R|62953|H|2|2||||2
+M|62956|267844|2019-09-08|10:30|R|62954|A|1|3||||0
+M|62956|267860|2019-09-08|14:30|R|62955|H|4|7||||2
+T|62979|1993|Plano Senior-JVS|JV Silver
+W|62979|R|10|2|3|2|0|0|1|0|4|9|5|56:00
+K|62979|R|433318|27|P|1|2|1|00:00|0|0|1
+K|62979|R|346061|9|P|3|1|1|02:00|0|0|0
+K|62979|R|2299765|13|P|2|1|0|00:00|0|0|0
+K|62979|R|226227|17|P|2|1|0|00:00|0|0|0
+K|62979|R|198592|32|P|3|1|0|00:00|1|0|0
+K|62979|R|348242|21|P|3|1|0|02:00|1|0|1
+K|62979|R|409283|97|P|3|1|0|00:00|0|0|0
+K|62979|R|433316|19|P|3|1|0|26:00|0|0|0
+K|62979|R|180248|36|P|3|0|1|14:00|0|0|0
+K|62979|R|344028|41|P|3|0|1|00:00|0|0|0
+K|62979|R|344775|7|P|3|0|1|02:00|0|0|0
+K|62979|R|346059|20|G|1|0|0|02:00|0|0|0
+K|62979|R|16536|66|P|3|0|0|02:00|0|0|0
+K|62979|R|346686|88|P|3|0|0|00:00|0|0|0
+K|62979|R|344132|34|P|3|0|0|02:00|0|0|0
+K|62979|R|121813|16|P|3|0|0|00:00|0|0|0
+K|62979|R|344779|11|P|3|0|0|02:00|0|0|0
+K|62979|R|427653|2|P|3|0|0|00:00|0|0|0
+G|62979|R|346059|20|2|1|0|0|0|23|1|0|36:00|00:00|0|0
+G|62979|R|361696|1|3|1|0|0|0|35|4|0|71:08|00:00|0|0
+R|62979|89|433317|P
+R|62979|30|122282|G
+C|62979|Austin Rea HC 488095 - 1 MD|Head Coach
+C|62979|Derrick Deraleau AC - 1 MD|Assistant Coach
+M|62979|267796|2019-09-07|08:15|R|62975|A|2|1||||5
+M|62979|267824|2019-09-07|17:45|R|62976|H|6|1||||1
+M|62979|267848|2019-09-08|12:00|R|62977|H|1|3||||2
+T|65409|2036|Plano Senior-VS2|Varsity Silver 2
+W|65409|R|7|5|18|9|1|0|8|0|29|75|60|188:00
+K|65409|R|433314|18|P|18|19|13|40:00|3|0|4
+K|65409|R|433306|14|P|15|14|9|20:00|5|0|4
+K|65409|R|433309|19|P|16|9|8|22:00|2|0|0
+K|65409|R|2299765|13|P|17|12|4|04:00|3|0|1
+K|65409|R|433307|6|P|14|5|8|14:00|0|0|1
+K|65409|R|433308|27|P|16|4|9|32:00|0|1|0
+K|65409|R|433311|58|P|17|5|5|06:00|0|0|0
+K|65409|R|433305|89|P|17|3|6|20:00|0|0|0
+K|65409|R|433303|43|P|17|2|3|22:00|0|0|0
+K|65409|R|433304|24|P|18|1|3|02:00|0|0|0
+K|65409|R|433312|8|P|10|1|1|00:00|0|0|0
+K|65409|R|433315|15|P|16|0|2|04:00|0|0|0
+K|65409|R|180248|36|P|4|0|1|00:00|0|0|0
+K|65409|R|346061|9|P|1|0|0|00:00|0|0|0
+K|65409|R|346059|20|G|1|0|0|02:00|0|0|0
+K|65409|R|433302|19|P|2|0|0|00:00|0|0|0
+K|65409|R|16536|66|P|3|0|0|00:00|0|0|0
+K|65409|R|344028|41|P|4|0|0|00:00|0|0|0
+G|65409|R|361696|1|1|0|0|0|0|0|0|0|00:00|00:00|0|0
+G|65409|R|433313|30|18|9|8|0|0|529|58|1|779:48|00:00|0|0
+G|65409|R|346059|20|14|1|0|0|0|26|2|0|31:10|00:00|0|0
+C|65409|Adam Armstrong AC 457910- 3 MD|Assistant Coach
+C|65409|Austin Rea AC 488095 - 1 MD|Assistant Coach
+C|65409|Derrick Deraleau AC - 1 MD|Assistant Coach
+C|65409|Guy Perry AC 436195 - 4 MD18|Assistant Coach
+C|65409|Ken Hatch CEP Pending MD18|Assistant Coach
+C|65409|Tyler Fulton HC 218294- 4 MD|Head Coach
+M|65409|273578|2019-09-19|20:45|R|65410|H|1|2||||2
+M|65409|273601|2019-09-26|20:00|R|65408|H|1|4||||2
+M|65409|273629|2019-10-03|20:45|R|65411|A|8|5||||0
+M|65409|273652|2019-10-10|19:30|R|65412|A|5|6||||8
+M|65409|273675|2019-10-13|19:00|R|65413|A|4|3||||5
+M|65409|273687|2019-10-17|20:30|R|65407|H|2|3||||2
+M|65409|279940|2019-10-24|19:00|R|65408|A|3|1||||0
+M|65409|279953|2019-10-31|19:15|R|65407|A|3|7||||1
+M|65409|279966|2019-11-07|20:00|R|65411|H|2|1||1||2
+M|65409|279981|2019-11-14|20:00|R|65412|H|6|2||||2
+M|65409|280009|2019-12-05|20:15|R|65410|A|8|1||||3
+M|65409|280015|2019-12-12|20:00|R|65413|H|7|2||||2
+M|65409|280049|2020-01-09|20:45|R|65408|A|2|7||||0
+M|65409|280054|2020-01-12|19:30|R|65413|A|3|6||||1
+M|65409|280061|2020-01-23|20:00|R|65407|H|4|3||||2
+M|65409|280068|2020-01-30|19:00|R|65411|A|1|4||||0
+M|65409|280093|2020-02-02|13:30|R|65410|H|9|0||||9
+M|65409|280083|2020-02-06|20:00|R|65412|H|6|3||||2
+T|65427|2036|Plano Senior-JVG|JV Gold
+W|65427|R|10|5|18|6|1|1|8|2|24|55|86|152:00
+K|65427|R|2352545|37|P|16|13|6|00:00|0|0|3
+K|65427|R|433318|27|P|6|9|5|02:00|0|0|0
+K|65427|R|180248|36|P|16|9|5|42:00|0|0|0
+K|65427|R|198592|32|P|18|7|3|16:00|1|0|1
+K|65427|R|344028|94|P|17|3|2|04:00|0|0|0
+K|65427|R|348242|21|P|13|2|3|16:00|1|0|0
+K|65427|R|226227|17|P|15|2|3|04:00|0|0|0
+K|65427|R|81074|23|P|16|1|4|04:00|0|0|1
+K|65427|R|2299765|13|P|6|4|0|02:00|1|0|1
+K|65427|R|346061|9|P|13|2|2|00:00|0|0|2
+K|65427|R|344775|26|P|18|1|2|30:00|1|0|0
+K|65427|R|409283|97|P|16|1|1|04:00|0|0|0
+K|65427|R|16536|66|P|14|0|2|02:00|0|0|0
+K|65427|R|344779|7|P|16|0|2|04:00|0|0|0
+K|65427|R|460136|83|P|18|0|2|06:00|0|0|0
+K|65427|R|427653|28|P|13|1|0|04:00|0|0|0
+K|65427|R|344132|12|P|15|1|0|02:00|0|0|0
+K|65427|R|433316|34|P|1|0|1|00:00|0|0|0
+K|65427|R|121813|16|P|16|0|1|02:00|0|0|0
+K|65427|R|346686|88|P|17|0|1|02:00|0|0|0
+G|65427|R|122282|30|7|0|0|0|0|0|0|0|00:00|00:00|0|0
+G|65427|R|361696|1|18|4|4|0|0|193|33|0|330:14|00:00|0|0
+G|65427|R|346059|20|17|4|3|0|2|304|53|0|491:03|02:00|0|0
+C|65427|Austin Rea HC 488095 - 1 MD|Head Coach
+C|65427|Derrick Deraleau AC - 1 MD|Assistant Coach
+M|65427|273589|2019-09-22|17:30|R|65422|A|3|2||||5
+M|65427|273616|2019-09-29|17:00|R|65426|H|6|4||||2
+M|65427|273640|2019-10-06|17:30|R|65425|A|4|5||1||5
+M|65427|273662|2019-10-13|15:30|R|65421|H|5|8||||2
+M|65427|273692|2019-10-20|16:45|R|65423|H|6|2||||2
+M|65427|280117|2019-10-27|19:45|R|65419|A|2|6||||4
+M|65427|280120|2019-11-03|18:30|R|65420|H|1|11||||2
+M|65427|280124|2019-11-10|17:30|R|65424|A|2|4||||3
+M|65427|280132|2019-11-17|15:15|R|65422|H|1|4||||5
+M|65427|280135|2019-11-24|14:00|R|65428|A|6|5||||2
+M|65427|280142|2019-12-01|18:00|R|65426|A|2|1||||1
+M|65427|280145|2019-12-08|17:00|R|65425|H|5|4||1|1|2
+M|65427|280152|2019-12-15|18:15|R|65421|A|1|6||||4
+M|65427|280156|2020-01-05|16:45|R|65423|A|5|4||1||4
+M|65427|280161|2020-01-12|18:15|R|65419|H|1|7||||2
+M|65427|280164|2020-01-26|16:00|R|65420|A|1|10||||3
+M|65427|280169|2020-02-02|16:00|R|65424|H|3|1||||2
+M|65427|280173|2020-02-09|15:15|R|65428|H|2|3||1|1|2
+T|74128|2283|Plano Senior-JVG|JV Gold
+K|74128|P|2352545|37|P|1|1|0|02:00|0|0|0
+K|74128|P|427653|28|P|1|0|1|00:00|0|0|0
+K|74128|P|16536|66|P|1|0|0|00:00|0|0|0
+K|74128|P|198592|32|P|1|0|0|00:00|0|0|0
+K|74128|P|180248|36|P|1|0|0|00:00|0|0|0
+K|74128|P|344028|94|P|1|0|0|00:00|0|0|0
+K|74128|P|226227|17|P|1|0|0|00:00|0|0|0
+K|74128|P|346686|88|P|1|0|0|00:00|0|0|0
+K|74128|P|348242|21|P|1|0|0|02:00|0|0|0
+K|74128|P|81074|23|P|1|0|0|00:00|0|0|0
+K|74128|P|409283|97|P|1|0|0|00:00|0|0|0
+K|74128|P|460136|83|P|1|0|0|00:00|0|0|0
+K|74128|P|344775|26|P|1|0|0|00:00|0|0|0
+K|74128|P|346061|9|P|1|0|0|00:00|0|0|0
+K|74128|P|433318|27|P|1|0|0|00:00|0|0|0
+K|74128|P|121813|16|P|1|0|0|00:00|0|0|0
+K|74128|P|344779|7|P|1|0|0|00:00|0|0|0
+G|74128|P|346059|20|1|0|1|0|0|21|3|0|45:00|00:00|0|0
+R|74128|13|2299765|P
+R|74128|1|361696|G
+R|74128|30|122282|G
+R|74128|12|344132|P
+R|74128|34|433316|P
+C|74128|Austin Rea HC 488095 - 1 MD|Head Coach
+C|74128|Derrick Deraleau AC - 1 MD|Assistant Coach
+M|74128|305143|2020-02-23|18:15|P|74127|A|1|3||||1
+T|82428|2519|Plano Senior-VN|Varsity North
+W|82428|R|12|8|10|3|0|0|7|0|9|54|54|60:00
+W|82428|P|12|8|0|0|0|0|0|0|0|0|0|00:00
+K|82428|R|497032|14|P|10|8|9|02:00|1|0|1
+K|82428|R|333519|31|P|8|8|7|00:00|2|0|0
+K|82428|R|502943|27|P|8|11|2|04:00|0|0|2
+K|82428|R|270487|10|P|6|8|3|02:00|1|1|0
+K|82428|R|428761|6|F/D|7|7|3|02:00|1|0|0
+K|82428|R|497012|89|P|10|4|6|08:00|0|0|0
+K|82428|R|32341|85|P|10|2|6|18:00|0|0|0
+K|82428|R|2299765|13|P|10|3|3|02:00|0|0|0
+K|82428|R|553604|20|P|8|1|2|06:00|0|0|0
+K|82428|R|522980|11|P|10|1|2|00:00|0|0|0
+K|82428|R|270503|41|P|3|0|3|02:00|0|0|0
+K|82428|R|2352545|37|P|5|0|2|00:00|0|0|0
+K|82428|R|198592|32|P|9|0|2|12:00|0|0|0
+G|82428|R|122282|30|9|3|6|0|0|263|44|0|348:48|00:00|0|0
+G|82428|R|553604|20|1|0|1|0|0|41|10|0|39:00|00:00|0|0
+C|82428|Austin Rea HC 488095 - 1 MD|Assistant Coacg
+C|82428|Derrick Deraleau AC - 1 MD|Assistant Coacg
+C|82428|Tyler Fulton HC 218294- 4 MD|Head Coach
+M|82428|321264|2020-06-21|17:45|R|82420|A|13|2||||1
+M|82428|321279|2020-06-28|15:35|R|82421|H|7|3||||2
+M|82428|322067|2020-07-09|18:30|R|82424|A|8|5||||1
+M|82428|322094|2020-07-12|15:35|R|82423|H|3|4||||2
+M|82428|322116|2020-07-16|20:30|R|82417|A|3|5||||5
+M|82428|322136|2020-07-19|15:35|R|82418|H|5|8||||2
+M|82428|322162|2020-07-23|21:15|R|82419|A|3|4||||1
+M|82428|322181|2020-07-26|17:10|R|82425|H|3|8||||2
+M|82428|322197|2020-07-30|21:00|R|82426|A|4|5||||1
+M|82428|322216|2020-08-02|14:30|R|82422|H|5|10||||2
+T|82440|2519|Plano Senior-JVN|JV North
+W|82440|R|12|7|10|2|0|2|3|3|13|34|37|86:00
+W|82440|P|12|8|0|0|0|0|0|0|0|0|0|00:00
+K|82440|R|553607|94|P|10|12|6|12:00|0|0|2
+K|82440|R|2352545|37|P|6|13|4|04:00|0|0|2
+K|82440|R|177079|21|P|8|3|2|04:00|0|0|0
+K|82440|R|553605|20|P|6|2|1|04:00|0|0|0
+K|82440|R|523294|17|P|9|1|2|04:00|0|0|0
+K|82440|R|552196|88|P|10|1|2|04:00|0|0|0
+K|82440|R|523749|44|P|8|2|0|10:00|0|0|0
+K|82440|R|523292|7|P|9|1|1|06:00|0|0|0
+K|82440|R|344132|12|G|5|0|2|02:00|0|0|0
+K|82440|R|523301|97|P|10|0|2|00:00|0|0|0
+K|82440|R|523741|91|P|10|0|2|14:00|0|0|0
+K|82440|R|526803|2|P|8|1|0|00:00|0|0|0
+K|82440|R|525435|71|P|10|0|1|00:00|0|0|0
+K|82440|R|523750|31|P|5|0|0|00:00|0|0|0
+K|82440|R|553606|47|P|7|0|0|00:00|0|0|0
+K|82440|R|523299|26|P|8|0|0|18:00|0|0|0
+G|82440|R|344132|12|4|2|0|0|0|31|3|0|78:00|00:00|0|0
+G|82440|R|523299|26|1|0|0|0|2|28|1|0|39:00|00:00|0|0
+G|82440|R|553605|20|4|2|0|0|0|93|13|0|137:31|00:00|0|0
+G|82440|R|523750|31|4|0|2|0|1|81|20|0|135:22|00:00|0|0
+C|82440|Austin Rea HC 488095 - 1 MD|Head Coach
+C|82440|Derrick Deraleau AC - 1 MD|Assistant Coach
+M|82440|321254|2020-06-21|14:15|R|82430|H|5|9||||2
+M|82440|321285|2020-06-28|18:15|R|82433|A|1|2||1|1|1
+M|82440|322066|2020-07-09|18:00|R|82435|H|3|9||||2
+M|82440|322083|2020-07-12|12:55|R|82436|A|6|1||||3
+M|82440|322111|2020-07-16|19:20|R|82431|H|2|3||1|1|2
+M|82440|322141|2020-07-19|17:45|R|82432|A|3|4||1|1|1
+M|82440|322155|2020-07-23|19:20|R|82429|H|3|4||||2
+M|82440|322169|2020-07-26|13:00|R|82437|A|5|2||||4
+M|82440|322190|2020-07-30|17:45|R|82438|H|5|4||1|1|2
+M|82440|322212|2020-08-02|13:00|R|82434|A|3|2||1|1|2
+T|94039|2714|Plano Senior-VS|Varsity Silver
+W|94039|R|10|7|3|1|0|0|2|0|2|5|10|22:00
+K|94039|R|2352545|37|P|3|2|0|00:00|0|0|1
+K|94039|R|428761|6|P|3|2|0|02:00|1|0|0
+K|94039|R|497032|14|P|3|1|1|00:00|0|0|0
+K|94039|R|497012|89|P|3|0|1|02:00|0|0|0
+K|94039|R|204019|27|P|3|0|1|02:00|0|0|0
+K|94039|R|16536|66|P|3|0|0|00:00|0|0|0
+K|94039|R|198592|32|P|3|0|0|00:00|0|0|0
+K|94039|R|379839|4|P|3|0|0|00:00|0|0|0
+K|94039|R|344028|94|P|3|0|0|00:00|0|0|0
+K|94039|R|2299765|13|P|3|0|0|02:00|0|0|0
+K|94039|R|497049|77|P|3|0|0|00:00|0|0|0
+K|94039|R|552223|19|P|3|0|0|00:00|0|0|0
+K|94039|R|522980|11|P|3|0|0|00:00|0|0|0
+K|94039|R|523421|21|P|3|0|0|00:00|0|0|0
+K|94039|R|17324|41|P|3|0|0|00:00|0|0|0
+K|94039|R|626160|91|P|3|0|0|00:00|0|0|0
+K|94039|R|523522|28|P|3|0|0|00:00|0|0|0
+G|94039|R|346059|55|3|1|1|0|0|44|5|0|72:00|14:00|0|0
+G|94039|R|122282|30|3|0|1|0|0|24|5|0|36:00|00:00|0|0
+R|94039|18|451194|P
+R|94039|12|344132|P
+C|94039|Austin Rea AC 488095-2-MD18|Assistant Coach
+C|94039|Derrick Deraleau AC 496624-1-MD18|Assistant Coach
+C|94039|Tyler Fulton Fulton HC 218294-4 MD18|Head Coach
+M|94039|336824|2020-09-12|13:45|R|94033|H|3|1||||0
+M|94039|336857|2020-09-13|09:00|R|94032|A|0|5||||8
+M|94039|336886|2020-09-13|19:30|R|94031|H|2|4||||0
+T|94077|2714|Plano Senior-JVS|JV Silver
+W|94077|R|12|7|3|1|0|0|1|0|3|12|11|43:00
+K|94077|R|2352545|37|P|3|5|0|12:00|0|0|0
+K|94077|R|523299|26|P|3|3|0|04:00|0|0|0
+K|94077|R|523292|7|P|3|1|2|02:00|1|0|0
+K|94077|R|523741|91|P|3|1|2|00:00|0|0|1
+K|94077|R|523294|17|P|3|0|3|00:00|0|0|0
+K|94077|R|523301|97|P|3|1|1|00:00|0|0|0
+K|94077|R|471720|61|P|3|0|2|00:00|0|0|0
+K|94077|R|552196|88|P|3|0|2|06:00|0|0|0
+K|94077|R|346061|9|P|3|0|2|00:00|0|0|0
+K|94077|R|523421|21|P|2|1|0|00:00|0|0|0
+K|94077|R|523749|44|P|2|0|1|15:00|0|0|0
+K|94077|R|344028|94|P|1|0|0|00:00|0|0|0
+K|94077|R|344132|12|P|1|0|0|00:00|0|0|0
+K|94077|R|523522|28|P|2|0|0|00:00|0|0|0
+K|94077|R|523706|18|P|3|0|0|02:00|0|0|0
+K|94077|R|121813|16|P|3|0|0|00:00|0|0|0
+G|94077|R|346059|20|3|1|0|1|0|51|6|0|84:51|00:00|0|0
+G|94077|R|523750|31|3|0|1|0|0|13|5|0|23:09|00:00|0|0
+C|94077|Austin Rea AC 488095-2-MD18|Head Coach
+C|94077|Derrick Deraleau AC 496624-1-MD18|Assistant Coach
+M|94077|336806|2020-09-12|08:00|R|94069|A|6|3||||5
+M|94077|336834|2020-09-12|16:00|R|94070|H|4|6||||5
+M|94077|336869|2020-09-13|12:00|R|94071|A|2|2||||4
+T|97833|2799|Plano Senior-VS|Varsity Silver
+W|97833|R|10|4|18|11|0|0|6|1|34|87|60|160:00
+K|97833|R|428761|6|P|17|24|11|30:00|3|1|3
+K|97833|R|497032|14|P|14|16|16|08:00|4|2|2
+K|97833|R|497049|77|P|17|14|18|10:00|2|0|2
+K|97833|R|204019|27|P|16|15|5|28:00|0|1|1
+K|97833|R|2352545|37|P|15|7|8|00:00|0|1|1
+K|97833|R|2299765|13|P|16|6|3|30:00|0|0|0
+K|97833|R|497012|89|P|18|2|6|18:00|0|1|0
+K|97833|R|523522|28|P|15|0|4|02:00|0|0|0
+K|97833|R|626160|91|P|7|1|0|00:00|0|0|1
+K|97833|R|344028|94|P|9|1|0|00:00|0|0|0
+K|97833|R|17324|41|P|18|1|0|06:00|0|0|1
+K|97833|R|143285|97|P|6|0|1|02:00|0|0|0
+K|97833|R|523421|21|P|8|0|1|00:00|0|0|0
+K|97833|R|379839|4|P|16|0|1|04:00|0|0|0
+K|97833|R|198592|32|P|17|0|1|02:00|0|0|0
+K|97833|R|522980|11|P|17|0|1|02:00|0|0|0
+K|97833|R|16536|66|P|18|0|1|00:00|0|0|0
+K|97833|R|552223|19|P|1|0|0|00:00|0|0|0
+K|97833|R|346059|55|G|1|0|0|12:00|0|0|0
+K|97833|R|99990|17|P|5|0|0|00:00|0|0|0
+K|97833|R|198583|9|P|5|0|0|00:00|0|0|0
+G|97833|R|346059|55|12|1|0|0|0|13|0|1|45:00|04:00|0|0
+G|97833|R|122282|30|18|10|6|0|1|549|60|1|767:53|00:00|0|0
+C|97833|Austin Rea AC 488095-2-MD18|Assistant Coach
+C|97833|Derrick Deraleau AC 496624-1-MD18|Assistant Coach
+C|97833|Guy Perry AC 436195 - 4 MD18|Assistant Coach
+C|97833|Tyler Fulton Fulton HC 218294-4 MD18|Head Coach
+M|97833|342137|2020-09-24|19:15|R|97832|H|2|5||||2
+M|97833|342167|2020-10-01|19:15|R|97838|A|7|6||||2
+M|97833|342193|2020-10-08|19:15|R|97837|H|3|6||||2
+M|97833|348979|2020-10-15|19:15|R|97830|H|2|3||||2
+M|97833|349006|2020-10-22|20:00|R|97834|A|4|3||||2
+M|97833|349030|2020-10-29|18:45|R|97831|A|8|0||||4
+M|97833|349063|2020-11-05|20:15|R|97835|H|5|1||||2
+M|97833|349093|2020-11-12|21:15|R|97829|A|5|3||||1
+M|97833|349114|2020-11-19|20:00|R|97836|H|6|2||||2
+M|97833|349188|2020-12-10|21:00|R|97838|H|4|5||||5
+M|97833|349213|2020-12-17|21:15|R|97837|A|6|2||||1
+M|97833|349257|2021-01-07|20:45|R|97830|A|4|2||||0
+M|97833|349280|2021-01-21|20:00|R|97834|H|7|9||||2
+M|97833|349308|2021-01-28|20:15|R|97831|H|1|2||||2
+M|97833|349340|2021-02-04|21:30|R|97835|A|8|0||||1
+M|97833|349363|2021-02-11|20:00|R|97829|H|6|3||||2
+M|97833|349376|2021-03-02|21:15|R|97836|A|7|5||||8
+M|97833|349161|2021-03-04|19:00|R|97832|A|2|3||1||0
+T|97861|2799|Plano Senior-JVS|JV Silver
+W|97861|R|8|4|18|10|0|0|7|1|31|75|56|211:00
+K|97861|R|523301|97|P|18|11|16|00:00|0|1|3
+K|97861|R|2352545|37|P|15|18|7|02:00|2|2|2
+K|97861|R|523421|21|P|16|9|8|20:00|0|1|0
+K|97861|R|344028|94|P|17|10|4|06:00|2|0|0
+K|97861|R|552196|88|P|18|1|10|08:00|0|0|0
+K|97861|R|523299|26|P|17|2|8|48:00|0|0|0
+K|97861|R|523741|91|P|18|4|3|08:00|1|0|0
+K|97861|R|523292|7|P|18|4|2|02:00|0|1|1
+K|97861|R|523749|44|P|17|3|3|30:00|0|0|0
+K|97861|R|346059|20|G|4|3|2|41:00|0|0|1
+K|97861|R|523294|17|P|17|3|1|30:00|0|0|1
+K|97861|R|523522|28|P|14|2|2|02:00|0|0|0
+K|97861|R|121813|16|P|16|2|2|02:00|0|0|1
+K|97861|R|523706|18|P|14|1|2|02:00|0|0|0
+K|97861|R|346061|9|P|16|2|0|00:00|0|0|0
+K|97861|R|471720|61|P|15|0|0|00:00|0|0|0
+G|97861|R|523750|31|17|5|2|0|0|267|32|1|477:34|00:00|0|0
+G|97861|R|346059|20|12|4|4|0|0|178|23|1|336:30|02:00|0|0
+C|97861|Austin Rea AC 488095-2-MD18|Head Coach
+C|97861|Derrick Deraleau AC 496624-1-MD18|Assistant Coach
+C|97861|Guy Perry AC 436195 - 4 MD18|Assistant Coach
+M|97861|342156|2020-09-27|15:30|R|97857|H|5|6|Forfeit|||2
+M|97861|342176|2020-10-04|15:30|R|97858|A|1|0||||4
+M|97861|348991|2020-10-18|15:30|R|97859|H|6|2||||2
+M|97861|349017|2020-10-25|14:00|R|97856|A|7|2||||3
+M|97861|349042|2020-11-01|13:45|R|97863|H|7|1||||2
+M|97861|349081|2020-11-08|17:30|R|97862|A|2|4||||1
+M|97861|349096|2020-11-15|15:15|R|97860|H|8|3||||5
+M|97861|349140|2020-11-29|12:45|R|97858|H|0|3||||4
+M|97861|349169|2020-12-06|15:30|R|97859|A|9|1||||0
+M|97861|349191|2020-12-13|14:00|R|97856|H|5|1||||2
+M|97861|349230|2020-12-20|16:15|R|97863|A|8|0||||0
+M|97861|349235|2021-01-03|14:00|R|97862|H|1|4||||2
+M|97861|349261|2021-01-10|13:15|R|97860|A|3|4||||5
+M|97861|349289|2021-01-24|14:00|R|97857|H|3|9||||2
+M|97861|349317|2021-01-31|14:30|R|97858|A|2|5||||3
+M|97861|349346|2021-02-07|15:30|R|97859|H|4|2||||2
+M|97861|349380|2021-02-21|14:00|R|97856|A|3|4||1|1|3
+M|97861|349130|2021-02-28|16:00|R|97857|A|1|6||||3
+T|114849|3090|Plano Senior-VS|Varsity Silver
+K|114849|P|497032|14|P|2|2|3|02:00|0|0|0
+K|114849|P|497049|77|P|2|2|2|00:00|0|0|0
+K|114849|P|428761|6|P|2|2|1|00:00|1|0|0
+K|114849|P|2299765|13|P|2|1|0|00:00|0|0|0
+K|114849|P|497012|89|P|2|1|0|00:00|0|0|1
+K|114849|P|16536|66|P|2|0|1|00:00|0|0|0
+K|114849|P|204019|27|P|2|0|1|04:00|0|0|0
+K|114849|P|198592|32|P|1|0|0|00:00|0|0|0
+K|114849|P|379839|4|P|1|0|0|00:00|0|0|0
+K|114849|P|523421|21|P|1|0|0|00:00|0|0|0
+K|114849|P|344028|94|P|2|0|0|00:00|0|0|0
+K|114849|P|99990|17|P|2|0|0|00:00|0|0|0
+K|114849|P|2352545|37|P|2|0|0|00:00|0|0|0
+K|114849|P|522980|11|P|2|0|0|00:00|0|0|0
+K|114849|P|143285|97|P|2|0|0|02:00|0|0|0
+K|114849|P|17324|41|P|2|0|0|00:00|0|0|0
+K|114849|P|523522|28|P|2|0|0|00:00|0|0|0
+G|114849|P|122282|30|2|1|1|0|0|70|10|0|90:00|00:00|0|0
+R|114849|19|552223|P
+R|114849|9|198583|P
+R|114849|55|346059|G
+R|114849|91|626160|P
+C|114849|Austin Rea AC 488095-2-MD18|Assistant Coach
+C|114849|Derrick Deraleau AC 496624-1-MD18|Assistant Coach
+C|114849|Guy Perry AC 436195 - 4 MD18|Assistant Coach
+C|114849|Tyler Fulton Fulton HC 218294-4 MD18|Head Coach
+M|114849|373721|2021-03-23|20:45|P|114850|H|5|4||||0
+M|114849|373725|2021-03-25|19:00|P|114848|A|3|6||||1
+T|114861|3090|Plano Senior-JVS|JV Silver
+K|114861|P|523421|21|P|1|1|0|00:00|1|0|0
+K|114861|P|523292|7|P|1|0|1|02:00|0|0|0
+K|114861|P|344028|94|P|1|0|0|00:00|0|0|0
+K|114861|P|523294|17|P|1|0|0|00:00|0|0|0
+K|114861|P|471720|61|P|1|0|0|10:00|0|0|0
+K|114861|P|552196|88|P|1|0|0|00:00|0|0|0
+K|114861|P|523749|44|P|1|0|0|02:00|0|0|0
+K|114861|P|523706|18|P|1|0|0|00:00|0|0|0
+K|114861|P|523301|97|P|1|0|0|00:00|0|0|0
+K|114861|P|523299|26|P|1|0|0|02:00|0|0|0
+K|114861|P|346061|9|P|1|0|0|00:00|0|0|0
+K|114861|P|121813|16|P|1|0|0|00:00|0|0|0
+K|114861|P|523741|91|P|1|0|0|02:00|0|0|0
+G|114861|P|523750|31|1|0|1|0|0|22|3|0|45:00|00:00|0|0
+R|114861|37|2352545|P
+R|114861|20|346059|G
+R|114861|28|523522|P
+C|114861|Austin Rea AC 488095-2-MD18|Head Coach
+C|114861|Derrick Deraleau AC 496624-1-MD18|Assistant Coach
+C|114861|Guy Perry AC 436195 - 4 MD18|Assistant Coach
+M|114861|373715|2021-03-21|16:00|P|114862|A|1|3||||1
+T|119984|3276|Plano Senior-JVN|JV North White
+W|119984|R|8|6|10|3|0|0|7|0|9|32|44|108:00
+W|119984|P|8|5|0|0|0|0|0|0|0|0|0|00:00
+K|119984|R|702020|88|P|10|7|3|14:00|2|0|1
+K|119984|R|753517|26|P|9|8|0|08:00|2|0|1
+K|119984|R|753148|25|P|8|4|3|00:00|0|0|0
+K|119984|R|702022|44|P|9|4|2|22:00|0|0|1
+K|119984|R|702023|7|P|6|0|5|06:00|0|0|0
+K|119984|R|702017|97|P|6|4|0|18:00|1|0|0
+K|119984|R|753913|15|P|10|0|4|00:00|0|0|0
+K|119984|R|702030|61|P|6|0|3|02:00|0|0|0
+K|119984|R|346505|19|P|8|0|3|00:00|0|0|0
+K|119984|R|666776|6|P|7|1|1|02:00|0|0|0
+K|119984|R|767516|8|P|9|1|1|02:00|0|0|0
+K|119984|R|702028|91|P|10|1|1|28:00|0|0|0
+K|119984|R|753983|80|P|10|0|2|00:00|0|0|0
+K|119984|R|198542|47|P|7|1|0|00:00|1|0|0
+K|119984|R|753524|54|P|8|1|0|02:00|0|0|0
+K|119984|R|753989|14|P|10|0|1|02:00|0|0|0
+K|119984|R|753522|18|P|5|0|0|00:00|0|0|0
+G|119984|R|753518|31|9|0|1|0|0|82|13|0|163:53|00:00|0|1
+G|119984|R|523705|30|8|0|1|0|0|147|31|0|196:07|00:00|0|0
+C|119984|Austin Rea HC 488095-2 MD 19|Head Coach
+C|119984|Derrick Deraleau AC 496624-2 MD 18|Assistant Coach
+M|119984|391091|2021-05-09|12:45|R|119980|H|3|8||||2
+M|119984|391127|2021-05-16|16:15|R|119981|A|2|4||||5
+M|119984|391138|2021-05-23|12:45|R|119979|A|1|7||||4
+M|119984|391198|2021-06-13|16:30|R|119982|A|2|4||||1
+M|119984|391205|2021-06-20|11:15|R|119983|H|8|1||||2
+M|119984|391228|2021-06-27|11:15|R|119985|A|5|3||||4
+M|119984|391159|2021-07-09|19:00|R|119978|H|1|3||||2
+M|119984|391253|2021-07-11|12:45|R|119980|A|3|9||||4
+M|119984|391274|2021-07-18|11:15|R|119981|H|4|0||||2
+M|119984|391298|2021-07-25|12:45|R|119985|H|3|5||||2
+T|120008|3276|Plano Senior-VN|Varsity North
+W|120008|R|12|10|10|2|0|0|7|1|7|24|58|62:00
+W|120008|P|12|9|0|0|0|0|0|0|0|0|0|00:00
+K|120008|R|2352545|37|P|10|6|2|00:00|2|0|0
+K|120008|R|485992|89|P|10|3|2|14:00|0|1|0
+K|120008|R|753012|71|P|8|4|0|06:00|1|0|1
+K|120008|R|702017|97|P|6|3|1|00:00|0|0|0
+K|120008|R|177586|32|P|10|1|3|04:00|0|0|0
+K|120008|R|702025|17|P|10|2|1|04:00|0|0|0
+K|120008|R|711122|27|P|8|2|0|04:00|0|0|0
+K|120008|R|702027|9|P|10|2|0|00:00|0|0|1
+K|120008|R|702019|94|P|9|1|1|00:00|0|0|0
+K|120008|R|772271|66|P|8|0|2|04:00|0|0|0
+K|120008|R|2299765|13|P|10|0|2|02:00|0|0|0
+K|120008|R|753517|26|P|7|0|1|08:00|0|0|0
+K|120008|R|702018|21|P|2|0|0|00:00|0|0|0
+K|120008|R|666776|6|P|2|0|0|00:00|0|0|0
+K|120008|R|702023|7|P|3|0|0|00:00|0|0|0
+K|120008|R|428546|23|P|6|0|0|02:00|0|0|0
+K|120008|R|753010|12|P|7|0|0|04:00|0|0|0
+K|120008|R|702020|88|P|8|0|0|00:00|0|0|0
+K|120008|R|702024|16|P|9|0|0|04:00|0|0|0
+K|120008|R|772272|77|P|10|0|0|00:00|0|0|0
+G|120008|R|753518|31|7|0|0|0|0|0|0|0|00:00|00:00|0|0
+G|120008|R|702032|20|10|2|7|0|1|299|58|0|389:22|04:00|0|0
+C|120008|Austin Rea AC 488095-2 MD 19|Assistant Coach
+C|120008|Derrick Deraleau AC 496624-2 MD 18|Assistant Coach
+C|120008|Tyler Fulton HC 218294-4 MD 18|Head Coach
+M|120008|391098|2021-05-09|14:30|R|120000|A|1|8||||3
+M|120008|391125|2021-05-16|15:45|R|120001|H|3|8||||2
+M|120008|391142|2021-05-23|14:15|R|120002|A|3|1||||2
+M|120008|391172|2021-06-06|15:45|R|120003|A|3|4||||4
+M|120008|391194|2021-06-13|15:45|R|120004|H|1|10||||2
+M|120008|391211|2021-06-20|14:15|R|120005|H|1|5||||2
+M|120008|391239|2021-06-27|15:45|R|120006|H|3|9||||2
+M|120008|391271|2021-07-11|19:00|R|119999|A|0|7||||1
+M|120008|391286|2021-07-18|15:45|R|120009|H|4|1||||2
+M|120008|391303|2021-07-25|14:15|R|120010|A|5|6||1|1|2
+T|140861|3601|Plano Senior-VS|Varsity Silver
+W|140861|R|15|12|4|1|0|0|3|0|2|11|16|80:00
+K|140861|R|702025|17|P|4|1|2|00:00|0|0|0
+K|140861|R|177586|32|P|3|2|0|17:00|0|0|1
+K|140861|R|523342|89|P|4|2|0|00:00|0|0|0
+K|140861|R|2352545|37|P|4|2|0|04:00|0|0|0
+K|140861|R|702018|21|P|4|1|1|02:00|0|0|0
+K|140861|R|2299765|13|P|3|0|2|15:00|0|0|0
+K|140861|R|862224|97|G|1|1|0|00:00|0|0|0
+K|140861|R|702019|94|P|4|1|0|00:00|0|0|0
+K|140861|R|862232|12|P|4|1|0|06:00|0|0|0
+K|140861|R|702032|20|G|1|0|1|00:00|0|0|0
+K|140861|R|702027|9|P|3|0|1|00:00|0|0|0
+K|140861|R|772271|66|P|4|0|1|02:00|0|0|0
+K|140861|R|702022|44|P|1|0|0|00:00|0|0|0
+K|140861|R|702023|7|P|1|0|0|00:00|0|0|0
+K|140861|R|862217|28|P|1|0|0|00:00|0|0|0
+K|140861|R|772272|77|P|3|0|0|00:00|0|0|0
+K|140861|R|433952|34|P|4|0|0|04:00|0|0|0
+K|140861|R|702020|88|P|4|0|0|04:00|0|0|0
+K|140861|R|862220|26|P|4|0|0|14:00|0|0|0
+K|140861|R|702024|16|P|4|0|0|02:00|0|0|0
+G|140861|R|862224|97|3|0|0|0|0|0|0|0|00:00|00:00|0|0
+G|140861|R|51713|3|4|1|1|0|0|40|6|0|72:00|00:00|0|0
+G|140861|R|702032|20|3|0|2|0|0|49|10|0|72:00|00:00|0|0
+C|140861|Bryce Goulah|Assistant Coach
+C|140861|Chris Goeters|Team Manager
+C|140861|Derrick Deraleau AC 496624-2 MD 18|Assistant Coach
+C|140861|Garrett Whitcomb AC 218277-4 MD 18|Assistant Coach
+C|140861|Grady Pace AC 461038-4 MD 18|Assistant Coach
+C|140861|Mike Huntting AC 462090-2 MD14|Assistant Coach
+C|140861|Mike Peirce|Team Manager
+C|140861|Sean Mcmahon|Team Manager
+C|140861|Tyler Fulton HC 218294-4 MD 18|Head Coach
+M|140861|428757|2021-09-11|08:45|R|140871|H|2|5||||2
+M|140861|428767|2021-09-11|13:00|R|140862|A|4|3||||2
+M|140861|428822|2021-09-12|12:45|R|140863|H|3|5||||2
+M|140861|428844|2021-09-12|18:15|R|140860|A|2|3||||1
+T|140889|3601|Plano Senior-JVS|JV Silver
+W|140889|R|12|11|3|0|0|0|3|0|0|0|16|44:00
+K|140889|R|525435|71|P|1|0|0|00:00|0|0|0
+K|140889|R|198542|47|P|2|0|0|00:00|0|0|0
+K|140889|R|753148|25|P|2|0|0|14:00|0|0|0
+K|140889|R|753983|80|P|3|0|0|00:00|0|0|0
+K|140889|R|753989|14|P|3|0|0|02:00|0|0|0
+K|140889|R|702030|61|P|3|0|0|00:00|0|0|0
+K|140889|R|767516|8|P|3|0|0|14:00|0|0|0
+K|140889|R|702022|44|P|3|0|0|06:00|0|0|0
+K|140889|R|753522|18|P|3|0|0|04:00|0|0|0
+K|140889|R|753913|51|P|3|0|0|00:00|0|0|0
+K|140889|R|346505|19|P|3|0|0|00:00|0|0|0
+K|140889|R|666776|6|P|3|0|0|02:00|0|0|0
+K|140889|R|702023|7|P|3|0|0|00:00|0|0|0
+K|140889|R|702028|91|P|3|0|0|02:00|0|0|0
+G|140889|R|530005|10|2|0|0|0|0|0|0|0|00:00|00:00|0|0
+G|140889|R|693697|1|3|0|1|0|0|28|5|0|36:00|00:00|0|0
+G|140889|R|753518|31|3|0|0|0|0|70|11|0|72:00|00:00|0|0
+R|140889|88|702020|P
+R|140889|97|862224|P
+R|140889|26|862220|P
+C|140889|Alex Perdomo|Team Manager
+C|140889|Chris Perry|Team Manager
+C|140889|Derrick Deraleau HC 496624-2 MD 18|Head Coach
+C|140889|Garrett Whitcomb AC 218277-4 MD 18|Assistant Coach
+C|140889|Grady Pace AC 461038-4 MD 18|Assistant Coach
+C|140889|Mike Huntting AC 462090-2 MD14|Assistant Coach
+C|140889|Tyler Fulton AC 218294-4 MD 18|Assistant Coach
+M|140889|428792|2021-09-11|18:15|R|140896|H|0|6||||4
+M|140889|428819|2021-09-12|12:00|R|140894|A|0|5||||5
+M|140889|428836|2021-09-12|15:45|R|140890|A|0|5||||1
+T|143569|3656|Plano Senior-VS|Varsity Silver North
+W|143569|R|7|7|17|1|1|0|15|0|5|29|96|120:00
+K|143569|R|2352545|37|P|14|10|4|02:00|2|1|0
+K|143569|R|177586|32|P|15|2|5|00:00|1|0|0
+K|143569|R|702018|21|P|16|4|2|02:00|0|0|0
+K|143569|R|862232|12|P|9|4|1|00:00|1|0|1
+K|143569|R|2299765|13|P|15|2|2|08:00|1|0|0
+K|143569|R|772271|66|P|16|2|2|06:00|0|0|0
+K|143569|R|702025|17|P|17|1|2|10:00|0|0|1
+K|143569|R|862224|97|G|10|1|1|04:00|0|0|0
+K|143569|R|702019|94|P|15|1|0|06:00|0|0|0
+K|143569|R|862220|26|P|15|1|0|40:00|1|0|0
+K|143569|R|702020|88|P|13|0|1|02:00|0|0|0
+K|143569|R|433952|34|P|16|0|1|02:00|0|0|0
+K|143569|R|862217|28|P|16|0|1|00:00|0|0|0
+K|143569|R|702032|20|G|4|0|0|08:00|0|0|0
+K|143569|R|702027|9|P|14|0|0|00:00|0|0|0
+K|143569|R|772272|77|P|15|0|0|00:00|0|0|0
+K|143569|R|702024|16|P|16|0|0|02:00|0|0|0
+K|143569|R|523342|89|P|17|0|0|08:00|0|0|0
+G|143569|R|862224|97|5|0|0|0|0|0|0|0|00:00|02:00|0|0
+G|143569|R|51713|3|17|2|11|0|0|544|74|0|624:37|02:00|0|1
+G|143569|R|702032|20|12|0|4|0|0|121|21|0|140:12|16:00|1|0
+C|143569|Bryce Goulah|Assistant Coach
+C|143569|Chris Goeters|Team Manager
+C|143569|Derrick Deraleau AC 496624-2 MD 18|Assistant Coach
+C|143569|Grady Pace AC 461038-4 MD 18|Assistant Coach
+C|143569|Mike Huntting AC 462090-2 MD14|Assistant Coach
+C|143569|Mike Peirce|Team Manager
+C|143569|Sean Mcmahon|Team Manager
+C|143569|Tyler Fulton HC 218294-4 MD 18|Head Coach
+M|143569|435284|2021-09-23|20:45|R|143559|H|2|7||||2
+M|143569|435299|2021-09-30|20:30|R|143568|H|4|13||||2
+M|143569|435315|2021-10-07|20:00|R|143563|H|2|4||||2
+M|143569|435325|2021-10-14|19:15|R|143572|A|3|4||||5
+M|143569|435341|2021-10-21|19:30|R|143571|A|0|6||||1
+M|143569|435360|2021-10-28|20:00|R|143570|H|5|2||||2
+M|143569|447387|2021-11-04|21:00|R|143565|A|1|3||||5
+M|143569|447392|2021-11-11|20:00|R|143567|H|0|6||||2
+M|143569|447400|2021-11-18|19:00|R|143573|A|0|8||||0
+M|143569|447412|2021-12-02|20:00|R|143560|H|2|3||||2
+M|143569|447422|2021-12-09|19:15|R|143561|A|4|7||||5
+M|143569|447436|2021-12-16|19:30|R|143559|A|0|4||||1
+M|143569|447443|2022-01-06|20:00|R|143568|A|0|9||||2
+M|143569|447454|2022-01-20|20:30|R|143571|H|0|4||||2
+M|143569|447460|2022-01-27|19:00|R|143566|A|0|7||||8
+M|143569|447473|2022-02-03|20:00|R|143572|H|0|0|Cancelled|||2
+M|143569|447484|2022-02-10|20:00|R|143570|A|2|6||||2
+M|143569|447495|2022-02-17|20:30|R|143565|H|4|3||1||2
+T|143594|3656|Plano Senior-JVB|JV Bronze
+W|143594|R|17|2|18|14|1|0|2|1|45|90|34|327:00
+K|143594|R|753148|25|P|13|36|6|04:00|2|2|6
+K|143594|R|702022|44|P|11|16|5|94:00|2|2|1
+K|143594|R|753522|18|P|14|3|18|44:00|0|2|1
+K|143594|R|767516|8|P|16|8|7|12:00|2|0|2
+K|143594|R|198542|47|P|14|7|6|16:00|0|1|2
+K|143594|R|346505|19|P|17|5|6|00:00|0|0|1
+K|143594|R|702030|61|P|17|7|3|34:00|2|0|2
+K|143594|R|753913|51|P|17|2|6|02:00|1|0|0
+K|143594|R|702028|91|P|15|0|7|71:00|0|0|0
+K|143594|R|753989|14|P|18|1|3|32:00|0|1|0
+K|143594|R|666776|6|P|17|2|1|02:00|0|0|0
+K|143594|R|753983|80|P|18|1|2|04:00|1|0|0
+K|143594|R|702023|7|P|8|1|1|06:00|0|0|0
+K|143594|R|525435|71|P|16|1|0|02:00|0|0|0
+K|143594|R|693697|1|G|2|0|0|00:00|0|0|0
+G|143594|R|753518|31|17|6|1|0|0|130|11|1|294:00|00:00|0|0
+G|143594|R|530005|10|6|2|0|0|0|32|5|0|84:00|00:00|0|0
+G|143594|R|693697|1|16|6|1|0|1|152|18|3|341:28|00:00|0|0
+C|143594|Alex Perdomo|Team Manager
+C|143594|Chris Perry|Team Manager
+C|143594|Derrick Deraleau HC 496624-2 MD 18|Head Coach
+C|143594|Grady Pace AC 461038-4 MD 18|Assistant Coach
+C|143594|Mike Huntting AC 462090-2 MD14|Assistant Coach
+C|143594|Tyler Fulton AC 218294-4 MD 18|Assistant Coach
+C|143594|Bryce Goulah|Assistant Coach
+M|143594|435373|2021-09-26|15:30|R|143601|A|6|1||||0
+M|143594|435389|2021-10-03|15:00|R|143604|H|6|3||||2
+M|143594|435401|2021-10-17|13:30|R|143612|A|2|4||||2
+M|143594|435417|2021-10-24|13:30|R|143607|H|4|3||1||2
+M|143594|435438|2021-10-31|17:00|R|143611|A|6|1||||5
+M|143594|450992|2021-11-07|16:15|R|143612|H|6|4||||3
+M|143594|450997|2021-11-28|13:30|R|143600|H|2|3||1||2
+M|143594|451008|2021-12-05|15:00|R|143609|A|6|2||||8
+M|143594|451014|2021-12-19|11:30|R|143613|A|6|0||||5
+M|143594|451023|2022-01-02|13:30|R|143614|H|8|0||||2
+M|143594|451034|2022-01-09|15:00|R|143597|H|7|1||||2
+M|143594|451040|2022-01-23|13:30|R|143608|H|4|0||||2
+M|143594|451052|2022-02-06|15:15|R|143605|A|3|0||||3
+M|143594|451058|2022-02-13|14:45|R|143603|A|8|0||||3
+M|143594|451068|2022-02-27|14:45|R|143602|A|3|1||||3
+M|143594|451077|2022-03-06|15:00|R|143610|H|3|6||||2
+M|143594|451090|2022-03-20|18:15|R|143604|A|7|3||||4
+M|143594|451091|2022-03-27|13:30|R|143607|H|3|2||||2
+T|174793|4043|Plano Senior-JVB|JV Bronze
+K|174793|P|767516|8|P|3|3|5|00:00|1|0|0
+K|174793|P|753148|25|P|3|5|2|00:00|1|0|2
+K|174793|P|702028|91|P|3|2|2|06:00|1|0|0
+K|174793|P|198542|47|P|3|2|0|02:00|0|0|0
+K|174793|P|753913|51|P|3|1|1|00:00|0|0|0
+K|174793|P|753983|80|P|3|0|2|00:00|0|0|0
+K|174793|P|346505|19|P|3|0|1|02:00|0|0|0
+K|174793|P|702022|44|P|1|0|0|04:00|0|0|0
+K|174793|P|753989|14|P|3|0|0|04:00|0|0|0
+K|174793|P|702030|61|P|3|0|0|00:00|0|0|0
+K|174793|P|525435|71|P|3|0|0|02:00|0|0|0
+K|174793|P|753522|18|P|3|0|0|02:00|0|0|0
+K|174793|P|666776|6|P|3|0|0|00:00|0|0|0
+G|174793|P|693697|1|3|0|0|0|0|0|0|0|00:00|00:00|0|0
+G|174793|P|753518|31|3|2|1|0|0|70|8|0|125:08|00:00|0|0
+R|174793|10|530005|G
+R|174793|7|702023|P
+C|174793|Alex Perdomo|Team Manager
+C|174793|Chris Perry|Team Manager
+C|174793|Derrick Deraleau HC 496624-2 MD 18|Head Coach
+C|174793|Grady Pace AC 461038-4 MD 18|Assistant Coach
+C|174793|Mike Huntting AC 462090-2 MD14|Assistant Coach
+C|174793|Tyler Fulton AC 218294-4 MD 18|Assistant Coach
+C|174793|Bryce Goulah|Assistant Coach
+M|174793|490476|2022-03-31|20:45|P|174788|H|4|1||||5
+M|174793|490483|2022-04-03|18:00|P|174789|H|4|1||||3
+M|174793|490485|2022-04-07|19:30|P|174790|A|5|6||||3
+T|181533|4312|Plano Senior-JVC|JV Central
+W|181533|R|8|5|10|4|0|0|6|0|12|42|45|70:00
+W|181533|P|8|5|0|0|0|0|0|0|0|0|0|00:00
+K|181533|R|361792|10|P|8|8|3|02:00|0|1|0
+K|181533|R|1056650|34|P|5|6|2|02:00|0|0|1
+K|181533|R|1056371|24|P|9|5|3|02:00|1|0|0
+K|181533|R|1125652|29|P|10|5|2|12:00|0|0|0
+K|181533|R|1121724|14|P|9|6|0|02:00|0|1|1
+K|181533|R|979361|22|P|9|3|2|14:00|0|0|1
+K|181533|R|1097037|20|P|10|2|3|06:00|0|0|0
+K|181533|R|979368|46|P|9|2|2|02:00|0|0|0
+K|181533|R|984591|26|P|6|1|3|04:00|0|0|1
+K|181533|R|1142263|82|P|9|1|2|12:00|0|0|0
+K|181533|R|979365|47|P|4|1|1|02:00|0|0|0
+K|181533|R|1097057|31|P|9|1|1|00:00|1|0|0
+K|181533|R|1097042|42|P|7|0|2|02:00|0|0|0
+K|181533|R|448218|28|P|9|1|0|02:00|0|0|0
+K|181533|R|1142264|11|P|8|0|1|00:00|0|0|0
+K|181533|R|979364|44|P|1|0|0|02:00|0|0|0
+K|181533|R|979372|91|P|1|0|0|02:00|0|0|0
+K|181533|R|1097377|12|P|8|0|0|00:00|0|0|0
+K|181533|R|524397|33|P|9|0|0|02:00|0|0|0
+G|181533|R|1097040|4|5|1|2|0|0|48|9|0|90:14|00:00|0|0
+G|181533|R|1054868|5|8|3|0|0|0|68|11|0|108:56|00:00|0|1
+G|181533|R|979356|2|8|0|3|0|0|85|17|0|112:04|00:00|0|0
+G|181533|R|523750|1|3|0|1|0|0|14|8|0|47:31|00:00|0|0
+R|181533|3|1056657|G
+C|181533|Derrick Deraleau HC 496624-3 MD 18|Head Coach
+C|181533|Bryce Goulah AC 518022-2 MD 18|Assistant Coach
+C|181533|Mike Huntting AC 462090-2 MD14|Assistant Coach
+C|181533|Grady Pace AC 461038-4 MD 18|Assistant Coach
+M|181533|527551|2022-05-01|12:30|R|181529|H|0|3||||2
+M|181533|529516|2022-05-08|12:45|R|181530|A|0|8||||3
+M|181533|529546|2022-05-15|14:00|R|181532|H|1|2||||2
+M|181533|529564|2022-05-22|12:45|R|181528|A|8|5||||3
+M|181533|529587|2022-06-05|12:30|R|181535|H|7|2||||2
+M|181533|529614|2022-06-12|13:30|R|181534|A|3|13||||2
+M|181533|529634|2022-06-19|12:30|R|181531|A|9|1||||2
+M|181533|529659|2022-06-26|13:00|R|181529|A|1|6||||5
+M|181533|529682|2022-07-10|12:30|R|181528|H|11|0||||2
+M|181533|529710|2022-07-17|13:30|R|181531|H|2|5||||2
+T|181558|4312|Plano Senior-VC|Varsity Central
+W|181558|R|6|3|10|6|0|0|4|0|18|59|31|153:00
+W|181558|P|6|6|1|0|0|0|1|0|0|1|5|10:00
+K|181558|R|2352545|23|P|10|14|13|04:00|3|1|3
+K|181558|R|995284|81|P|8|8|4|04:00|1|0|0
+K|181558|R|552192|21|P|9|8|2|00:00|0|1|1
+K|181558|R|702032|50|P|10|8|1|22:00|0|1|1
+K|181558|R|979364|44|P|9|5|3|16:00|1|1|1
+K|181558|R|1056206|27|P|8|3|3|04:00|0|0|0
+K|181558|R|1056912|41|P|9|1|5|04:00|0|0|0
+K|181558|R|1056208|48|P|9|4|1|27:00|2|0|0
+K|181558|R|862236|51|P|9|3|2|10:00|0|0|0
+K|181558|R|1054879|47|P|10|2|3|00:00|0|0|0
+K|181558|R|949322|43|P|10|1|2|04:00|0|0|0
+K|181558|R|979368|46|P|4|0|3|02:00|0|0|0
+K|181558|R|1054943|40|P|9|0|2|18:00|0|0|0
+K|181558|R|333666|83|P|6|1|0|26:00|0|0|0
+K|181558|R|702018|25|P|9|1|0|00:00|0|0|0
+K|181558|R|433952|80|P|9|0|1|00:00|0|0|0
+K|181558|R|979372|91|P|9|0|1|10:00|0|0|0
+K|181558|R|1097042|42|P|1|0|0|00:00|0|0|0
+K|181558|R|984591|26|P|1|0|0|00:00|0|0|0
+K|181558|R|979371|49|P|1|0|0|00:00|0|0|0
+K|181558|R|979365|45|P|2|0|0|00:00|0|0|0
+K|181558|R|1056481|28|P|2|0|0|00:00|0|0|0
+K|181558|R|1056650|34|P|3|0|0|00:00|0|0|0
+K|181558|R|702024|32|P|7|0|0|00:00|0|0|0
+G|181558|R|979356|2|3|0|0|0|0|0|0|0|00:00|00:00|0|0
+G|181558|R|1054947|1|10|3|2|0|0|103|9|2|193:01|02:00|0|0
+G|181558|R|1056657|3|9|3|2|0|0|124|21|0|193:53|00:00|0|0
+K|181558|P|1056912|41|P|1|1|0|00:00|0|0|0
+K|181558|P|979364|44|P|1|0|1|02:00|0|0|0
+K|181558|P|1054879|47|P|1|0|1|00:00|0|0|0
+K|181558|P|552192|21|P|1|0|0|00:00|0|0|0
+K|181558|P|1054943|40|P|1|0|0|00:00|0|0|0
+K|181558|P|433952|80|P|1|0|0|00:00|0|0|0
+K|181558|P|949322|43|P|1|0|0|00:00|0|0|0
+K|181558|P|702018|25|P|1|0|0|00:00|0|0|0
+K|181558|P|1056206|27|P|1|0|0|00:00|0|0|0
+K|181558|P|1056208|48|P|1|0|0|06:00|0|0|0
+K|181558|P|862236|51|P|1|0|0|00:00|0|0|0
+K|181558|P|702024|32|P|1|0|0|00:00|0|0|0
+K|181558|P|333666|83|P|1|0|0|00:00|0|0|0
+K|181558|P|702032|50|P|1|0|0|00:00|0|0|0
+K|181558|P|979372|91|P|1|0|0|02:00|0|0|0
+G|181558|P|1056657|3|1|0|0|0|0|0|0|0|00:00|00:00|0|0
+G|181558|P|1054947|1|1|0|0|0|0|17|5|0|39:00|00:00|0|0
+C|181558|Derrick Deraleau HC 496624-3 MD 18|Head Coach
+C|181558|Bryce Goulah AC 518022-2 MD 18|Assistant Coach
+C|181558|Mike Huntting AC 462090-2 MD14|Assistant Coach
+C|181558|Grady Pace AC 461038-4 MD 18|Assistant Coach
+M|181558|527557|2022-05-01|14:00|R|181556|A|1|2||||3
+M|181558|529521|2022-05-08|14:00|R|181557|H|1|5||||2
+M|181558|529548|2022-05-15|14:15|R|181555|A|3|5||||5
+M|181558|529576|2022-05-22|15:45|R|181559|A|9|6||||5
+M|181558|529600|2022-06-05|15:15|R|181560|H|13|0||||2
+M|181558|529626|2022-06-12|17:00|R|181556|H|3|6||||5
+M|181558|529646|2022-06-19|15:00|R|181557|A|6|2||||2
+M|181558|529660|2022-06-26|13:30|R|181555|H|6|4||||5
+M|181558|529698|2022-07-10|16:30|R|181559|H|3|0||||2
+M|181558|529718|2022-07-17|15:45|R|181560|A|14|1||||5
+M|181558|529735|2022-07-24|15:00|P|181555|A|1|5||||2
+T|208500|4705|Plano Senior-VS|Varsity Silver
+W|208500|R|10|10|3|0|0|0|3|0|0|1|12|16:00
+K|208500|R|1054879|12|P|3|1|0|00:00|0|0|0
+K|208500|R|1056912|17|P|3|0|1|02:00|0|0|0
+K|208500|R|1258326|42|P|1|0|0|00:00|0|0|0
+K|208500|R|979364|44|P|1|0|0|00:00|0|0|0
+K|208500|R|1255924|47|P|1|0|0|00:00|0|0|0
+K|208500|R|984591|18|P|1|0|0|00:00|0|0|0
+K|208500|R|979368|19|P|1|0|0|00:00|0|0|0
+K|208500|R|1056650|25|P|1|0|0|00:00|0|0|0
+K|208500|R|979372|91|P|1|0|0|00:00|0|0|0
+K|208500|R|1269922|9|P|2|0|0|00:00|0|0|0
+K|208500|R|2352545|37|P|2|0|0|00:00|0|0|0
+K|208500|R|333666|13|P|2|0|0|04:00|0|0|0
+K|208500|R|1269921|36|P|3|0|0|02:00|0|0|0
+K|208500|R|1054943|94|P|3|0|0|02:00|0|0|0
+K|208500|R|433952|34|P|3|0|0|00:00|0|0|0
+K|208500|R|949322|88|P|3|0|0|02:00|0|0|0
+K|208500|R|702018|21|P|3|0|0|02:00|0|0|0
+K|208500|R|1056206|97|P|3|0|0|02:00|0|0|0
+K|208500|R|1056208|26|P|3|0|0|00:00|0|0|0
+K|208500|R|702024|16|P|3|0|0|00:00|0|0|0
+K|208500|R|702032|55|P|3|0|0|00:00|0|0|0
+K|208500|R|979371|7|P|3|0|0|00:00|0|0|0
+K|208500|R|1056213|28|P|3|0|0|00:00|0|0|0
+G|208500|R|1054947|31|3|0|1|0|0|40|3|0|49:25|00:00|0|0
+G|208500|R|1056657|3|3|0|1|0|0|48|9|0|49:35|00:00|0|0
+C|208500|Ken Atkinson HC 314154-4 MD19|Head Coach
+C|208500|Derrick Deraleau AC 496624-4 MD19|Assistant Coach
+C|208500|Bryce Goulah AC 518022-1 MD19|Assistant Coach
+C|208500|Mike Huntting AC 462090-3 MD19|Assistant Coach
+C|208500|Grady Pace AC 461038-4 MD19|Assistant Coach
+C|208500|Chris Goeters|Team Manager
+C|208500|Michael Pierce|Team Manager
+M|208500|574924|2022-09-10|15:45|R|208496|H|0|2||||5
+M|208500|574952|2022-09-11|08:00|R|208497|A|1|6||||5
+M|208500|574987|2022-09-11|15:15|R|208498|H|0|4||||2
+T|208526|4705|Plano Senior-JVE|JV East
+W|208526|R|8|2|3|2|0|0|0|0|5|7|5|30:00
+K|208526|R|1056650|25|P|2|3|0|04:00|0|0|1
+K|208526|R|979364|44|P|3|2|0|04:00|0|0|0
+K|208526|R|1125652|8|P|3|1|0|02:00|0|0|0
+K|208526|R|361792|6|P|3|1|0|02:00|0|0|1
+K|208526|R|979372|91|P|2|0|0|06:00|0|0|0
+K|208526|R|1257251|80|P|3|0|0|00:00|0|0|0
+K|208526|R|1142263|14|P|3|0|0|02:00|0|0|0
+K|208526|R|1257268|62|P|3|0|0|00:00|0|0|0
+K|208526|R|979361|61|P|3|0|0|00:00|0|0|0
+K|208526|R|1258326|42|P|3|0|0|02:00|0|0|0
+K|208526|R|1097075|15|P|3|0|0|02:00|0|0|0
+K|208526|R|1255924|47|P|3|0|0|00:00|0|0|0
+K|208526|R|524397|24|P|3|0|0|00:00|0|0|0
+K|208526|R|984591|18|P|3|0|0|00:00|0|0|0
+K|208526|R|979368|19|P|3|0|0|00:00|0|0|0
+K|208526|R|1097057|22|P|3|0|0|00:00|0|0|0
+G|208526|R|1257923|10|2|1|0|0|0|17|1|0|33:00|00:00|0|0
+G|208526|R|1257919|35|3|0|0|0|0|11|2|0|33:00|00:00|0|0
+G|208526|R|984590|32|3|0|0|0|0|16|2|0|33:00|00:00|0|0
+C|208526|Bryce Goulah HC 518022-1 MD19|Head Coach
+C|208526|Derrick Deraleau AC 496624-4 MD19|Assistant Coach
+C|208526|Mike Huntting AC 462090-3 MD19|Assistant Coach
+C|208526|Grady Pace AC 461038-4 MD19|Assistant Coach
+C|208526|Fernando Chen|Team Manager
+C|208526|Michael Peterson|Team Manager
+M|208526|574906|2022-09-10|09:30|R|208522|A|2|2||||5
+M|208526|574930|2022-09-10|16:30|R|208523|H|3|2||||1
+M|208526|574972|2022-09-11|11:45|R|208524|H|2|1||||2
+T|213301|4758|Plano Senior-VS|Varsity Silver
+W|213301|R|10|10|17|2|2|1|12|0|12|41|97|348:00
+K|213301|R|2352545|37|P|13|10|7|00:00|2|2|0
+K|213301|R|1056912|17|P|16|7|7|06:00|2|1|0
+K|213301|R|1275512|81|P|8|9|4|02:00|3|1|1
+K|213301|R|1054879|12|P|12|6|7|27:00|2|0|1
+K|213301|R|702032|55|P|12|2|7|77:00|0|0|0
+K|213301|R|333666|13|P|15|4|3|88:00|0|0|2
+K|213301|R|1056206|97|P|14|2|3|04:00|2|0|1
+K|213301|R|1269921|36|P|16|0|4|06:00|0|0|0
+K|213301|R|949322|88|P|16|0|4|27:00|0|0|0
+K|213301|R|1056213|28|P|12|1|1|02:00|1|0|0
+K|213301|R|979371|7|P|17|1|0|02:00|0|0|0
+K|213301|R|702018|21|P|14|0|1|02:00|0|0|0
+K|213301|R|702024|16|P|17|0|1|04:00|0|0|0
+K|213301|R|1258326|42|P|2|0|0|00:00|0|0|0
+K|213301|R|1255924|47|P|3|0|0|00:00|0|0|0
+K|213301|R|984591|18|P|3|0|0|00:00|0|0|0
+K|213301|R|979368|19|P|4|0|0|00:00|0|0|0
+K|213301|R|1056650|25|P|5|0|0|00:00|0|0|0
+K|213301|R|979372|91|P|8|0|0|12:00|0|0|0
+K|213301|R|979364|44|P|10|0|0|06:00|0|0|0
+K|213301|R|1056208|26|P|12|0|0|43:00|0|0|0
+K|213301|R|1269922|9|P|15|0|0|04:00|0|0|0
+K|213301|R|1054943|94|P|16|0|0|12:00|0|0|0
+K|213301|R|433952|34|P|16|0|0|14:00|0|0|0
+G|213301|R|1056657|3|17|1|6|0|0|326|53|0|408:55|00:00|0|0
+G|213301|R|1054947|31|17|4|3|0|0|329|44|0|367:47|02:00|0|0
+C|213301|Ken Atkinson HC 314154-4 MD19|Head Coach
+C|213301|Derrick Deraleau AC 496624-4 MD19|Assistant Coach
+C|213301|Bryce Goulah AC 518022-1 MD19|Assistant Coach
+C|213301|Mike Huntting AC 462090-3 MD19|Assistant Coach
+C|213301|Grady Pace AC 461038-4 MD19|Assistant Coach
+C|213301|Chris Goeters|Team Manager
+C|213301|Michael Pierce|Team Manager
+M|213301|584498|2022-09-22|19:00|R|213300|A|0|6||||0
+M|213301|584534|2022-09-29|21:00|R|213295|A|3|6||||1
+M|213301|584561|2022-10-06|19:45|R|213302|H|5|4||1||2
+M|213301|584574|2022-10-13|21:00|R|213303|A|1|3||||1
+M|213301|584605|2022-10-20|20:15|R|213304|H|1|10||||2
+M|213301|584638|2022-10-27|21:00|R|213296|A|0|7||||3
+M|213301|584670|2022-11-03|20:15|R|213297|H|3|2||||2
+M|213301|584703|2022-11-10|21:00|R|213298|A|1|6||||2
+M|213301|584733|2022-11-17|20:15|R|213299|H|5|4||1|1|2
+M|213301|584768|2022-12-01|21:00|R|213300|H|1|3||||2
+M|213301|584796|2022-12-08|20:15|R|213295|H|2|1||||2
+M|213301|584830|2022-12-15|20:15|R|213302|A|4|7||||2
+M|213301|584863|2023-01-05|19:45|R|213303|H|2|11||||2
+M|213301|584896|2023-01-19|20:45|R|213304|A|3|7||||5
+M|213301|584929|2023-01-26|20:30|R|213296|H|6|5||1||2
+M|213301|584934|2023-02-02|19:15|R|213297|A|0|0|Cancelled|||3
+M|213301|584970|2023-02-09|19:45|R|213298|H|3|8||||2
+M|213301|584998|2023-02-16|18:45|R|213299|A|2|7||||8
+T|213760|4758|Plano Senior-JVN|JV North
+W|213760|R|8|6|18|4|0|0|9|5|17|55|88|261:00
+K|213760|R|1056650|25|P|10|15|4|04:00|1|2|2
+K|213760|R|1255924|47|P|18|8|11|14:00|0|0|0
+K|213760|R|361792|6|P|18|9|6|10:00|1|0|0
+K|213760|R|1125652|8|P|17|6|6|22:00|0|1|1
+K|213760|R|979372|91|P|18|5|6|94:00|4|0|0
+K|213760|R|979361|61|P|17|6|0|32:00|0|0|1
+K|213760|R|1257251|80|P|17|1|3|12:00|0|0|0
+K|213760|R|979368|19|P|17|0|3|00:00|0|0|0
+K|213760|R|984591|18|P|9|1|1|41:00|0|0|0
+K|213760|R|524397|24|P|18|1|1|04:00|0|0|0
+K|213760|R|979364|44|P|4|1|0|16:00|1|0|0
+K|213760|R|1257268|62|P|14|1|0|00:00|0|0|0
+K|213760|R|1258326|42|P|15|1|0|04:00|0|0|0
+K|213760|R|1142263|14|P|14|0|0|02:00|0|0|0
+K|213760|R|1097075|15|P|16|0|0|00:00|0|0|0
+K|213760|R|1097057|22|P|18|0|0|00:00|0|0|0
+G|213760|R|984590|32|14|1|0|0|2|240|33|0|356:24|02:00|0|0
+G|213760|R|1257923|10|14|1|0|0|0|245|38|0|323:24|00:00|0|0
+G|213760|R|1257919|35|9|0|0|0|1|75|14|0|94:10|00:00|0|0
+C|213760|Bryce Goulah HC 518022-1 MD19|Head Coach
+C|213760|Derrick Deraleau AC 496624-4 MD19|Assistant Coach
+C|213760|Mike Huntting AC 462090-3 MD19|Assistant Coach
+C|213760|Grady Pace AC 461038-4 MD19|Assistant Coach
+C|213760|Fernando Chen|Team Manager
+C|213760|Michael Peterson|Team Manager
+M|213760|584508|2022-09-25|13:30|R|213761|H|5|7||||2
+M|213760|584554|2022-10-02|18:15|R|213756|A|5|2||||4
+M|213760|584591|2022-10-16|16:30|R|213757|A|2|3||||1
+M|213760|584612|2022-10-23|13:30|R|213784|H|2|4||||2
+M|213760|584642|2022-10-30|13:30|R|213766|H|3|6||||2
+M|213760|584682|2022-11-06|16:00|R|213762|A|2|5||||1
+M|213760|584725|2022-11-13|19:15|R|213758|A|3|4||1|1|4
+M|213760|584751|2022-11-20|16:00|R|213757|H|1|5||||2
+M|213760|584787|2022-12-04|18:00|R|213764|A|0|5||||0
+M|213760|584822|2022-12-11|19:00|R|213782|A|4|2||||1
+M|213760|584837|2022-12-18|13:30|R|213761|A|4|5||1||2
+M|213760|584874|2023-01-08|15:00|R|213756|H|5|3||||2
+M|213760|584903|2023-01-22|13:30|R|213759|H|3|4||1|1|2
+M|213760|584948|2023-02-05|15:00|R|213784|A|4|5||1||2
+M|213760|584981|2023-02-12|11:45|R|213762|H|2|9||||2
+M|213760|585014|2023-02-26|15:00|R|213758|H|2|3||1||2
+M|213760|585043|2023-03-05|16:30|R|213769|A|0|10||||0
+M|213760|585058|2023-03-19|13:30|R|213782|H|8|6||||2
+T|270553|5487|Plano Senior-VN|Varsity North
+W|270553|R|10|7|10|3|0|0|7|0|9|25|39|89:00
+W|270553|P|10|8|0|0|0|0|0|0|0|0|0|00:00
+K|270553|R|979372|41|P|8|3|4|37:00|1|0|0
+K|270553|R|1600785|48|P|10|3|4|16:00|1|0|1
+K|270553|R|1635056|26|P|9|4|2|02:00|0|0|0
+K|270553|R|1688431|34|P|10|3|3|02:00|0|0|0
+K|270553|R|1274283|40|P|9|1|4|00:00|0|0|0
+K|270553|R|709651|50|P|7|3|1|12:00|0|0|0
+K|270553|R|433952|80|P|10|3|1|00:00|0|0|1
+K|270553|R|1423143|46|P|9|2|2|02:00|1|0|0
+K|270553|R|1635055|29|P|10|2|1|02:00|0|0|1
+K|270553|R|1431029|25|P|8|0|3|00:00|0|0|0
+K|270553|R|949322|43|P|10|0|3|02:00|0|0|0
+K|270553|R|979371|49|P|5|1|0|00:00|0|0|0
+K|270553|R|1467386|45|P|6|0|1|02:00|0|0|0
+K|270553|R|1600756|42|P|2|0|0|00:00|0|0|0
+K|270553|R|709587|47|P|2|0|0|00:00|0|0|0
+K|270553|R|979364|44|P|9|0|0|06:00|0|0|0
+G|270553|R|1634887|5|2|0|0|0|0|0|0|0|00:00|00:00|0|0
+G|270553|R|1634890|3|9|0|0|0|0|122|18|0|208:00|00:00|0|0
+G|270553|R|1600789|1|10|0|1|0|0|137|21|0|182:00|02:00|0|0
+R|270553|82|1634883|P
+R|270553|4|1600747|G
+R|270553|51|1423135|P
+C|270553|Bryce Goulah - AC|Assistant Coach
+C|270553|Ken Atkinson - HC|Head Coach
+C|270553|Derrick Deraleau - AC|Assistant Coach
+M|270553|676581|2023-04-30|17:15|R|270545|A|4|1||||1
+M|270553|676586|2023-05-07|17:15|R|270557|H|1|5||||1
+M|270553|676592|2023-05-14|18:45|R|270520|A|0|6||||1
+M|270553|676643|2023-05-21|15:00|R|270534|H|2|4||||2
+M|270553|676645|2023-06-04|13:30|R|270550|A|2|0||||2
+M|270553|676484|2023-06-11|17:00|R|270535|H|3|4||||4
+M|270553|676612|2023-06-18|17:30|R|270544|A|0|5||||1
+M|270553|676653|2023-06-25|17:15|R|270555|H|1|4||||2
+M|270553|676619|2023-07-09|17:00|R|270521|A|1|6||||1
+M|270553|676505|2023-07-16|20:00|R|270545|H|11|4||||4
+T|270554|5487|Plano Senior-JVN|JV North
+W|270554|R|14|9|10|3|0|1|5|1|12|24|40|67:00
+W|270554|P|14|11|0|0|0|0|0|0|0|0|0|00:00
+K|270554|R|1467481|14|P|10|8|2|14:00|1|2|0
+K|270554|R|1600767|13|P|9|5|0|00:00|0|0|1
+K|270554|R|709587|47|P|8|4|0|02:00|0|0|0
+K|270554|R|1466433|21|P|9|2|1|02:00|0|0|2
+K|270554|R|1634889|33|P|9|1|2|04:00|0|0|0
+K|270554|R|1600772|12|P|10|1|2|04:00|1|0|0
+K|270554|R|1635056|26|P|5|0|3|02:00|0|0|0
+K|270554|R|979372|41|P|2|2|0|00:00|0|0|0
+K|270554|R|1423135|51|P|7|1|1|35:00|1|0|0
+K|270554|R|1635055|29|P|5|1|0|00:00|0|0|1
+K|270554|R|1431029|25|P|1|0|1|00:00|0|0|0
+K|270554|R|1600756|42|P|10|0|1|02:00|0|0|0
+K|270554|R|1518397|32|P|1|0|0|00:00|0|0|0
+K|270554|R|1634883|82|P|7|0|0|02:00|0|0|0
+K|270554|R|1688432|83|P|9|0|0|00:00|0|0|0
+K|270554|R|1600726|11|P|10|0|0|00:00|0|0|0
+K|270554|R|1467102|10|P|10|0|0|00:00|0|0|0
+G|270554|R|1600789|1|2|0|0|0|0|0|0|0|00:00|00:00|0|0
+G|270554|R|1634887|5|8|0|0|0|0|106|10|0|144:00|00:00|0|0
+G|270554|R|1600747|4|9|1|0|0|0|152|27|0|204:00|00:00|0|0
+G|270554|R|1634890|3|1|0|0|0|0|10|3|0|12:00|00:00|0|0
+R|270554|44|979364|P
+R|270554|45|1467386|P
+C|270554|Bryce Goulah - HC|Head Coach
+C|270554|Ken Atkinson - AC|Assistant Coach
+C|270554|Derrick Deraleau - AC|Assistant Coach
+M|270554|676465|2023-04-30|15:30|R|270538|A|3|4||||4
+M|270554|676470|2023-05-07|18:30|R|270539|A|3|2||1|1|4
+M|270554|676637|2023-05-14|13:30|R|270551|H|2|3||1|1|2
+M|270554|676476|2023-05-21|20:00|R|270537|A|3|8||||4
+M|270554|676644|2023-06-04|12:30|R|270546|H|1|3||||2
+M|270554|676482|2023-06-11|14:00|R|270536|A|1|7||||4
+M|270554|676650|2023-06-18|14:00|R|270522|H|5|3||||2
+M|270554|676652|2023-06-25|15:45|R|270527|H|2|1||||2
+M|270554|676495|2023-07-09|14:00|R|270559|A|2|8||||4
+M|270554|676500|2023-07-16|12:30|R|270556|H|3|2||||4
+T|311995|6086|Plano Senior-JVB|JV Bronze East
+W|311995|R|10|8|2|0|0|0|1|0|1|3|6|16:00
+K|311995|R|1857915|62|P|2|1|0|00:00|0|0|0
+K|311995|R|1423135|61|P|2|1|0|02:00|0|0|0
+K|311995|R|1842719|4|P|2|1|0|00:00|0|0|0
+K|311995|R|1842703|33|P|2|0|1|00:00|0|0|0
+K|311995|R|1600751|22|P|2|0|1|00:00|0|0|0
+K|311995|R|1467102|97|P|1|0|0|00:00|0|0|0
+K|311995|R|1842984|14|P|2|0|0|04:00|0|0|0
+K|311995|R|1842714|2|P|2|0|0|00:00|0|0|0
+K|311995|R|1871585|36|P|2|0|0|06:00|0|0|0
+K|311995|R|1518397|55|P|2|0|0|04:00|0|0|0
+K|311995|R|1634889|24|P|2|0|0|00:00|0|0|0
+K|311995|R|1842708|23|P|2|0|0|00:00|0|0|0
+G|311995|R|984590|32|2|0|0|1|0|21|2|0|33:00|00:00|0|0
+G|311995|R|1842988|35|2|0|1|0|0|25|4|0|33:00|00:00|0|0
+C|311995|Jason Sizemore|Head Coach
+C|311995|Derrick Deraleau|Assistant Coach
+C|311995|Ethan Chun|Assistant Coach
+C|311995|Bryce Goulah|Assistant Coach
+M|311995|730752|2023-09-09|15:30|R|311990|A|1|4||||3
+M|311995|730781|2023-09-10|12:30|R|311993|H|2|2||||2
+T|312019|6086|Plano Senior-VB|Varsity Bronze East
+W|312019|R|8|2|2|2|0|0|0|0|4|7|2|12:00
+K|312019|R|709651|11|P|2|1|2|02:00|0|0|0
+K|312019|R|1856726|25|P|2|2|0|00:00|0|0|2
+K|312019|R|1842992|8|P|2|1|1|02:00|1|0|0
+K|312019|R|1842993|6|P|2|1|1|00:00|1|0|0
+K|312019|R|1842998|26|P|2|1|0|06:00|0|0|0
+K|312019|R|979371|7|P|2|1|0|00:00|0|0|0
+K|312019|R|1688431|37|P|2|0|1|00:00|0|0|0
+K|312019|R|1423143|19|P|2|0|1|00:00|0|0|0
+K|312019|R|1467386|47|P|1|0|0|00:00|0|0|0
+K|312019|R|344781|91|P|1|0|0|00:00|0|0|0
+K|312019|R|433952|77|P|2|0|0|00:00|0|0|0
+K|312019|R|949322|88|P|2|0|0|00:00|0|0|0
+K|312019|R|1858403|44|P|2|0|0|00:00|0|0|0
+K|312019|R|1858587|97|P|2|0|0|02:00|0|0|0
+K|312019|R|1857826|28|P|2|0|0|00:00|0|0|0
+G|312019|R|1857610|3|2|1|0|0|0|9|1|0|33:00|00:00|0|1
+G|312019|R|1843000|31|2|0|0|0|0|13|1|0|33:00|00:00|0|0
+C|312019|Bryce Goulah|Head Coach
+C|312019|Derrick Deraleau|Assistant Coach
+C|312019|Ethan Chun|Assistant Coach
+C|312019|Jason Sizemore|Assistant Coach
+M|312019|730756|2023-09-09|16:00|R|312015|A|3|1||||1
+M|312019|730789|2023-09-10|13:45|R|312017|H|4|1||||2
+T|318281|6161|Plano Senior-VB|Varsity Bronze-Green
+W|318281|R|8|4|18|8|3|0|6|1|31|59|49|289:00
+K|318281|R|1856726|25|P|14|16|6|22:00|1|3|3
+K|318281|R|1842993|6|P|17|6|8|36:00|0|0|1
+K|318281|R|1842992|8|P|18|6|7|46:00|1|0|1
+K|318281|R|1842998|26|P|15|8|4|34:00|1|0|3
+K|318281|R|1688431|37|P|15|7|3|00:00|1|0|1
+K|318281|R|344781|91|P|17|2|7|53:00|1|0|0
+K|318281|R|1857826|28|P|14|1|6|00:00|0|1|0
+K|318281|R|709651|11|P|15|5|1|20:00|0|1|1
+K|318281|R|1423143|19|P|17|2|3|04:00|1|0|0
+K|318281|R|949322|88|P|16|0|4|02:00|0|0|0
+K|318281|R|1858587|97|P|9|2|1|02:00|0|0|1
+K|318281|R|979371|7|P|15|2|1|04:00|0|0|0
+K|318281|R|1858403|44|P|6|1|2|54:00|0|0|0
+K|318281|R|1467386|47|P|8|1|0|04:00|0|0|0
+K|318281|R|433952|77|P|17|0|1|04:00|0|0|0
+G|318281|R|1857610|3|11|5|2|0|0|136|13|0|314:51|00:00|0|0
+G|318281|R|1843000|31|17|6|4|0|1|311|35|0|501:01|02:00|0|1
+C|318281|Bryce Goulah|Head Coach
+C|318281|Derrick Deraleau|Assistant Coach
+C|318281|Ethan Chun|Assistant Coach
+C|318281|Jason Sizemore|Assistant Coach
+M|318281|743622|2023-09-24|16:15|R|318280|H|2|3||1||2
+M|318281|743658|2023-10-01|18:45|R|318290|A|3|5||||0
+M|318281|743685|2023-10-15|12:45|R|318291|A|5|4||1||8
+M|318281|743727|2023-10-22|16:30|R|318290|H|4|1||||2
+M|318281|743747|2023-10-29|12:30|R|318292|A|5|3||||3
+M|318281|743794|2023-11-05|16:30|R|318285|A|0|6||||0
+M|318281|743835|2023-11-12|20:00|R|318278|A|2|1||1||4
+M|318281|743864|2023-11-19|18:45|R|318279|A|4|1||||1
+M|318281|743882|2023-12-03|13:00|R|318291|H|1|4||||2
+M|318281|743929|2023-12-10|17:15|R|318285|A|1|4||||0
+M|318281|743948|2023-12-17|13:15|R|318292|H|2|3||||2
+M|318281|743983|2024-01-07|16:45|R|318279|H|7|1||||2
+M|318281|744024|2024-01-21|16:15|R|318278|H|8|1||||2
+M|318281|744105|2024-02-11|15:00|R|318285|H|3|2||1||2
+M|318281|744067|2024-02-21|19:00|R|318280|A|1|3||||4
+M|318281|744134|2024-02-25|13:30|R|318291|H|3|2||||2
+M|318281|744167|2024-03-03|16:30|R|318290|H|4|2||||2
+M|318281|744180|2024-03-17|12:30|R|318292|A|4|3||||3
+T|318316|6161|Plano Senior-JVB|JV Bronze-White
+W|318316|R|10|1|18|14|2|0|2|0|46|128|40|225:00
+K|318316|R|1871585|36|P|15|33|15|18:00|2|3|3
+K|318316|R|1634889|24|P|18|17|19|28:00|0|1|4
+K|318316|R|1600751|22|P|18|10|20|10:00|0|1|1
+K|318316|R|1423135|61|P|15|22|7|103:00|3|1|4
+K|318316|R|1857915|62|P|14|12|13|08:00|0|2|3
+K|318316|R|1842984|14|P|17|8|15|40:00|1|1|0
+K|318316|R|1842857|80|P|9|12|5|06:00|0|1|0
+K|318316|R|1842714|2|P|17|7|6|00:00|0|0|1
+K|318316|R|1842719|4|P|16|4|9|00:00|0|1|0
+K|318316|R|1518397|55|P|16|1|2|00:00|0|0|0
+K|318316|R|1842708|23|P|17|1|1|02:00|0|0|0
+K|318316|R|1467102|97|P|17|1|0|00:00|0|0|0
+G|318316|R|1842988|35|16|8|1|0|0|217|21|1|391:30|02:00|0|2
+G|318316|R|984590|32|18|8|1|0|0|147|19|1|365:45|00:00|0|0
+C|318316|Jason Sizemore|Head Coach
+C|318316|Derrick Deraleau|Assistant Coach
+C|318316|Ethan Chun|Assistant Coach
+C|318316|Bryce Goulah|Assistant Coach
+M|318316|743616|2023-09-24|14:45|R|318313|A|8|2||||5
+M|318316|743650|2023-10-01|15:45|R|318324|A|7|3||||0
+M|318316|743684|2023-10-15|14:00|R|318318|A|3|2||1||3
+M|318316|743724|2023-10-22|14:15|R|318320|A|9|2||||8
+M|318316|743752|2023-10-29|14:15|R|318321|A|1|2||||0
+M|318316|743792|2023-11-05|16:00|R|318314|H|1|6||||2
+M|318316|743822|2023-11-12|15:30|R|318323|A|12|2||||3
+M|318316|743855|2023-11-19|13:00|R|318313|H|15|1||||2
+M|318316|743903|2023-12-03|21:00|R|318324|H|7|3||||4
+M|318316|743928|2023-12-10|16:45|R|318315|H|9|2||||2
+M|318316|743950|2023-12-17|14:30|R|318320|A|9|2||||8
+M|318316|743986|2024-01-07|18:00|R|318321|H|8|1||||1
+M|318316|744019|2024-01-21|14:00|R|318314|A|7|2||||5
+M|318316|744072|2024-02-04|18:00|R|318323|H|13|4||||2
+M|318316|744095|2024-02-11|14:45|R|318318|A|5|4||1||5
+M|318316|744145|2024-02-25|15:15|R|318325|H|5|2||||2
+M|318316|744158|2024-03-03|13:30|R|318313|H|4|0||||2
+M|318316|744188|2024-03-17|15:00|R|318320|H|5|0||||2
+T|380277|6747|Plano Senior-JVB|JV Bronze-White
+K|380277|P|1871585|36|P|2|3|2|04:00|0|1|1
+K|380277|P|1842984|14|P|2|2|0|00:00|0|0|1
+K|380277|P|1842708|23|P|2|0|2|00:00|0|0|0
+K|380277|P|1842857|80|P|2|1|0|02:00|0|0|0
+K|380277|P|1423135|61|P|2|1|0|04:00|0|0|0
+K|380277|P|1842719|4|P|2|1|0|00:00|0|0|0
+K|380277|P|1857915|62|P|2|0|1|00:00|0|0|0
+K|380277|P|1842714|2|P|2|0|1|00:00|0|0|0
+K|380277|P|1634889|24|P|2|0|1|00:00|0|0|0
+K|380277|P|1518397|55|P|2|0|0|00:00|0|0|0
+K|380277|P|1467102|97|P|2|0|0|00:00|0|0|0
+K|380277|P|1600751|22|P|2|0|0|02:00|0|0|0
+G|380277|P|984590|32|2|2|0|0|0|39|1|1|61:26|00:00|0|1
+G|380277|P|1842988|35|2|0|0|0|0|19|3|0|27:47|00:00|0|0
+C|380277|Jason Sizemore|Head Coach
+C|380277|Derrick Deraleau|Assistant Coach
+C|380277|Ethan Chun|Assistant Coach
+C|380277|Bryce Goulah|Assistant Coach
+M|380277|821201|2024-03-24|15:00|P|380278|H|3|0||||1
+M|380277|821208|2024-03-27|20:45|P|380276|H|5|4||1||1
+T|380461|6747|Plano Senior-VB|Varsity Bronze-Green
+K|380461|P|1842992|8|P|2|2|0|02:00|0|0|1
+K|380461|P|1688431|37|P|2|0|2|00:00|0|0|0
+K|380461|P|1842998|26|P|2|0|2|14:00|0|0|0
+K|380461|P|1856726|25|P|2|1|0|00:00|0|0|0
+K|380461|P|344781|91|P|2|1|0|00:00|0|0|0
+K|380461|P|1858587|97|P|2|0|1|00:00|0|0|0
+K|380461|P|709651|11|P|2|0|1|00:00|0|0|0
+K|380461|P|979371|7|P|2|0|1|00:00|0|0|0
+K|380461|P|1858403|44|P|1|0|0|00:00|0|0|0
+K|380461|P|1467386|47|P|1|0|0|00:00|0|0|0
+K|380461|P|1842993|6|P|2|0|0|00:00|0|0|0
+K|380461|P|433952|77|P|2|0|0|00:00|0|0|0
+K|380461|P|949322|88|P|2|0|0|00:00|0|0|0
+K|380461|P|1423143|19|P|2|0|0|00:00|0|0|0
+K|380461|P|1857826|28|P|2|0|0|02:00|0|0|0
+G|380461|P|1843000|31|2|1|0|0|0|30|3|0|45:48|00:00|0|0
+G|380461|P|1857610|3|2|0|1|0|0|18|3|0|42:04|00:00|0|0
+C|380461|Bryce Goulah|Head Coach
+C|380461|Derrick Deraleau|Assistant Coach
+C|380461|Ethan Chun|Assistant Coach
+C|380461|Jason Sizemore|Assistant Coach
+M|380461|821191|2024-03-24|13:30|P|380279|A|4|3||1||3
+M|380461|821203|2024-03-27|20:45|P|380280|A|0|3||||2
+T|407801|7169|Plano Senior-VE|Varsity East
+W|407801|R|11|9|10|2|0|1|6|1|9|38|55|100:00
+W|407801|P|11|6|0|0|0|0|0|0|0|0|0|00:00
+K|407801|R|2177054|25|P|9|4|8|06:00|0|0|0
+K|407801|R|2177152|6|P|10|4|6|02:00|0|1|1
+K|407801|R|2064300|44|P|7|7|0|06:00|0|0|0
+K|407801|R|2177148|8|P|10|6|1|04:00|1|1|0
+K|407801|R|1858073|37|P|10|4|3|02:00|0|0|0
+K|407801|R|344781|91|P|6|3|4|37:00|1|0|2
+K|407801|R|2381073|17|P|7|5|1|02:00|1|0|0
+K|407801|R|2064190|15|P|10|1|4|02:00|0|0|0
+K|407801|R|2177149|36|P|10|4|0|02:00|0|0|0
+K|407801|R|2381072|7|P|9|0|4|00:00|0|0|0
+K|407801|R|2047176|24|P|8|0|3|02:00|0|0|0
+K|407801|R|1423143|19|P|10|0|1|00:00|0|0|0
+K|407801|R|2047178|14|P|4|0|0|00:00|0|0|0
+K|407801|R|1423135|61|P|6|0|0|25:00|0|0|0
+K|407801|R|1467386|47|P|6|0|0|00:00|0|0|0
+K|407801|R|2047177|80|P|7|0|0|06:00|0|0|0
+G|407801|R|2177147|31|10|2|1|0|1|93|14|0|169:00|04:00|0|0
+G|407801|R|2047184|32|10|1|5|0|0|230|39|0|220:32|00:00|0|0
+C|407801|Bryce Goulah|Head Coach
+C|407801|Derrick Deraleau|Assistant Coach
+C|407801|Ethan Chun|Assistant Coach
+C|407801|Jason Sizemore|Assistant Coach
+M|407801|856479|2024-05-05|15:00|R|407802|H|8|4||||2
+M|407801|856507|2024-05-12|14:15|R|407799|H|2|9||||2
+M|407801|856550|2024-05-19|17:30|R|407804|A|1|3||||1
+M|407801|856573|2024-06-02|15:30|R|407798|A|8|4||||4
+M|407801|856612|2024-06-09|18:30|R|407794|A|5|4||1|1|1
+M|407801|856632|2024-06-16|15:30|R|407797|A|4|6||||4
+M|407801|856654|2024-06-23|14:15|R|407803|H|5|7||||2
+M|407801|856679|2024-06-30|14:15|R|407796|H|1|6||||2
+M|407801|856709|2024-07-14|13:45|R|407800|A|2|3||1|1|5
+M|407801|856738|2024-07-21|14:15|R|407795|H|2|9||||2
+T|407832|7169|Plano Senior-JVE|JV East
+W|407832|R|8|7|10|1|0|1|7|1|6|31|52|24:00
+W|407832|P|8|6|0|0|0|0|0|0|0|0|0|00:00
+K|407832|R|2260287|22|P|9|4|9|02:00|1|1|0
+K|407832|R|693661|3|P|9|7|1|02:00|3|0|0
+K|407832|R|2176572|4|P|9|6|1|04:00|1|1|0
+K|407832|R|2175461|77|P|8|5|2|10:00|1|0|2
+K|407832|R|2357757|92|P|9|3|1|02:00|0|0|0
+K|407832|R|1466829|5|P|10|2|2|00:00|0|0|0
+K|407832|R|2176441|27|P|9|2|1|00:00|0|0|0
+K|407832|R|1886619|10|P|8|1|1|00:00|0|0|0
+K|407832|R|2176574|2|P|9|1|1|00:00|0|0|0
+K|407832|R|2047186|97|P|8|0|2|00:00|0|0|0
+K|407832|R|2175132|23|P|7|0|1|00:00|0|0|0
+K|407832|R|2261447|21|G|1|0|0|00:00|0|0|0
+K|407832|R|767566|20|P|7|0|0|00:00|0|0|0
+K|407832|R|2047185|55|P|7|0|0|00:00|0|0|0
+K|407832|R|2250767|12|P|8|0|0|00:00|0|0|0
+K|407832|R|2381081|54|P|9|0|0|00:00|0|0|0
+G|407832|R|2261447|21|5|1|1|0|0|66|9|0|72:00|00:00|0|0
+G|407832|R|2047181|35|10|1|6|0|1|282|42|1|287:18|04:00|0|0
+C|407832|Jason Sizemore|Head Coach
+C|407832|Ethan Chun|Assistant Coach
+C|407832|Derrick Deraleau|Assistant Coach
+C|407832|Bryce Goulah|Assistant Coach
+M|407832|856485|2024-05-05|16:30|R|407829|H|5|6||1|1|2
+M|407832|856501|2024-05-12|13:30|R|407834|H|4|7||||2
+M|407832|856544|2024-05-19|16:00|R|407828|H|6|0||||4
+M|407832|856568|2024-06-02|14:15|R|407833|A|3|9||||2
+M|407832|856591|2024-06-09|13:30|R|407831|A|3|2||1|1|2
+M|407832|856620|2024-06-16|12:45|R|407827|H|0|7||||2
+M|407832|856659|2024-06-23|17:15|R|407830|A|1|2||||1
+M|407832|856684|2024-06-30|15:00|R|407829|A|4|6||||4
+M|407832|856721|2024-07-14|16:30|R|407834|A|2|5||||1
+M|407832|856731|2024-07-21|12:45|R|407833|H|3|8||||2
+T|458783|7752|Plano Senior-VB|Varsity Bronze
+W|458783|R|16|10|2|1|0|0|1|0|2|16|10|33:00
+K|458783|R|2593015|25|P|2|5|4|00:00|3|0|0
+K|458783|R|2593007|6|P|2|5|2|00:00|1|0|1
+K|458783|R|2571480|37|P|2|3|0|02:00|1|0|0
+K|458783|R|979549|27|P|2|1|2|00:00|0|0|0
+K|458783|R|2599895|17|P|2|1|1|00:00|0|0|0
+K|458783|R|2571488|8|P|2|0|2|02:00|0|0|0
+K|458783|R|2593025|44|P|1|1|0|00:00|0|0|0
+K|458783|R|1467386|47|P|1|0|1|00:00|0|0|0
+K|458783|R|2047178|14|P|2|0|1|12:00|0|0|0
+K|458783|R|1423143|19|P|2|0|1|00:00|0|0|0
+K|458783|R|2177149|36|P|1|0|0|15:00|0|0|0
+K|458783|R|2571479|24|P|1|0|0|02:00|0|0|0
+K|458783|R|2047177|80|P|2|0|0|00:00|0|0|0
+K|458783|R|702121|16|P|2|0|0|00:00|0|0|0
+K|458783|R|2175132|23|P|2|0|0|00:00|0|0|0
+G|458783|R|2047184|32|2|1|0|0|0|13|2|1|56:00|00:00|0|0
+G|458783|R|2571501|31|2|0|1|0|0|24|8|0|34:00|00:00|0|0
+R|458783|61|1423135|P
+R|458783|91|344781|P
+C|458783|Bryce Goulah|Head Coach
+C|458783|Derrick Deraleau|Assistant Coach
+C|458783|Ethan Chun|Assistant Coach
+C|458783|Jason Sizemore|Assistant Coach
+M|458783|917730|2024-09-07|14:45|R|458773|H|5|10||||2
+M|458783|917762|2024-09-08|12:45|R|458779|A|11|0||||8
+T|458805|7752|Plano Senior-JVB|JV Bronze
+W|458805|R|18|14|2|0|0|0|1|0|1|3|10|06:00
+K|458805|R|2176572|4|P|2|1|1|00:00|0|0|0
+K|458805|R|2571484|22|P|2|1|1|02:00|0|0|0
+K|458805|R|1886626|41|P|2|0|2|00:00|0|0|0
+K|458805|R|1056246|7|P|2|1|0|02:00|0|0|0
+K|458805|R|2047185|55|P|2|0|1|00:00|0|0|0
+K|458805|R|2176574|2|P|1|0|0|00:00|0|0|0
+K|458805|R|2599894|16|P|2|0|0|00:00|0|0|0
+K|458805|R|1683210|66|P|2|0|0|00:00|0|0|0
+K|458805|R|2573882|92|P|2|0|0|02:00|0|0|0
+K|458805|R|2250767|12|P|2|0|0|00:00|0|0|0
+K|458805|R|767566|20|P|2|0|0|00:00|0|0|0
+K|458805|R|2047186|97|P|2|0|0|00:00|0|0|0
+K|458805|R|2571452|54|P|2|0|0|00:00|0|0|0
+K|458805|R|1886619|10|P|2|0|0|00:00|0|0|0
+K|458805|R|2573900|5|P|2|0|0|00:00|0|0|0
+G|458805|R|2047181|35|2|0|0|1|0|35|6|0|71:00|00:00|0|0
+G|458805|R|2571476|88|2|0|1|0|0|21|4|0|19:00|00:00|0|0
+C|458805|Jason Sizemore|Head Coach
+C|458805|Ethan Chun|Assistant Coach
+C|458805|Derrick Deraleau|Assistant Coach
+C|458805|Bryce Goulah|Assistant Coach
+M|458805|917741|2024-09-07|17:30|R|458815|A|1|1||||4
+M|458805|917763|2024-09-08|12:45|R|458817|H|2|9||||2
+T|464387|7918|Plano Senior-VSG|Varsity Silver-Green
+W|464387|R|11|10|16|4|0|0|12|0|12|55|86|295:00
+K|464387|R|2593015|25|P|15|10|10|24:00|3|1|1
+K|464387|R|2593025|44|P|10|13|5|29:00|1|2|1
+K|464387|R|2571480|37|P|16|6|9|14:00|0|0|2
+K|464387|R|2593007|6|P|15|11|3|18:00|0|0|0
+K|464387|R|2177149|36|P|12|6|2|08:00|0|0|0
+K|464387|R|2571488|8|P|15|3|5|55:00|1|0|0
+K|464387|R|2571479|24|P|14|1|4|04:00|0|1|0
+K|464387|R|2047178|14|P|14|1|3|49:00|0|0|0
+K|464387|R|344781|91|P|15|2|1|42:00|0|0|0
+K|464387|R|979549|27|P|15|1|2|00:00|0|0|0
+K|464387|R|1467386|47|P|14|1|1|18:00|0|0|0
+K|464387|R|2047177|80|P|13|0|2|10:00|0|0|0
+K|464387|R|1423143|19|P|16|0|2|10:00|0|0|0
+K|464387|R|1423135|61|P|4|0|0|00:00|0|0|0
+K|464387|R|702121|16|P|13|0|0|02:00|0|0|0
+K|464387|R|2175132|23|P|15|0|0|00:00|0|0|0
+K|464387|R|2599895|17|P|16|0|0|00:00|0|0|0
+G|464387|R|2047184|32|16|1|6|0|0|319|39|0|336:51|00:00|0|1
+G|464387|R|2571501|31|14|3|6|0|0|306|46|0|379:07|00:00|0|0
+C|464387|Bryce Goulah|Head Coach
+C|464387|Derrick Deraleau|Assistant Coach
+C|464387|Ethan Chun|Assistant Coach
+C|464387|Jason Sizemore|Assistant Coach
+M|464387|929946|2024-09-25|20:30|R|464365|A|3|9||||1
+M|464387|933257|2024-10-02|20:45|R|464367|A|2|6||||0
+M|464387|933261|2024-10-09|21:15|R|464359|A|8|2||||1
+M|464387|933264|2024-10-16|19:00|R|464364|H|3|7||||2
+M|464387|933273|2024-10-23|20:45|R|464366|H|3|6||||2
+M|464387|933277|2024-10-30|20:45|R|464363|H|0|1||||2
+M|464387|933284|2024-11-06|20:45|R|464364|A|8|2||||2
+M|464387|933289|2024-11-17|12:00|R|464386|A|2|6||||5
+M|464387|933294|2024-11-20|20:30|R|464367|H|2|5||||5
+M|464387|933298|2024-12-04|19:00|R|464365|H|5|9||||2
+M|464387|933306|2024-12-11|20:45|R|464358|H|3|7||||2
+M|464387|933307|2024-12-18|19:00|R|464362|H|6|4||||2
+M|464387|933314|2025-01-08|20:30|R|464379|A|2|4||||1
+M|464387|933321|2025-01-15|19:30|R|464358|A|3|8||||3
+M|464387|933324|2025-01-22|19:00|R|464363|A|0|6||||2
+M|464387|933330|2025-01-29|19:00|R|464366|H|5|4||||2
+T|464438|7918|Plano Senior-JVBW|JV Bronze-White
+W|464438|R|11|3|16|11|0|1|2|2|37|66|38|82:00
+K|464438|R|2573882|92|P|15|18|8|24:00|1|0|2
+K|464438|R|2571484|22|P|16|13|11|26:00|2|0|4
+K|464438|R|2176572|4|P|13|8|6|16:00|1|1|1
+K|464438|R|2176574|2|P|15|7|3|02:00|0|0|2
+K|464438|R|2571452|54|P|16|2|8|06:00|1|0|0
+K|464438|R|1683210|66|P|15|6|3|00:00|0|0|1
+K|464438|R|2573900|5|P|16|5|2|02:00|0|0|2
+K|464438|R|1056246|7|P|16|2|3|02:00|0|0|0
+K|464438|R|1886619|10|P|11|1|4|00:00|0|0|0
+K|464438|R|2047186|97|P|14|1|4|02:00|0|0|0
+K|464438|R|2047185|55|P|15|2|0|02:00|0|0|0
+K|464438|R|2599894|16|P|14|1|1|00:00|0|0|0
+K|464438|R|1886626|41|P|11|0|2|00:00|0|0|0
+K|464438|R|2250767|12|P|16|0|2|00:00|0|0|0
+K|464438|R|767566|20|P|16|0|1|00:00|0|0|0
+G|464438|R|2047181|35|9|3|1|0|1|136|13|0|209:37|00:00|0|0
+G|464438|R|2571476|88|15|9|1|0|1|242|23|3|470:32|00:00|0|0
+C|464438|Jason Sizemore|Head Coach
+C|464438|Ethan Chun|Assistant Coach
+C|464438|Derrick Deraleau|Assistant Coach
+C|464438|Bryce Goulah|Assistant Coach
+M|464438|929936|2024-09-22|17:00|R|464425|A|6|3||||8
+M|464438|932959|2024-09-29|15:00|R|464441|H|3|4||1||2
+M|464438|932968|2024-10-06|19:45|R|464430|A|2|0||||4
+M|464438|932971|2024-10-20|13:30|R|464439|H|6|2||||2
+M|464438|932975|2024-10-27|15:00|R|464437|H|3|1||||2
+M|464438|932983|2024-11-03|15:45|R|464435|H|4|0||||2
+M|464438|932987|2024-11-10|15:00|R|464427|A|4|2||||2
+M|464438|932993|2024-11-17|14:00|R|464428|A|0|3||||3
+M|464438|933000|2024-11-24|16:45|R|464435|A|3|0||||8
+M|464438|933006|2024-12-08|19:30|R|464440|A|7|4||||4
+M|464438|933009|2024-12-15|17:15|R|464437|H|2|3||||5
+M|464438|933017|2025-01-15|20:30|R|464440|A|8|2||||1
+M|464438|933019|2025-02-02|13:30|R|464430|H|7|5||||2
+M|464438|933026|2025-02-09|13:15|R|464425|H|5|3||||2
+M|464438|933030|2025-02-23|13:15|R|464441|A|2|3||1|1|5
+M|464438|933039|2025-03-02|16:30|R|464442|H|4|3||1|1|2
+T|523487|8461|Plano Senior-JVBW|JV Bronze - White
+K|523487|P|2176574|2|P|2|3|1|02:00|0|0|0
+K|523487|P|2573882|92|P|2|2|2|04:00|1|0|0
+K|523487|P|1056246|7|P|2|2|1|00:00|1|0|0
+K|523487|P|2571452|54|P|2|2|0|00:00|0|0|1
+K|523487|P|2176572|4|P|2|1|1|00:00|0|0|0
+K|523487|P|1886619|10|P|2|1|1|00:00|0|0|0
+K|523487|P|2571484|22|P|2|0|2|04:00|0|0|0
+K|523487|P|1683210|66|P|2|1|0|00:00|0|0|0
+K|523487|P|2047185|55|P|2|0|1|00:00|0|0|0
+K|523487|P|2047186|97|P|2|0|1|00:00|0|0|0
+K|523487|P|2599894|16|P|2|0|0|00:00|0|0|0
+K|523487|P|1886626|41|P|2|0|0|00:00|0|0|0
+K|523487|P|767566|20|P|2|0|0|00:00|0|0|0
+K|523487|P|2573900|5|P|2|0|0|00:00|0|0|0
+G|523487|P|2571476|88|2|1|1|0|0|76|10|0|89:09|00:00|0|0
+R|523487|35|2047181|G
+R|523487|12|2250767|P
+C|523487|Jason Sizemore|Head Coach
+C|523487|Ethan Chun|Assistant Coach
+C|523487|Derrick Deraleau|Assistant Coach
+C|523487|Bryce Goulah|Assistant Coach
+M|523487|988806|2025-03-08|13:15|P|523486|H|7|3||||0
+M|523487|988808|2025-03-09|08:00|P|523485|A|5|8||||0
+T|547484|8903|Plano Senior-LV|Lower Varsity
+W|547484|R|23|4|10|6|0|1|3|0|20|45|33|122:00
+W|547484|P|23|10|1|0|0|0|1|0|0|2|5|12:00
+K|547484|R|2809131|25|P|9|14|6|08:00|1|2|3
+K|547484|R|2799379|8|P|10|13|4|14:00|2|2|0
+K|547484|R|2799391|91|P|9|2|5|50:00|0|0|1
+K|547484|R|2996066|19|P|10|2|5|00:00|1|0|2
+K|547484|R|2799383|27|P|8|1|6|00:00|0|0|0
+K|547484|R|2994481|62|P|9|3|1|04:00|0|0|0
+K|547484|R|2996063|17|P|10|2|2|02:00|0|1|0
+K|547484|R|2799387|24|P|7|1|3|06:00|0|0|0
+K|547484|R|2996080|22|P|10|1|3|00:00|0|0|0
+K|547484|R|2809123|6|P|4|3|0|00:00|0|1|1
+K|547484|R|2914775|92|P|9|2|1|00:00|0|0|0
+K|547484|R|2996067|4|P|8|1|1|02:00|0|0|0
+K|547484|R|2996059|80|P|9|0|2|08:00|0|0|0
+K|547484|R|2996061|36|P|2|0|0|00:00|0|0|0
+K|547484|R|2799376|14|P|4|0|0|26:00|0|0|0
+K|547484|R|2996068|23|P|9|0|0|02:00|0|0|0
+G|547484|R|2996064|31|10|3|2|0|0|153|15|0|205:21|00:00|0|0
+G|547484|R|3012033|32|10|4|1|0|0|119|18|0|183:55|00:00|0|0
+K|547484|P|2799379|8|P|1|1|0|06:00|0|0|0
+K|547484|P|2799383|27|P|1|1|0|00:00|0|0|0
+K|547484|P|2809131|25|P|1|0|1|00:00|0|0|0
+K|547484|P|2799391|91|P|1|0|1|04:00|0|0|0
+K|547484|P|2914775|92|P|1|0|0|00:00|0|0|0
+K|547484|P|2996063|17|P|1|0|0|00:00|0|0|0
+K|547484|P|2799387|24|P|1|0|0|00:00|0|0|0
+K|547484|P|2996067|4|P|1|0|0|00:00|0|0|0
+K|547484|P|2996066|19|P|1|0|0|00:00|0|0|0
+K|547484|P|2996080|22|P|1|0|0|02:00|0|0|0
+K|547484|P|2996068|23|P|1|0|0|00:00|0|0|0
+G|547484|P|3012033|32|1|0|0|0|0|0|0|0|00:00|00:00|0|0
+G|547484|P|2996064|31|1|0|1|0|0|34|4|0|38:48|00:00|0|0
+C|547484|Derrick Deraleau|Head Coach
+C|547484|GARRETT JOHNSON|Assistant Coach
+M|547484|1036869|2025-05-04|15:30|R|547486|A|12|2||||1
+M|547484|1036896|2025-05-11|14:15|R|547485|H|4|1||||2
+M|547484|1044424|2025-05-18|17:45|R|547475|H|5|2||||4
+M|547484|1044453|2025-06-01|17:00|R|547487|H|3|2||1|1|5
+M|547484|1044477|2025-06-08|15:00|R|547483|A|2|8||||2
+M|547484|1044520|2025-06-15|20:30|R|547476|A|1|2||||4
+M|547484|1044548|2025-06-22|18:30|R|547481|A|7|6||||1
+M|547484|1044567|2025-06-29|16:30|R|547482|H|0|7||||2
+M|547484|1044609|2025-07-13|19:15|R|547468|H|4|2||||2
+M|547484|1044646|2025-07-20|17:30|R|547481|A|7|1||||4
+M|547484|1044651|2025-07-27|14:00|P|547483|A|2|5||||1
+T|547519|8903|Plano Senior-LJV|JV Lower
+W|547519|R|23|11|10|1|0|0|9|0|3|25|92|12:00
+W|547519|P|23|10|0|0|0|0|0|0|0|0|0|00:00
+K|547519|R|2176574|2|P|10|7|2|00:00|0|0|0
+K|547519|R|2357619|9|P|7|5|1|04:00|1|0|0
+K|547519|R|2573900|5|P|9|4|0|00:00|0|0|0
+K|547519|R|1886619|10|P|7|2|2|02:00|1|0|0
+K|547519|R|1056246|7|P|6|3|0|00:00|0|0|0
+K|547519|R|2047185|55|P|9|2|1|00:00|0|1|1
+K|547519|R|2047186|97|P|9|1|1|04:00|0|0|0
+K|547519|R|3015242|3|P|10|0|2|00:00|0|0|0
+K|547519|R|3094876|44|P|8|1|0|00:00|0|0|0
+K|547519|R|2914808|13|G|4|0|0|00:00|0|0|0
+K|547519|R|1599363|82|P|5|0|0|00:00|0|0|0
+K|547519|R|767566|20|P|9|0|0|00:00|0|0|0
+K|547519|R|2914645|16|P|10|0|0|00:00|0|0|0
+G|547519|R|2914808|13|5|1|3|0|0|138|31|0|144:00|02:00|0|0
+G|547519|R|2996054|88|9|0|6|0|0|241|61|0|216:00|00:00|0|0
+C|547519|Jason Sizemore|Head Coach
+C|547519|Ethan Chun|Assistant Coach
+M|547519|1036867|2025-05-04|15:00|R|547517|H|1|8||||2
+M|547519|1036892|2025-05-11|13:30|R|547518|A|1|8||||2
+M|547519|1044412|2025-05-18|15:00|R|547520|A|1|11||||2
+M|547519|1057962|2025-06-01|14:00|R|547498|H|1|6||||2
+M|547519|1057969|2025-06-08|12:45|R|547505|A|4|11||||1
+M|547519|1057982|2025-06-15|14:30|R|547493|A|8|5||||4
+M|547519|1057994|2025-06-22|14:30|R|547520|H|2|12||||2
+M|547519|1057998|2025-06-29|11:15|R|547521|H|3|11||||2
+M|547519|1058014|2025-07-13|14:00|R|547513|A|3|12||||1
+M|547519|1058024|2025-07-20|14:15|R|547512|H|1|8||||2
+T|583782|9494|Plano Senior-VS|Varsity Silver
+W|583782|R|18|6|3|2|0|0|1|0|6|12|6|34:00
+K|583782|R|2809131|25|P|3|6|4|14:00|1|0|2
+K|583782|R|2809123|6|P|3|3|1|02:00|1|0|0
+K|583782|R|2799387|24|P|3|0|3|02:00|0|0|0
+K|583782|R|2799384|16|P|3|1|1|00:00|0|0|0
+K|583782|R|2799391|91|P|3|1|1|02:00|1|0|0
+K|583782|R|2799383|27|P|3|1|0|00:00|0|0|0
+K|583782|R|2799376|14|P|3|0|1|00:00|0|0|0
+K|583782|R|2799379|8|P|3|0|1|00:00|0|0|0
+K|583782|R|2914775|92|P|3|0|1|00:00|0|0|0
+K|583782|R|2996067|4|P|3|0|1|12:00|0|0|0
+K|583782|R|2996080|22|P|3|0|1|02:00|0|0|0
+K|583782|R|2996059|80|P|2|0|0|00:00|0|0|0
+K|583782|R|1465688|81|P|3|0|0|00:00|0|0|0
+K|583782|R|2996063|17|P|3|0|0|00:00|0|0|0
+K|583782|R|2996087|12|P|3|0|0|00:00|0|0|0
+K|583782|R|2996068|23|P|3|0|0|00:00|0|0|0
+G|583782|R|3012033|32|3|0|1|0|0|20|2|0|31:19|00:00|0|0
+G|583782|R|2996064|31|3|2|0|0|0|34|4|0|66:00|00:00|0|0
+C|583782|Derrick Deraleau|Head Coach
+C|583782|GARRETT JOHNSON|Assistant Coach
+M|583782|1104371|2025-09-06|15:00|R|583784|A|4|3||||5
+M|583782|1104411|2025-09-07|11:30|R|583783|H|0|2||||2
+M|583782|1104441|2025-09-07|16:30|R|583771|H|8|1||||2
+T|583824|9494|Plano Senior-JVB|Junior Varsity-Bronze
+W|583824|R|20|14|3|1|0|0|2|0|3|5|20|02:00
+K|583824|R|2176574|2|P|3|3|0|00:00|0|0|1
+K|583824|R|2047186|97|P|3|1|0|02:00|0|0|0
+K|583824|R|2573900|5|P|3|1|0|00:00|0|0|0
+K|583824|R|2914645|16|P|3|0|1|00:00|0|0|0
+K|583824|R|2914808|13|G|2|0|0|00:00|0|0|0
+K|583824|R|1056246|7|P|2|0|0|00:00|0|0|0
+K|583824|R|2996049|10|P|3|0|0|00:00|0|0|0
+K|583824|R|767566|20|P|3|0|0|00:00|0|0|0
+K|583824|R|2047185|55|P|3|0|0|00:00|0|0|0
+K|583824|R|1599363|82|P|3|0|0|00:00|0|0|0
+K|583824|R|3015242|3|P|3|0|0|00:00|0|0|0
+G|583824|R|2914808|13|1|1|0|0|0|22|2|0|33:00|00:00|0|0
+G|583824|R|2996054|88|3|0|2|0|0|77|18|0|66:00|00:00|0|0
+R|583824|41|1886626|P
+C|583824|Jason Sizemore|Head Coach
+C|583824|Ethan Chun|Assistant Coach
+M|583824|1104382|2025-09-06|16:45|R|583812|H|2|8||||3
+M|583824|1104395|2025-09-07|08:00|R|583826|H|3|2||||4
+M|583824|1104419|2025-09-07|13:30|R|583825|H|0|10||||2
+T|592641|9674|Plano Senior-VS|Varsity Silver-Green
+W|592641|R|10|8|18|7|1|0|10|0|23|73|82|183:00
+W|592641|P|10|8|0|0|0|0|0|0|0|0|0|00:00
+K|592641|R|2809131|25|P|15|24|25|04:00|2|0|4
+K|592641|R|2809123|6|P|16|24|15|30:00|4|2|2
+K|592641|R|2799379|8|P|17|15|15|26:00|4|1|1
+K|592641|R|2799391|91|P|16|1|12|51:00|0|0|0
+K|592641|R|2799387|24|P|17|0|7|14:00|0|0|0
+K|592641|R|2914775|92|P|17|3|3|12:00|0|0|1
+K|592641|R|2799383|27|P|16|0|5|00:00|0|0|0
+K|592641|R|2799384|16|P|13|4|0|14:00|1|0|0
+K|592641|R|2996067|4|P|13|2|1|00:00|0|0|0
+K|592641|R|2996068|23|P|13|0|2|00:00|0|0|0
+K|592641|R|260127|36|P|5|0|1|12:00|0|0|0
+K|592641|R|2996059|80|P|15|0|1|10:00|0|0|0
+K|592641|R|2996063|17|P|15|0|1|00:00|0|0|0
+K|592641|R|3474439|2|P|2|0|0|00:00|0|0|0
+K|592641|R|2799376|14|P|16|0|0|06:00|0|0|0
+K|592641|R|1465688|81|P|16|0|0|00:00|0|0|0
+K|592641|R|2996080|22|P|16|0|0|00:00|0|0|0
+K|592641|R|2996087|12|P|17|0|0|00:00|0|0|0
+G|592641|R|3012033|32|17|3|6|0|0|303|43|0|396:53|02:00|0|0
+G|592641|R|2996064|31|14|5|3|0|0|290|37|0|366:41|00:00|0|0
+C|592641|Derrick Deraleau|Head Coach
+C|592641|GARRETT JOHNSON|Assistant Coach
+M|592641|1119472|2025-09-17|19:00|R|592638|H|6|1||||2
+M|592641|1119496|2025-09-24|20:45|R|592640|A|4|6||||2
+M|592641|1119517|2025-10-01|21:15|R|592642|A|3|6||||4
+M|592641|1119521|2025-10-05|16:15|R|592645|A|3|10||||0
+M|592641|1119528|2025-10-08|19:00|R|592632|A|6|3||||2
+M|592641|1119563|2025-10-22|20:45|R|592636|A|6|2||||0
+M|592641|1119577|2025-10-29|19:00|R|592637|H|6|3||||2
+M|592641|1119593|2025-11-05|19:00|R|592636|H|6|1||||2
+M|592641|1119597|2025-11-09|13:00|R|592645|H|0|1|Forfeit|||8
+M|592641|1140222|2025-11-19|20:45|R|592629|H|11|8||||2
+M|592641|1140229|2025-11-23|13:00|R|592647|A|3|6||||8
+M|592641|1140257|2025-12-03|20:45|R|592638|A|3|2||1||0
+M|592641|1140289|2025-12-10|19:00|R|592640|H|3|2||||2
+M|592641|1140327|2025-12-17|20:45|R|592642|H|4|5||||2
+M|592641|1140363|2026-01-07|20:45|R|592632|H|3|8||||2
+M|592641|1140402|2026-01-14|21:30|R|592629|A|3|6||||1
+M|592641|1140441|2026-01-28|19:15|R|592637|A|1|8||||8
+M|592641|1140496|2026-02-08|09:00|R|592647|H|2|5||||8
+T|592763|9674|Plano Senior-JVB|JV Black
+W|592763|R|13|11|18|3|1|1|12|1|14|70|105|68:00
+W|592763|P|13|7|0|0|0|0|0|0|0|0|0|00:00
+K|592763|R|2176574|2|P|18|25|5|04:00|6|2|1
+K|592763|R|2914868|98|P|14|17|7|06:00|1|0|2
+K|592763|R|2573900|5|P|18|7|6|00:00|0|0|0
+K|592763|R|1056246|7|P|13|9|1|00:00|0|0|1
+K|592763|R|2047186|97|P|18|1|5|06:00|0|0|0
+K|592763|R|2571420|15|P|16|0|6|12:00|0|0|0
+K|592763|R|2914808|13|G|6|2|3|04:00|0|0|1
+K|592763|R|3015242|3|P|15|2|3|00:00|0|0|0
+K|592763|R|2047185|55|P|16|1|3|02:00|0|0|0
+K|592763|R|2996049|10|P|17|1|3|00:00|0|0|0
+K|592763|R|3429084|92|P|6|1|2|02:00|0|0|0
+K|592763|R|1886626|41|P|14|1|2|20:00|0|0|0
+K|592763|R|767566|20|P|18|1|1|04:00|0|0|0
+K|592763|R|2914645|16|P|16|0|1|00:00|0|0|0
+K|592763|R|1599363|82|P|17|0|1|00:00|0|0|0
+G|592763|R|2996054|88|18|5|8|0|0|500|72|0|601:18|02:00|0|0
+G|592763|R|2914808|13|12|0|4|0|1|179|30|0|215:02|04:00|2|0
+C|592763|Jason Sizemore|Head Coach
+C|592763|Ethan Chun|Assistant Coach
+M|592763|1120330|2025-09-21|17:00|R|592745|A|3|6||||1
+M|592763|1120335|2025-09-28|15:15|R|592742|H|2|8||||2
+M|592763|1120353|2025-10-05|14:45|R|592757|A|5|3||||8
+M|592763|1120368|2025-10-19|14:30|R|592756|H|3|8||||2
+M|592763|1120387|2025-10-26|14:45|R|592752|A|3|5||||3
+M|592763|1120397|2025-11-02|13:30|R|592749|H|5|6||1|1|2
+M|592763|1140166|2025-11-09|15:00|R|592748|A|12|6||||3
+M|592763|1140203|2025-11-16|17:00|R|592746|H|4|5||||2
+M|592763|1140270|2025-12-07|15:15|R|592768|H|9|2||||2
+M|592763|1140306|2025-12-14|15:15|R|592772|H|3|2||1|1|2
+M|592763|1140342|2026-01-04|16:00|R|592760|A|6|5||1||0
+M|592763|1140373|2026-01-11|14:30|R|592765|A|6|7||||2
+M|592763|1140408|2026-01-21|19:30|R|592748|A|1|7||||3
+M|592763|1140452|2026-02-01|15:30|R|592742|A|2|8||||8
+M|592763|1140487|2026-02-08|14:30|R|592757|H|4|7||||2
+M|592763|1140521|2026-02-22|14:30|R|592756|A|2|6||||2
+M|592763|1140547|2026-03-01|15:15|R|592752|H|0|6||||2
+M|592763|1140425|2026-03-04|20:30|R|592745|H|0|8||||1
+T|641936|10442|Plano Senior-VS|Silver Division
+W|641936|R|10|3|3|1|0|0|2|0|3|11|14|16:00
+W|641936|P|10|3|1|0|0|0|1|0|0|0|3|10:00
+K|641936|R|2809131|25|P|3|5|4|00:00|1|0|0
+K|641936|R|2809123|6|P|3|3|3|02:00|0|0|1
+K|641936|R|2799379|8|P|3|2|2|04:00|0|0|0
+K|641936|R|2799391|91|P|2|1|2|02:00|0|0|0
+K|641936|R|260127|36|P|1|0|0|00:00|0|0|0
+K|641936|R|2996059|80|P|3|0|0|00:00|0|0|0
+K|641936|R|2799376|14|P|3|0|0|00:00|0|0|0
+K|641936|R|3474439|2|P|3|0|0|00:00|0|0|0
+K|641936|R|1465688|81|P|3|0|0|00:00|0|0|0
+K|641936|R|2914775|92|P|3|0|0|00:00|0|0|0
+K|641936|R|2799383|27|P|3|0|0|02:00|0|0|0
+K|641936|R|2799384|16|P|3|0|0|04:00|0|0|0
+K|641936|R|2799387|24|P|3|0|0|00:00|0|0|0
+K|641936|R|2996067|4|P|3|0|0|00:00|0|0|0
+K|641936|R|1466829|5|P|3|0|0|00:00|0|0|0
+K|641936|R|2996080|22|P|3|0|0|00:00|0|0|0
+K|641936|R|2996068|23|P|3|0|0|00:00|0|0|0
+G|641936|R|2996064|31|3|1|1|0|0|89|8|0|100:30|00:00|0|0
+G|641936|R|3012033|32|2|0|1|0|0|25|6|0|34:30|00:00|0|0
+K|641936|P|2996059|80|P|1|0|0|00:00|0|0|0
+K|641936|P|2799376|14|P|1|0|0|00:00|0|0|0
+K|641936|P|3474439|2|P|1|0|0|00:00|0|0|0
+K|641936|P|1465688|81|P|1|0|0|00:00|0|0|0
+K|641936|P|2799379|8|P|1|0|0|00:00|0|0|0
+K|641936|P|2914775|92|P|1|0|0|02:00|0|0|0
+K|641936|P|2809123|6|P|1|0|0|02:00|0|0|0
+K|641936|P|2799383|27|P|1|0|0|00:00|0|0|0
+K|641936|P|2799384|16|P|1|0|0|00:00|0|0|0
+K|641936|P|2799387|24|P|1|0|0|00:00|0|0|0
+K|641936|P|2996067|4|P|1|0|0|00:00|0|0|0
+K|641936|P|2809131|25|P|1|0|0|00:00|0|0|0
+K|641936|P|1466829|5|P|1|0|0|00:00|0|0|0
+K|641936|P|2799391|91|P|1|0|0|06:00|0|0|0
+K|641936|P|2996080|22|P|1|0|0|00:00|0|0|0
+K|641936|P|2996068|23|P|1|0|0|00:00|0|0|0
+G|641936|P|2996064|31|1|0|0|0|0|14|1|0|23:10|00:00|0|0
+G|641936|P|3012033|32|1|0|1|0|0|16|2|0|21:50|00:00|0|0
+R|641936|17|2996063|P
+R|641936|12|2996087|P
+C|641936|Derrick Deraleau|Head Coach
+C|641936|GARRETT JOHNSON|Assistant Coach
+M|641936|1212117|2026-03-20|19:00|R|641854|H|6|3||||8
+M|641936|1212125|2026-03-21|12:00|R|641851|A|4|7||||8
+M|641936|1212132|2026-03-21|19:30|R|641850|H|1|4||||8
+M|641936|1212138|2026-03-22|13:45|P|641853|A|0|3||||8
+T|667004|10627|Plano Senior-LV|Lower Varsity East
+W|667004|R|10|8|10|2|0|0|7|1|7|30|59|38:00
+W|667004|P|10|8|0|0|0|0|0|0|0|0|0|00:00
+K|667004|R|2809123|6|P|9|10|4|04:00|3|1|0
+K|667004|R|2799387|24|P|10|5|7|18:00|1|0|1
+K|667004|R|2996061|36|P|7|7|4|00:00|2|0|0
+K|667004|R|3708708|62|P|5|2|4|02:00|0|0|0
+K|667004|R|3708721|22|P|9|0|5|06:00|0|0|0
+K|667004|R|3478184|2|P|8|2|1|00:00|0|0|0
+K|667004|R|2047185|55|P|9|1|2|00:00|1|0|0
+K|667004|R|2996068|23|P|9|1|1|04:00|0|0|1
+K|667004|R|2996059|80|P|4|0|2|00:00|0|0|0
+K|667004|R|3478183|7|P|7|1|0|00:00|0|0|0
+K|667004|R|2996087|12|P|7|1|0|00:00|1|0|0
+K|667004|R|1886626|44|P|8|0|1|00:00|0|0|0
+K|667004|R|2996067|4|P|3|0|0|00:00|0|0|0
+K|667004|R|2047186|97|P|6|0|0|00:00|0|0|0
+K|667004|R|3814044|10|P|8|0|0|00:00|0|0|0
+K|667004|R|2914775|92|P|9|0|0|04:00|0|0|0
+K|667004|R|2573900|5|P|10|0|0|00:00|0|0|0
+G|667004|R|2047181|35|9|2|3|0|0|195|30|0|220:51|00:00|0|0
+G|667004|R|2996093|1|9|0|3|0|1|185|22|0|155:41|00:00|0|0
+G|667004|R|3708701|88|3|0|1|0|0|10|5|0|13:00|00:00|0|0
+C|667004|Deraleau Derrick|Head Coach
+C|667004|Johnson Garrett|Assistant Coach
+C|667004|Wallace Eric|Assistant Coach
+C|667004|Jason Sizemore|Assistant Coach
+C|667004|Ethan Chun|Assistant Coach
+M|667004|1247763|2026-05-03|15:00|R|667002|H|5|1||||2
+M|667004|1247788|2026-05-10|14:00|R|667003|A|4|9||||2
+M|667004|1247817|2026-05-17|14:00|R|667005|H|7|9||||2
+M|667004|1247862|2026-05-31|17:30|R|666999|A|3|10||||3
+M|667004|1247896|2026-06-07|20:00|R|667006|H|2|6||||4
+M|667004|1247917|2026-06-14|15:45|R|667001|H|3|2||||2
+M|667004|1247955|2026-06-21|18:30|R|667000|A|0|7||||4
+M|667004|1247974|2026-06-28|15:15|R|666997|H|2|4||||2
+M|667004|1247993|2026-07-12|14:00|R|666998|A|0|6||||5
+M|667004|1248030|2026-07-19|14:00|R|667005|A|4|5||1|1|4
+T|667037|10627|Plano Senior-LJV|Lower JV
+W|667037|R|25|8|10|2|1|1|6|0|8|41|54|22:00
+W|667037|P|25|7|0|0|0|0|0|0|0|0|0|00:00
+K|667037|R|3708700|98|P|9|24|3|02:00|2|0|1
+K|667037|R|2860866|19|P|9|5|5|00:00|0|0|1
+K|667037|R|3063273|44|P|7|6|2|00:00|2|0|1
+K|667037|R|2996030|33|P|10|1|6|02:00|0|0|0
+K|667037|R|3708725|3|P|9|2|2|00:00|0|0|1
+K|667037|R|3708688|75|P|10|1|3|02:00|0|0|0
+K|667037|R|3708651|74|P|8|1|2|00:00|0|0|0
+K|667037|R|3584418|96|P|9|1|1|04:00|0|0|0
+K|667037|R|2573900|5|P|3|0|1|00:00|0|0|0
+K|667037|R|3478180|18|G|4|0|1|04:00|0|0|0
+K|667037|R|2250767|6|P|8|0|1|02:00|0|0|0
+K|667037|R|3708691|13|P|10|0|1|00:00|0|0|0
+K|667037|R|3478184|2|P|2|0|0|02:00|0|0|0
+K|667037|R|2047186|97|P|4|0|0|00:00|0|0|0
+K|667037|R|2573865|82|P|9|0|0|00:00|0|0|0
+K|667037|R|2914645|16|P|9|0|0|00:00|0|0|0
+K|667037|R|3478187|20|P|10|0|0|00:00|0|0|0
+K|667037|R|2571413|29|P|10|0|0|00:00|0|0|0
+G|667037|R|3478180|18|3|0|0|0|0|0|0|0|00:00|02:00|0|0
+G|667037|R|3708701|88|10|2|3|0|0|186|30|0|235:47|00:00|0|0
+G|667037|R|3465070|14|10|2|3|0|0|117|24|0|152:01|00:00|0|1
+C|667037|Jason Sizemore|Head Coach
+C|667037|Ethan Chun|Assistant Coach
+C|667037|Wallace Eric|Assistant Coach
+C|667037|Deraleau Derrick|Assistant Coach
+C|667037|Johnson Garrett|Assistant Coach
+M|667037|1247750|2026-05-03|12:30|R|667035|H|1|4||||2
+M|667037|1247781|2026-05-10|12:30|R|667036|A|0|8||||2
+M|667037|1247810|2026-05-17|12:30|R|667038|H|0|6||||2
+M|667037|1247847|2026-05-31|14:00|R|667032|A|5|3||||4
+M|667037|1247873|2026-06-07|13:30|R|667048|A|11|2||||5
+M|667037|1247905|2026-06-14|14:00|R|667019|H|1|6||||4
+M|667037|1247931|2026-06-21|12:45|R|667034|A|6|9||||1
+M|667037|1247964|2026-06-28|13:30|R|667030|H|5|6||||2
+M|667037|1247994|2026-07-12|15:00|R|667033|H|6|5||1||3
+M|667037|1248025|2026-07-19|12:45|R|667035|A|6|5||1|1|1
+Y|873|15034|8335,8352,8363,8383,8407,8487,8513,8544,8561,8594,8629,8680,8690
+Y|873|15033|8427,8451,8475,8513,8533,8544,8594,8610,8656
+Y|2092|15034|16439,16824
+Y|2994|1756894|21218,21660,21666,21670,21688,21691,21704,21707,21718
+Y|3009|1756894|21214,21655,21728,21738,21750,21751,21760,21770,21775,21794,34935,34938,34940
+Y|5766|1756894|37388,37398,37414,37424
+Y|6189|1756894|39445,39475,39487,39513,39532,39552,39590,39603,39619,39652,39657,39688,39729,39739,39774,39804,39815,39822
+Y|6189|55939|39630,39652,39680,39774,39822
+Y|8763|1756894|65028,65036
+Y|10151|51501|70190,70207,70230,70245,70266,70278,70297,70318,70342
+Y|10151|82908|70323
+Y|10167|71817|70191,70211,70224,70234,70279,70288,70331,70346
+Y|10167|51501|70256,70304
+Y|12951|71817|86884,86927
+Y|12951|51501|86884,86906
+Y|13796|51501|90682,92232,92251,92270,92287,92308,92327,92348,92392,92409,92427,92455,92473,92488,92512
+Y|13796|71817|92195,92215
+Y|17177|51501|107609,107610
+Y|18723|51501|114490,114502,114513,114516,114533,114549,114558,114560
+Y|18723|71817|114526
+Y|18723|144356|114577
+Y|18741|71817|114495,114503,114506,114547,114551
+Y|18741|144356|114523,114529,114536,114574
+Y|18741|97549|114567
+Y|21998|71817|134729,134755,134770
+Y|22027|71817|134718,134765
+Y|22027|144356|134724
+Y|24105|71817|137796,137815,139759,139780,139839,139855,139859,139894,139916,139939,139954,140032,140071
+Y|24105|144356|139759,139780,139800,139855,139894,139939,139978,140000,140010,140032
+Y|24105|763113|139982
+Y|24128|144356|137783,137811,139745,139760,139786,139812,139833,139850,139875,139880,139908,139924,139948,139961,140045,140061
+Y|24128|71817|139833,139880,139924,140020
+Y|24128|763113|140020,140045
+Y|32603|763113|169499,169516,169524,169544,169585,169628,169650
+Y|32603|243710|169615,169650
+Y|32603|144356|169597
+Y|32603|71817|169565
+Y|32642|144356|169502,169503,169520,169548,169568,169588,169605,169608,169660
+Y|32642|71817|169639,169660
+Y|38923|144356|194109,194140
+Y|38923|55939|194151
+Y|38952|144356|194154
+Y|38952|55939|194135,194166
+Y|41102|144356|198242,198269,198295,203502,203506,203508,203511,203514,203516,203520,203522,203529,203532,203536,203539,203540,203544
+Y|41102|55939|203514,203520,203527,203529
+Y|41133|144356|198250,198277,203736,203744
+Y|41133|55939|198277,198312,203731,203741,203750,203753,203762,203766,203768,203771,203778,203786,203787
+Y|41133|81077|203762,203766,203768,203778,203779,203786,203787
+Y|49798|144356|227378
+Y|49798|55939|227378
+Y|54920|346059|242340,242347,242360,242369,242386,242389,242408,242413,242422,242434,255185
+Y|54920|122282|255185
+Y|54939|122282|242338,242354,242359,242382,242410,242428
+Y|54939|379844|242354,242371,242391,242436
+Y|54939|346059|242417,242436
+Y|62956|433313|267804,267844,267860
+Y|62979|361696|267824,267848
+Y|62979|346059|267796
+Y|65409|346059|273629
+Y|65409|433313|273578,273601,273629,273652,273675,273687,279940,279953,279966,279981,280009,280015,280049,280054,280061,280068,280083,280093
+Y|65427|346059|273589,273640,280117,280120,280124,280132,280135,280145,280161,280164,280169,280173
+Y|65427|361696|273616,273662,273692,280120,280124,280142,280152,280156,280164
+Y|74128|346059|305143
+Y|82428|122282|321264,321279,322067,322094,322116,322136,322162,322181,322197
+Y|82428|553604|322216
+Y|82440|523299|321285
+Y|82440|344132|322083,322212
+Y|82440|523750|321254,322066,322111,322141
+Y|82440|553605|321254,322155,322169,322190
+Y|94039|122282|336857
+Y|94039|346059|336824,336886
+Y|94077|346059|336806,336834,336869
+Y|94077|523750|336834
+Y|97833|122282|342137,342167,342193,348979,349006,349030,349063,349093,349114,349161,349188,349213,349257,349280,349308,349363,349376
+Y|97833|346059|349340
+Y|97861|346059|342176,349017,349042,349081,349096,349235,349289,349317
+Y|97861|523750|348991,349130,349140,349169,349191,349230,349261,349289,349346,349380
+Y|114849|122282|373721,373725
+Y|114861|523750|373715
+Y|119984|523705|391091,391127,391138,391228,391253,391298
+Y|119984|753518|391091,391159,391198,391205,391274
+Y|120008|702032|391098,391125,391142,391172,391194,391211,391239,391271,391286,391303
+Y|140861|51713|428767,428844
+Y|140861|702032|428757,428822
+Y|140889|693697|428819
+Y|140889|753518|428792,428836
+Y|143569|702032|435299,435315,435341,447422
+Y|143569|51713|435284,435299,435325,435360,447387,447392,447400,447412,447436,447443,447454,447460,447484,447495
+Y|143594|693697|435417,450992,450997,451023,451040,451058,451077,451091
+Y|143594|753518|435373,435401,435438,451014,451034,451068,451090
+Y|143594|530005|435389,451008
+Y|174793|753518|490476,490483,490485
+Y|181533|979356|529516,529546,529587,529614,529659,529682
+Y|181533|1097040|527551,529546,529564,529682,529710
+Y|181533|1054868|527551,529516,529564,529587,529634,529659
+Y|181533|523750|529614,529634,529710
+Y|181558|1054947|527557,529548,529600,529646,529698,529735
+Y|181558|1056657|529521,529576,529626,529660,529718
+Y|208500|1054947|574924,574987
+Y|208500|1056657|574952,574987
+Y|208526|984590|574906
+Y|208526|1257923|574972
+Y|208526|1257919|574930
+Y|213301|1054947|584498,584561,584605,584670,584733,584796,584863,584929,584970
+Y|213301|1056657|584498,584534,584574,584638,584703,584768,584830,584863,584896,584970,584998
+Y|213760|984590|584554,584591,584612,584682,584787,584822,584837,584981,585014,585043
+Y|213760|1257923|584508,584591,584642,584751,584874,584903,584948,585043,585058
+Y|213760|1257919|584725,584787,584981,585058
+Y|270553|1600789|676484,676505,676586,676643,676653
+Y|270553|1634890|676581,676586,676592,676612,676619,676645
+Y|270554|1634887|676465,676500,676644,676652
+Y|270554|1600747|676470,676476,676482,676495,676637,676650
+Y|270554|1634890|676482
+Y|311995|984590|730781
+Y|311995|1842988|730752
+Y|312019|1843000|730756
+Y|312019|1857610|730789
+Y|318281|1857610|743727,743835,743929,743983,744024,744067,744180
+Y|318281|1843000|743622,743658,743685,743747,743794,743864,743882,743948,744105,744134,744167
+Y|318316|984590|743616,743684,743752,743792,743855,743903,743928,743986,744072,744158
+Y|318316|1842988|743650,743724,743752,743822,743903,743950,744019,744095,744145,744188
+Y|380277|984590|821201,821208
+Y|380277|1842988|821208
+Y|380461|1857610|821203
+Y|380461|1843000|821191
+Y|407801|2177147|856479,856507,856550,856612,856709
+Y|407801|2047184|856507,856573,856632,856654,856679,856738
+Y|407832|2047181|856485,856501,856544,856568,856659,856684,856721,856731
+Y|407832|2261447|856591,856620
+Y|458783|2571501|917730
+Y|458783|2047184|917730,917762
+Y|458805|2047181|917741,917763
+Y|458805|2571476|917763
+Y|464387|2047184|933257,933261,933273,933289,933298,933306,933314,933324
+Y|464387|2571501|929946,933264,933277,933284,933294,933298,933307,933321,933330
+Y|464438|2047181|929936,932959,932971,932987,932993
+Y|464438|2571476|932968,932975,932983,933000,933006,933009,933017,933019,933026,933030,933039
+Y|523487|2571476|988806,988808
+Y|547484|2996064|1036896,1044453,1044477,1044520,1044567,1044646,1044651
+Y|547484|3012033|1036869,1044424,1044477,1044548,1044609
+Y|547519|2914808|1036892,1057962,1057982,1057994
+Y|547519|2996054|1036867,1044412,1057969,1057998,1058014,1058024
+Y|583782|3012033|1104411
+Y|583782|2996064|1104371,1104441
+Y|583824|2996054|1104382,1104419
+Y|583824|2914808|1104395
+Y|592641|3012033|1119496,1119521,1119563,1119593,1140229,1140289,1140327,1140363,1140441,1140496
+Y|592641|2996064|1119472,1119517,1119528,1119577,1140222,1140257,1140327,1140363,1140402
+Y|592763|2914808|1120335,1120368,1120397,1140203,1140408
+Y|592763|2996054|1120330,1120353,1120368,1120387,1140166,1140270,1140306,1140342,1140373,1140425,1140452,1140487,1140521,1140547
+Y|641936|2996064|1212117,1212125,1212132,1212138
+Y|641936|3012033|1212125,1212138
+Y|667004|2047181|1247763,1247788,1247817,1247862,1247917,1247974,1247993
+Y|667004|2996093|1247763,1247817,1247896,1247955,1248030
+Y|667004|3708701|1247788
+Y|667037|3465070|1247750,1247781,1247810,1247847,1247905,1247931,1247964,1248025
+Y|667037|3708701|1247750,1247781,1247810,1247847,1247873,1247905,1247931,1247994,1248025

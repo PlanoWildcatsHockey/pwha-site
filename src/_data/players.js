@@ -10,6 +10,143 @@
 
 import {readFileSync} from 'node:fs';
 import {parseCSV, slugify, orNull, imagePath} from '../_config/utils/parse-csv.js';
+import {leagueUrl, jvLabel} from '../_config/utils/league-links.js';
+import {loadSeasonLinks} from '../_config/utils/season-links.js';
+
+const num = v => (v === undefined || v === '' ? null : Number(v));
+
+// sources/stats.csv: one line per player / season / team / game type
+// (regular, playoffs, other), from the league archive. Goalies carry w..mp.
+const statLine = r => ({
+  gp: num(r.gp), g: num(r.g), a: num(r.a), pts: num(r.pts), pim: num(r.pim),
+  ppg: num(r.ppg), shg: num(r.shg), gwg: num(r.gwg),
+  ...(r.sa !== '' ? {
+    goalie: true, w: num(r.w), l: num(r.l), t: num(r.t), otl: num(r.otl),
+    sa: num(r.sa), ga: num(r.ga), sv: num(r.sv), so: num(r.so), mp: num(r.mp),
+    svPct: num(r.sa) ? num(r.sv) / num(r.sa) : null
+  } : {})
+});
+
+// Events that aren't a league season: their games count as tournament games
+// in career totals even when the archive files them as "regular".
+const TOURNAMENT_SEASON = /-(leveling-festival|city-championships|texas-cup|state-tournament)$/;
+
+const SKATER_KEYS = ['gp', 'g', 'a', 'pts', 'pim', 'ppg', 'shg', 'gwg'];
+const GOALIE_KEYS = ['gp', 'w', 'l', 't', 'otl', 'sa', 'ga', 'sv', 'so', 'mp'];
+
+const addInto = (total, line, keys) => {
+  for (const k of keys) total[k] = (total[k] ?? 0) + (line[k] ?? 0);
+  return total;
+};
+
+const POSITION_LABELS = {F: 'Forward', D: 'Defense', G: 'Goalie'};
+const LEAGUE_NAMES = {TSHL: 'Texas Scholastic Hockey League', 'ATT MHSHL': 'AT&T Metro High School Hockey League'};
+
+/** All of a season entry's stat lines (regular, playoffs, other) added up. */
+const seasonTotals = stats => {
+  if (!stats) return {skater: null, goalie: null};
+  let skater = null;
+  let goalie = null;
+  for (const line of Object.values(stats)) {
+    if (!line.gp) continue;
+    if (line.goalie) {
+      goalie = addInto(goalie ?? {}, line, GOALIE_KEYS);
+      // A goalie's points live on the same merged line.
+      if (line.pts) skater = addInto(skater ?? {}, {...line, gp: 0}, SKATER_KEYS);
+    } else {
+      skater = addInto(skater ?? {}, line, SKATER_KEYS);
+    }
+  }
+  if (goalie) goalie.svPct = goalie.sa ? goalie.sv / goalie.sa : null;
+  return {skater, goalie};
+};
+
+/**
+ * Season history grouped by league, newest league and season first.
+ * Each group: {league, leagueName, rows, skaterRows, goalieRows, gp, pts,
+ * seasonCount, tournamentCount}. A row is one season/team entry with its
+ * added-up skater and goalie lines; rows without stats count as skater rows.
+ */
+const historyByLeague = seasons => {
+  const groups = new Map();
+  for (const s of [...seasons].sort((a, b) => b.sortOrder - a.sortOrder)) {
+    const key = s.league ?? 'Other';
+    if (!groups.has(key)) groups.set(key, {league: key, leagueName: LEAGUE_NAMES[key] ?? key, rows: []});
+    groups.get(key).rows.push(s);
+  }
+  return [...groups.values()].map(g => {
+    const gp = g.rows.reduce((n, r) => n + (r.total.goalie?.gp ?? r.total.skater?.gp ?? 0), 0);
+    const pts = g.rows.reduce((n, r) => n + (r.total.skater?.pts ?? 0), 0);
+    return {
+      ...g,
+      skaterRows: g.rows.filter(r => r.total.skater?.gp || !r.total.goalie),
+      goalieRows: g.rows.filter(r => r.total.goalie),
+      gp,
+      pts,
+      seasonCount: new Set(g.rows.map(r => r.season)).size,
+      tournamentCount: g.rows.filter(r => r.isTournament).length
+    };
+  });
+};
+
+/**
+ * Career totals from a player's season stat lines.
+ * Returns null when the player has no stats on record.
+ *   gp / skater / goalie   totals across every game on record
+ *   byKind                 {league, playoffs, tournament} -> {gp, skater, goalie}
+ *   seasons                number of seasons/events with at least one game
+ *   first / last           names of the first and last season with stats
+ */
+/** Calendar years a player's seasons cover: "2022-2026", or "2024" alone. */
+const yearSpan = seasons => {
+  const years = seasons.flatMap(s => (s.season.match(/\d{4}/g) ?? []).map(Number));
+  if (!years.length) return null;
+  const from = Math.min(...years);
+  const to = Math.max(...years);
+  return from === to ? String(from) : `${from}-${to}`;
+};
+
+const careerTotals = seasons => {
+  const withStats = seasons
+    .filter(s => s.stats && Object.values(s.stats).some(l => l.gp))
+    .sort((a, b) => a.sortOrder - b.sortOrder);
+  if (!withStats.length) return null;
+
+  const blank = () => ({gp: 0, skater: null, goalie: null});
+  const career = {...blank(), skaterGp: 0, byKind: {league: blank(), playoffs: blank(), tournament: blank()}};
+  const add = (bucket, line) => {
+    bucket.gp += line.gp ?? 0;
+    bucket.skater = addInto(bucket.skater ?? {}, line, SKATER_KEYS);
+    if (line.goalie) bucket.goalie = addInto(bucket.goalie ?? {}, line, GOALIE_KEYS);
+  };
+  for (const s of withStats) {
+    for (const [type, line] of Object.entries(s.stats)) {
+      if (!line.gp) continue;
+      const kind = TOURNAMENT_SEASON.test(s.season) || type === 'other'
+        ? 'tournament'
+        : type === 'playoffs' ? 'playoffs' : 'league';
+      add(career, line);
+      add(career.byKind[kind], line);
+      if (!line.goalie) career.skaterGp += line.gp;
+    }
+  }
+  for (const b of [career, ...Object.values(career.byKind)]) {
+    if (b.goalie) b.goalie.svPct = b.goalie.sa ? b.goalie.sv / b.goalie.sa : null;
+  }
+  // A goalie's skater line is mostly zeros; only keep it if they scored.
+  if (career.goalie && !career.skater.pts) career.skater = null;
+
+  return {
+    ...career,
+    // Goalie pages lead with save percentage; everyone else with points.
+    primaryRole: career.goalie && career.goalie.gp >= career.skaterGp ? 'goalie' : 'skater',
+    seasons: withStats.length,
+    // Leagues with stats on record, oldest first ("ATT MHSHL", "TSHL")
+    leagues: [...new Set(withStats.map(s => s.league).filter(Boolean))],
+    first: withStats[0].seasonName,
+    last: withStats.at(-1).seasonName
+  };
+};
 
 export default function () {
   const seasonRecords = parseCSV(readFileSync('./sources/seasons.csv', 'latin1'));
@@ -19,7 +156,17 @@ export default function () {
   const activeSeasonId = seasonRecords.find(s => s.active?.toLowerCase() === 'true')?.id;
 
   const playerRecords = parseCSV(readFileSync('./sources/players.csv', 'latin1'));
+  const seasonLinks = loadSeasonLinks();
   const rosterRecords = parseCSV(readFileSync('./sources/roster.csv', 'latin1'));
+  const stats = {};
+  for (const r of parseCSV(readFileSync('./sources/stats.csv', 'latin1'))) {
+    const key = `${r.player_id}|${r.season}|${r.team}`;
+    const line = statLine(r);
+    const bucket = (stats[key] ??= {});
+    // A goalie's skater line (points) and goalie line share a key; merge them.
+    const prev = bucket[r.game_type] ?? {};
+    bucket[r.game_type] = {...prev, ...Object.fromEntries(Object.entries(line).filter(([, v]) => v !== null))};
+  }
 
   return playerRecords.map(p => {
     const seasons = rosterRecords
@@ -29,14 +176,27 @@ export default function () {
         seasonName: seasonMap[r.season]?.name ?? r.season,
         sortOrder: seasonMap[r.season]?.sortOrder ?? 0,
         team: r.team,
+        league: seasonRecords.find(x => x.id === r.season)?.league_short || null,
+        // "Varsity", or "JV" / "Scholastic" depending on that season's league
+        teamLabel: r.team === 'varsity'
+          ? 'Varsity'
+          : jvLabel(seasonRecords.find(x => x.id === r.season)?.league_short),
         number: parseInt(r.jersey_number) || null,
         captain: orNull(r.captain), // "C", "A", or null
         // Position/school can change season to season — roster.csv only
         // carries a value when it differs from the player's usual one, so
         // fall back to the players.csv identity fields when blank.
         position: orNull(r.position) ?? orNull(p.position),
-        school: orNull(r.school) ?? orNull(p.school)
-      }));
+        school: orNull(r.school) ?? orNull(p.school),
+        // {regular, playoffs, other} stat lines for this season/team, if any
+        stats: stats[`${p.id}|${r.season}|${r.team}`] ?? null,
+        // Leveling festivals, City Championships, Texas Cup and TSHL leveling
+        isTournament: TOURNAMENT_SEASON.test(r.season) || /-tshl-leveling$/.test(r.season)
+      }))
+      .map(s => ({...s, total: seasonTotals(s.stats)}));
+
+    // HockeyShift gives a player a new person id most seasons; keep them all.
+    const leaguePlayerIds = (p.league_player_ids || '').split(';').filter(Boolean);
 
     const currentEntry = seasons.find(s => s.season === activeSeasonId) ?? null;
     const lastEntry = seasons.at(-1) ?? null;
@@ -68,6 +228,14 @@ export default function () {
       shoots: orNull(p.shoots),
       school: orNull(p.school),
       headshot: imagePath(p.headshot),
+      // Player page photos: a plain 2:3 portrait (cropped to fill, aimed by
+      // photo_focus) and a wide background photo for the maroon band
+      // (hero_focus aims the crop). Without a portrait the page shows the
+      // headshot/player card whole; without a hero photo the band stays plain.
+      portrait: imagePath(p.portrait),
+      photoFocus: orNull(p.photo_focus),
+      heroPhoto: imagePath(p.hero_photo),
+      heroFocus: orNull(p.hero_focus),
       college: orNull(p.college),
       collegeHockey: orNull(p.college_hockey),
       collegeHockeyLevel: orNull(p.college_hockey_level),
@@ -85,7 +253,41 @@ export default function () {
       team: currentEntry?.team ?? lastEntry?.team ?? null,
       number: currentEntry?.number ?? lastEntry?.number ?? null,
       captain: currentEntry?.captain ?? null, // current season captain designation
-      seasons
+      positionLabel: POSITION_LABELS[orNull(p.position)] ?? null,
+      // Short bio written by the player or family (players.csv `bio`)
+      bio: orNull(p.bio),
+      // Social links show only when the player has opted in (`show_socials`).
+      socials: p.show_socials?.toLowerCase() === 'true'
+        ? [
+            ['Instagram', p.instagram && `https://instagram.com/${p.instagram.replace(/^@/, '')}`],
+            ['X', p.twitter && `https://x.com/${p.twitter.replace(/^@/, '')}`],
+            ['Facebook', orNull(p.facebook)],
+            ['LinkedIn', orNull(p.linkedin)],
+            ['Website', orNull(p.website)]
+          ].filter(([, url]) => url).map(([label, url]) => ({label, url}))
+        : [],
+      currentTeamLabel: currentEntry?.teamLabel ?? null,
+      // Last team played for ("Varsity", "JV", "Scholastic") and the calendar
+      // years of their seasons ("2022-2026"), for the database and alumni lists.
+      lastTeamLabel: (currentEntry ?? lastEntry)?.teamLabel ?? null,
+      yearsPlayed: yearSpan(seasons),
+      currentSeasonName: currentEntry?.seasonName ?? null,
+      seasons,
+      history: historyByLeague(seasons),
+      career: careerTotals(seasons),
+      // Outside links that name this player (sources/season-links.csv)
+      links: seasonLinks.filter(l => l.players.includes(slugify(`${p.first_name} ${p.last_name}`))),
+      leaguePlayerIds,
+      // Outside hockey profiles (full URLs in players.csv), in display order.
+      hockeyProfiles: [
+        ['Elite Prospects', p.eliteprospects],
+        ['GRAET', p.graet],
+        ['ACHA', p.acha]
+      ].filter(([, url]) => orNull(url)).map(([label, url]) => ({label, url: url.trim()})),
+      // Newest archive profile (ATT MHSHL); older ids stay in leaguePlayerIds.
+      leagueProfileUrl: leaguePlayerIds.length
+        ? leagueUrl('ATT MHSHL', '31', `player/${leaguePlayerIds.at(-1)}`)
+        : null
     };
   }).filter(p => p.listed);
 }

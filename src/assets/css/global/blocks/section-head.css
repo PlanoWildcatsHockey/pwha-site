@@ -1,0 +1,82 @@
+/* Section heading row on player and season pages: a big italic heading on
+   the left, a short note or staff line on the right, over a thick maroon
+   rule. And the jump bar (Varsity / JV / Stories / League links). */
+
+.section-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: var(--space-2xs) var(--space-s);
+  padding-block-end: var(--space-xs);
+  border-block-end: var(--space-2xs) solid var(--color-primary);
+}
+
+.section-head :is(h2, h3) {
+  font-size: var(--size-step-3);
+  line-height: 1;
+}
+
+.section-head__note {
+  font-size: var(--size-step-min-2);
+  color: var(--color-text-accent);
+}
+
+/* Subheading inside a section ("Skaters", "Results", "TSHL"). */
+.section-subhead {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: var(--space-3xs) var(--space-s);
+}
+
+.section-subhead :is(h3, h4) {
+  font-family: var(--font-condensed);
+  font-style: normal;
+  font-weight: var(--font-bold);
+  font-size: var(--size-step-1);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.section-subhead__note {
+  font-size: var(--size-step-min-2);
+  color: var(--color-text-accent);
+}
+
+.jump-nav {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-xs);
+}
+
+.jump-nav__label {
+  font-family: var(--font-condensed);
+  font-weight: var(--font-bold);
+  font-size: var(--size-step-min-2);
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--color-text-accent);
+}
+
+.jump-nav a {
+  display: inline-flex;
+  align-items: center;
+  min-block-size: 2.75rem;
+  padding-inline: var(--space-s);
+  border: 2px solid var(--color-text);
+  color: var(--color-text);
+  font-weight: var(--font-bold);
+  font-size: var(--size-step-min-2);
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  text-decoration: none;
+}
+
+.jump-nav a:hover {
+  background: var(--color-primary-surface);
+  border-color: var(--color-primary-surface);
+  color: var(--color-light);
+}

@@ -1,0 +1,126 @@
+/* Side card: About, Profiles & links, In the news on player pages; league
+   links and next-game on season pages. White panel with a maroon top edge.
+
+   <section class="side-card flow"><h2 class="side-card__title">About</h2>…</section> */
+
+.side-card {
+  --flow-space: var(--space-s);
+  padding: var(--space-m);
+  background: var(--color-bg);
+  border: 1px solid var(--color-bg-accent-2);
+  border-block-start: var(--space-2xs) solid var(--color-primary);
+}
+
+.side-card__title {
+  font-family: var(--font-condensed);
+  font-style: normal;
+  font-weight: var(--font-bold);
+  font-size: var(--size-step-0);
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+.side-card__body {
+  font-size: var(--size-step-min-1);
+  line-height: 1.6;
+}
+
+/* Stack of bordered full-width links (hockey profiles, socials). */
+.link-list {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-xs);
+  padding: 0;
+  margin: 0;
+  list-style: none;
+}
+
+.link-list a {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-s);
+  min-block-size: 2.75rem;
+  padding-inline: var(--space-s);
+  border: 2px solid var(--color-text);
+  color: var(--color-text);
+  font-weight: var(--font-bold);
+  font-size: var(--size-step-min-1);
+  text-decoration: none;
+}
+
+.link-list a:hover {
+  background: var(--color-bg-accent);
+}
+
+/* Row of bordered links (league links on season pages). */
+.link-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-xs);
+}
+
+.link-row a {
+  display: inline-flex;
+  align-items: center;
+  min-block-size: 2.75rem;
+  padding-inline: var(--space-s);
+  border: 2px solid var(--color-text);
+  color: var(--color-text);
+  font-weight: var(--font-bold);
+  font-size: var(--size-step-min-2);
+  text-decoration: none;
+}
+
+.link-row a:hover {
+  background: var(--color-bg-accent);
+}
+
+.link-groups {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-s) var(--space-xl);
+}
+
+.link-groups__label {
+  display: block;
+  margin-block-end: var(--space-2xs);
+  font-size: var(--size-step-min-2);
+  font-weight: var(--font-bold);
+  color: var(--color-text-accent);
+}
+
+/* Next game on a current season page. */
+.next-up {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-xs) var(--space-m);
+  padding: var(--space-s-m);
+  background: var(--color-primary-surface);
+  color: var(--color-light);
+}
+
+.next-up__label {
+  font-family: var(--font-condensed);
+  font-weight: var(--font-bold);
+  font-size: var(--size-step-min-2);
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--color-tertiary);
+}
+
+.next-up__opponent {
+  font-family: var(--font-display);
+  font-style: italic;
+  font-weight: var(--font-extra-bold);
+  font-size: var(--size-step-2);
+  line-height: 1.1;
+  text-transform: uppercase;
+}
+
+.next-up__when {
+  font-size: var(--size-step-min-1);
+  color: var(--color-maroon-200);
+}

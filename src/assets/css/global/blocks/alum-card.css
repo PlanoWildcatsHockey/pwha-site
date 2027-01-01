@@ -1,0 +1,91 @@
+/* Alumni list: one card per player, photo (or initials) beside the name,
+   position/number/team and a career line. The whole card is the link.
+   data-memorial gives the In Memoriam cards a silver edge. */
+
+.alum-card {
+  display: flex;
+  align-items: center;
+  gap: var(--space-s);
+  block-size: 100%;
+  box-sizing: border-box;
+  padding: var(--space-s);
+  background: var(--color-bg);
+  border: 1px solid var(--color-bg-accent-2);
+  border-inline-start: var(--space-2xs) solid var(--color-primary);
+  color: var(--color-text);
+  text-decoration: none;
+}
+
+.alum-card[data-memorial] {
+  border-inline-start-color: var(--color-tertiary);
+}
+
+.alum-card:hover .alum-card__name {
+  text-decoration: underline;
+}
+
+.alum-card__avatar {
+  flex: none;
+  display: grid;
+  place-items: center;
+  inline-size: 4rem;
+  aspect-ratio: 1;
+  overflow: hidden;
+  background: var(--color-primary-surface);
+  color: var(--color-light);
+  font-family: var(--font-condensed);
+  font-weight: var(--font-bold);
+  font-size: var(--size-step-1);
+}
+
+.alum-card__avatar picture {
+  display: contents;
+}
+
+.alum-card__photo {
+  inline-size: 100%;
+  block-size: 100%;
+  object-fit: cover;
+  /* Player cards carry the name across the top; aim at the face. */
+  object-position: 50% 30%;
+}
+
+.alum-card__text {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3xs);
+  min-inline-size: 0;
+}
+
+.alum-card__name {
+  font-weight: var(--font-bold);
+  font-size: var(--size-step-0);
+  line-height: 1.2;
+}
+
+.alum-card__meta {
+  font-size: var(--size-step-min-2);
+  letter-spacing: 0.04em;
+  color: var(--color-text-accent);
+}
+
+.alum-card__stats {
+  font-size: var(--size-step-min-1);
+}
+
+/* Current / Alumni tag in the player database. */
+.status-tag {
+  display: inline-block;
+  padding: 0 var(--space-2xs);
+  border: 1px solid var(--color-text-accent);
+  font-size: var(--size-step-min-2);
+  font-weight: var(--font-bold);
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+.status-tag[data-status='current'] {
+  background: var(--color-primary-surface);
+  border-color: var(--color-primary-surface);
+  color: var(--color-light);
+}

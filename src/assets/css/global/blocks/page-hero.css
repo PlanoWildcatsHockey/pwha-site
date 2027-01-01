@@ -1,0 +1,230 @@
+/* Page hero: the maroon band at the top of player and season pages.
+   Kicker (silver, spaced caps), a big italic title with an optional jersey
+   number, pill tags, optional links row, and a photo on the right. Ends in
+   a silver stripe that runs most of the way across, like a blue line.
+
+   <section class="page-hero">
+     <div class="wrapper"><div class="page-hero__inner">
+       <div class="page-hero__text">…</div>
+       <div class="page-hero__media">…</div>
+     </div></div>
+   </section> */
+
+.page-hero {
+  position: relative;
+  background: var(--color-primary-surface);
+  color: var(--color-light);
+}
+
+/* Optional background photo (player pages: players.csv hero_photo). It
+   fills the band at any width, aimed by --hero-focus, under an 80% maroon
+   wash like the homepage hero so the white and silver text stay readable. */
+.page-hero__backdrop {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+}
+
+.page-hero__backdrop img {
+  inline-size: 100%;
+  block-size: 100%;
+  object-fit: cover;
+  object-position: var(--hero-focus, center);
+}
+
+.page-hero__backdrop::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: color-mix(in oklab, var(--color-primary-surface) 80%, transparent);
+}
+
+.page-hero > .wrapper,
+.page-hero::after {
+  position: relative;
+}
+
+.page-hero[data-photo] .page-hero__inner {
+  padding-block-start: var(--space-2xl);
+}
+
+
+.page-hero::after {
+  content: '';
+  display: block;
+  block-size: var(--space-xs);
+  background: linear-gradient(90deg, var(--color-tertiary) 0 72%, var(--color-maroon-900) 72% 100%);
+}
+
+.page-hero__inner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: var(--space-l-xl);
+  padding-block: var(--space-xl) var(--space-l);
+}
+
+.page-hero__text {
+  flex: 999 1 30rem;
+  min-inline-size: 0;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-s-m);
+}
+
+.page-hero__kicker {
+  font-family: var(--font-condensed);
+  font-weight: var(--font-bold);
+  font-size: var(--size-step-min-1);
+  letter-spacing: 0.24em;
+  text-transform: uppercase;
+  color: var(--color-tertiary);
+}
+
+.page-hero__heading {
+  display: flex;
+  align-items: flex-end;
+  gap: var(--space-s-m);
+}
+
+.page-hero__number {
+  font-family: var(--font-condensed);
+  font-style: italic;
+  font-weight: var(--font-extra-bold);
+  font-size: var(--size-step-6);
+  line-height: 0.8;
+  color: var(--color-tertiary);
+}
+
+.page-hero__title {
+  font-size: var(--size-step-6);
+  line-height: 0.9;
+  letter-spacing: -0.02em;
+  color: var(--color-light);
+}
+
+.page-hero__pronunciation {
+  font-size: var(--size-step-min-1);
+  color: var(--color-maroon-200);
+}
+
+.page-hero__pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-xs);
+  padding: 0;
+  margin: 0;
+  list-style: none;
+}
+
+.page-hero__pill {
+  padding: var(--space-2xs) var(--space-s);
+  border: 2px solid color-mix(in oklab, var(--color-light) 55%, transparent);
+  font-family: var(--font-display);
+  font-size: var(--size-step-min-2);
+  font-weight: var(--font-bold);
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+.page-hero__pill[data-variant='silver'] {
+  background: var(--color-tertiary);
+  border-color: var(--color-tertiary);
+  color: var(--color-maroon-900);
+}
+
+.page-hero__meta {
+  font-size: var(--size-step-min-1);
+  color: var(--color-maroon-200);
+}
+
+.page-hero__links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2xs) var(--space-l);
+  font-size: var(--size-step-min-1);
+}
+
+.page-hero__links a {
+  color: var(--color-maroon-200);
+}
+
+.page-hero__links a:hover {
+  color: var(--color-light);
+}
+
+/* Photo on the right: a player portrait (always 2:3, cropped to fill and
+   aimed by --photo-focus), a player card (shown whole at its own shape),
+   or a season photo (landscape). */
+.page-hero__media {
+  flex: 1 1 12rem;
+  max-inline-size: 13rem;
+  box-shadow: var(--space-xs) var(--space-xs) 0 var(--color-maroon-900);
+}
+
+.page-hero__media--portrait {
+  flex: 0 0 auto;
+  inline-size: clamp(11.25rem, 28vw, 16.25rem);
+  max-inline-size: none;
+  aspect-ratio: 2 / 3;
+  overflow: hidden;
+}
+
+.page-hero__media--portrait img {
+  block-size: 100%;
+  object-fit: cover;
+  object-position: var(--photo-focus, center);
+}
+
+.page-hero__media--card {
+  flex: 0 0 auto;
+  inline-size: clamp(9rem, 22vw, 12.5rem);
+  max-inline-size: none;
+}
+
+.page-hero__media--landscape {
+  flex: 999 1 24rem;
+  max-inline-size: 40rem;
+}
+
+.page-hero__media img {
+  display: block;
+  inline-size: 100%;
+  block-size: auto;
+}
+
+/* A pill can be a link (list pages: "12 current", "Player database"). */
+.page-hero__pill:has(a) {
+  padding: 0;
+}
+
+.page-hero__pill a {
+  display: block;
+  padding: var(--space-2xs) var(--space-s);
+  color: inherit;
+  text-decoration: none;
+}
+
+.page-hero__pill:has(a):hover {
+  background: var(--color-light);
+  color: var(--color-primary-surface);
+}
+
+/* Player nickname ("Fearless Fowler"): a silver tag tilted like a bit of
+   stick tape under the name. players.csv `nickname`. */
+.page-hero__nickname {
+  align-self: flex-start;
+  padding: var(--space-3xs) var(--space-s);
+  background: var(--color-tertiary);
+  color: var(--color-maroon-900);
+  font-family: var(--font-condensed);
+  font-style: italic;
+  font-weight: var(--font-extra-bold);
+  font-size: var(--size-step-1);
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  line-height: 1.2;
+  rotate: -2deg;
+  box-shadow: var(--space-3xs) var(--space-3xs) 0 var(--color-maroon-900);
+}
