@@ -236,7 +236,6 @@ export default function () {
       photoFocus: orNull(p.photo_focus),
       heroPhoto: imagePath(p.hero_photo),
       heroFocus: orNull(p.hero_focus),
-      heroCredit: orNull(p.hero_credit),
       college: orNull(p.college),
       collegeHockey: orNull(p.college_hockey),
       collegeHockeyLevel: orNull(p.college_hockey_level),

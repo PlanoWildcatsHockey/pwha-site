@@ -151,8 +151,8 @@ When the new hockey logo arrives:
   fixed 2:3, cropped to fill and aimed by `photo_focus` (e.g. `50% 20%`).
   Without one the page shows `headshot` (usually the 1:2 player card) whole,
   since cropping a card cuts its name and logo. `hero_photo` is a background
-  for the maroon band under an 80% wash, aimed by `hero_focus`, with
-  `hero_credit` shown small in the band. Specs: portrait at least
+  for the maroon band under an 80% wash, aimed by `hero_focus` (no credit
+  line; the user decided against it). Specs: portrait at least
   1000 x 1500; background landscape, at least 2400 px wide, player in the
   right half (the name sits on the left). Mockups: the "Player photo hero"
   section of the design canvas.

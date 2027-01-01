@@ -48,12 +48,6 @@
   padding-block-start: var(--space-2xl);
 }
 
-.page-hero__credit {
-  margin: 0;
-  padding-block-end: var(--space-xs);
-  font-size: var(--size-step-min-2);
-  color: var(--color-maroon-200);
-}
 
 .page-hero::after {
   content: '';
