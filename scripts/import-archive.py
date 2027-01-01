@@ -43,9 +43,15 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 SRC = ROOT / 'sources'
-ARCHIVE = SRC / 'archive' / 'att-mhshl-plano-senior.txt'
+# One dump per league. A file may start with "L|<league_short>|<league_id>";
+# without it the file is ATT MHSHL.
+ARCHIVES = [SRC / 'archive' / 'att-mhshl-plano-senior.txt',
+            SRC / 'archive' / 'tshl-plano-senior.txt']
 
-LEAGUE = ('AT&T Metro High School Hockey League', 'ATT MHSHL', '31')
+LEAGUES = {
+    'ATT MHSHL': ('AT&T Metro High School Hockey League', 'ATT MHSHL', '31'),
+    'TSHL': ('Texas Scholastic Hockey League', 'TSHL', '3964'),
+}
 
 # Archive season id -> archive season name (from the league's season filter).
 ARCHIVE_SEASONS = {
@@ -64,6 +70,8 @@ ARCHIVE_SEASONS = {
     7169: 'Summer 2024', 7752: '2024 Leveling Festival', 7918: '2024-25 Regular Season',
     8461: '2025 City Championships', 8903: 'Summer 2025', 9494: '2025 Leveling Festival',
     9674: '2025-26 Regular Season', 10442: '2026 Texas Cup', 10627: 'Summer 2026',
+    # TSHL (league 3964)
+    11182: '2026 Leveling', 11155: '2026-27 Regular Season',
 }
 
 
@@ -76,6 +84,9 @@ def site_season(archive_name):
     m = re.match(r'Summer (\d{4})$', archive_name)
     if m:
         return f'{m.group(1)}-summer', archive_name
+    m = re.match(r'(\d{4}) Leveling$', archive_name)  # TSHL's pre-season leveling
+    if m:
+        return f'{m.group(1)}-tshl-leveling', f'{m.group(1)} TSHL Leveling'
     m = re.match(r'(\d{4}) (Leveling Festival|City Championships|Texas Cup)$', archive_name)
     if m:
         return f'{m.group(1)}-{m.group(2).lower().replace(" ", "-")}', archive_name
@@ -83,8 +94,9 @@ def site_season(archive_name):
 
 
 def team_slug(team_name):
-    suffix = team_name.rsplit('-', 1)[1]
-    if suffix.startswith('JV') or suffix == 'LJV':
+    # ATT: "Plano Senior-JVB"; TSHL: "Plano Senior VB" / "Plano Senior SB" (Scholastic)
+    suffix = team_name.rsplit('-', 1)[1] if '-' in team_name else team_name.rsplit(' ', 1)[1]
+    if suffix.startswith('JV') or suffix == 'LJV' or suffix.startswith('S'):
         return 'junior-varsity'
     if suffix.startswith('V') or suffix == 'LV':
         return 'varsity'
@@ -139,8 +151,11 @@ def smart_case(s):
 
 
 def parse_player(raw):
-    """'Shelton - U, Joshua' -> dict(first, last, tag)."""
-    last, _, first = raw.partition(',')
+    """'Shelton - U, Joshua' (ATT) or 'Joshua Shelton' (TSHL) -> dict(first, last, tag)."""
+    if ',' in raw:
+        last, _, first = raw.partition(',')
+    else:
+        first, _, last = raw.strip().partition(' ')
     last, first = last.strip(), first.strip()
     tag = None
     m = TAG_RE.search(last)
@@ -166,6 +181,7 @@ def player_key(first, last):
 # Bench staff. Names come as "First Last <cert junk>", sometimes "Last First",
 # and on 2014-16 rosters as "Last AC 123456-4 MD, First".
 COACH_NOTES = {
+    'garrett heinz': 'TSHL lists as Nicholas Heinz',
     'bryce gullah': 'ATT archive spells it Goulah',
     'tyler fulton': 'Listed as Joseph Fulton on some 2016-2019 ATT rosters (same USA Hockey coach number)',
     'michael soulen': 'Listed as Mike Soulen on some ATT rosters',
@@ -176,6 +192,7 @@ COACH_ALIASES = {
     'mike soulen': 'michael soulen',    # same number (467635)
     'mike peirce': 'michael pierce',
     'mike huntting': 'michael huntting',
+    'nicholas heinz': 'garrett heinz',  # TSHL bench name; coaches.csv has Garrett
 }
 REVERSED = {'deraleau derrick', 'johnson garrett', 'wallace eric'}
 ROLE_FIX = {'Assistant Coacg': 'Assistant Coach'}
@@ -238,11 +255,28 @@ def ms_to_min(v):
 # ── Load the archive ──────────────────────────────────────────────────────
 
 def load_archive():
+    """All archive files merged. T rows get the file's league appended.
+    Ids (teams, people, games) are unique across leagues on the platform."""
     A = defaultdict(list)
-    for line in ARCHIVE.read_text(encoding='utf-8').splitlines():
-        if line:
+    for path in ARCHIVES:
+        if not path.exists():
+            continue
+        league = 'ATT MHSHL'
+        fac_offset = len(A['F'])
+        for line in path.read_text(encoding='utf-8').splitlines():
+            if not line:
+                continue
+            if line.startswith('L|'):
+                league = line.split('|')[1]
+                continue
             # Division names can contain "|" ("Varsity | Silver"): T is last-field-greedy.
             f = line.split('|', 4) if line.startswith('T|') else line.split('|')
+            if f[0] == 'T':
+                f.append(league)
+            elif f[0] == 'F':
+                f[1] = str(int(f[1]) + fac_offset)
+            elif f[0] == 'M' and f[13] != '':
+                f[13] = str(int(f[13]) + fac_offset)
             A[f[0]].append(f[1:])
     return A
 
@@ -258,11 +292,11 @@ def main():
     hs_people = {i: n for i, n in A['P']}
 
     teams = {}  # archive team id -> info
-    for tid, sid, name, div in A['T']:
+    for tid, sid, name, div, league in A['T']:
         sid = int(sid)
         season_id, season_name = site_season(ARCHIVE_SEASONS[sid])
         teams[tid] = dict(tid=tid, archive_season=sid, season=season_id, season_name=season_name,
-                          name=name, team=team_slug(name), division=div.replace(' | ', ' ').replace('SIlver', 'Silver'))
+                          name=name, team=team_slug(name), league=league, division=div.replace(' | ', ' ').replace('SIlver', 'Silver'))
 
     # ── Players ──
     p_header, p_rows = read_csv('players.csv')
@@ -432,7 +466,7 @@ def main():
             s_rows.append(r)
             s_by_id[t['season']] = r
             report['new_seasons'].append(t['season'])
-        r[sc['league_name']], r[sc['league_short']], r[sc['league_id']] = LEAGUE
+        r[sc['league_name']], r[sc['league_short']], r[sc['league_id']] = LEAGUES[t['league']]
         r[sc['league_season_id']] = str(t['archive_season'])
         if t['team'] == 'varsity':
             r[sc['division']] = t['division']
@@ -440,14 +474,12 @@ def main():
         else:
             r[sc['jv_division']] = t['division']
             r[sc['jv_team_id']] = t['tid']
-    # Chronological sort order (1997 first, TSHL seasons keep their place last).
-    att = sorted((r for r in s_rows if r[sc['league_short']] == 'ATT MHSHL'),
-                 key=lambda r: first_game.get(r[0], '9999'))
-    for i, r in enumerate(att, start=1):
+    # Chronological sort order by first game (1997 stays first; seasons with no
+    # games on record go last, in their current order).
+    rest = sorted((r for r in s_rows if r[0] != '1997'),
+                  key=lambda r: (first_game.get(r[0], '9999'), int(r[sc['sort_order']] or 0)))
+    for i, r in enumerate(rest, start=1):
         r[sc['sort_order']] = str(i * 10)
-    for r in s_rows:
-        if r[sc['league_short']] not in ('ATT MHSHL',) and r[0] != '1997':
-            r[sc['sort_order']] = str(len(att) * 10 + 10 + int(r[0][:4]) - 2026)
     s_rows.sort(key=lambda r: int(r[sc['sort_order']] or 0))
 
     # ── Games ──

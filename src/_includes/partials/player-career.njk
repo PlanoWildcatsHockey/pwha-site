@@ -1,6 +1,6 @@
 {#
   Career summary for player and alumni profile pages, from `player.career`
-  (players.js: totals of every stat line from the league archive).
+  (players.js: totals of every stat line from the ATT MHSHL and TSHL archives).
   Skaters get GP / G / A / Pts / PIM; goalies get GP / record / SV% / SO.
 #}
 {% set c = player.career %}
@@ -36,7 +36,7 @@
       {% if (k.playoffs.gp or k.tournament.gp) and k.league.gp %}
         {{ k.league.gp }} league{% if k.playoffs.gp %}, {{ k.playoffs.gp }} playoff{% endif %}{% if k.tournament.gp %}, {{ k.tournament.gp }} tournament{% endif %} games.
       {% endif %}
-      ATT MHSHL games on record.
+      From ATT MHSHL and TSHL game records.
     </p>
   </section>
 {% endif %}

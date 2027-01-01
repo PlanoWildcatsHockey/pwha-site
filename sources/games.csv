@@ -705,3 +705,46 @@ season,team,league_game_id,date,time,game_type,home_away,opponent,opponent_team_
 2026-summer,junior-varsity,1247994,2026-07-12,15:00,regular,home,Frisco Black-LJV,667033,6,5,W,TRUE,,,Farmers Branch
 2026-summer,junior-varsity,1248025,2026-07-19,12:45,regular,away,McKinney-LJV,667035,6,5,W,TRUE,TRUE,,McKinney
 2026-summer,varsity,1248030,2026-07-19,14:00,regular,away,Prosper-LV,667005,4,5,L,TRUE,TRUE,,Fifth Third Arena (Frisco)
+2026-tshl-leveling,varsity,1322328,2026-09-12,13:30,other,home,Raiders VB,708050,3,2,W,,,,Plano
+2026-tshl-leveling,junior-varsity,1322314,2026-09-12,17:45,other,away,Northwest SB,708067,0,5,L,,,,Northlake
+2026-tshl-leveling,varsity,1322336,2026-09-12,17:45,other,home,Birdville VB,708032,4,2,W,,,,Richardson
+2026-tshl-leveling,junior-varsity,1322384,2026-09-13,12:45,other,home,Prosper SB,708071,1,8,L,,,,Plano
+2026-tshl-leveling,varsity,1322358,2026-09-13,12:45,other,away,McKinney VB,708044,5,3,W,,,,McKinney
+2026-tshl-leveling,junior-varsity,1322344,2026-09-13,17:00,other,away,Highland Park SB,708061,5,1,W,,,,Farmers Branch
+2026-2027,junior-varsity,1346921,2026-09-27,15:00,regular,home,Denton Co SB,724961,4,2,W,,,,Plano
+2026-2027,varsity,1346892,2026-09-27,19:45,regular,away,Southlake Carroll VB,725009,3,5,L,,,,NYTEX
+2026-2027,junior-varsity,1346923,2026-10-04,15:00,regular,home,Keller SB,724978,4,6,L,,,,Plano
+2026-2027,varsity,1346807,2026-10-04,20:00,regular,away,Frisco VB,724968,,,,,,Not Started,Frisco
+2026-2027,varsity,1346820,2026-10-18,16:15,regular,away,Arlington VB,724952,3,5,L,,,,Mansfield
+2026-2027,junior-varsity,1346911,2026-10-18,17:00,regular,home,Keller SB,724978,0,2,L,,,,Plano
+2026-2027,varsity,1346914,2026-10-25,16:00,regular,home,Birdville VB,724955,4,3,W,,,,Plano
+2026-2027,junior-varsity,1346797,2026-10-25,18:00,regular,away,Denton Co SB,724961,3,4,L,TRUE,,,Farmers Branch
+2026-2027,varsity,1346918,2026-11-01,16:00,regular,home,Mansfield VB,724984,7,6,W,,,,Plano
+2026-2027,junior-varsity,1346800,2026-11-01,16:30,regular,away,Highland Park SB,724973,1,0,W,TRUE,TRUE,,Farmers Branch
+2026-2027,varsity,1346941,2026-11-08,13:30,regular,away,Shreveport VB,725007,7,6,W,,,,Richardson
+2026-2027,junior-varsity,1346782,2026-11-08,16:00,regular,away,Birdville SB,724954,1,7,L,,,,Euless
+2026-2027,varsity,1374459,2026-11-15,16:00,regular,home,McKinney VB,724987,8,0,W,,,,Plano
+2026-2027,junior-varsity,1374454,2026-11-15,16:15,regular,home,Raiders SB,725003,1,6,L,,,,Plano
+2026-2027,varsity,1374348,2026-11-18,21:30,regular,away,Highland Park VB,724974,3,4,L,TRUE,TRUE,,Farmers Branch
+2026-2027,junior-varsity,1374394,2026-11-22,14:30,regular,away,Mansfield SB,724982,4,5,L,,,,Mansfield
+2026-2027,junior-varsity,1374455,2026-11-22,18:30,regular,home,Shreveport SB,725006,0,3,L,,,,Richardson
+2026-2027,varsity,1374460,2026-12-02,19:00,regular,home,Raiders VB,725004,10,8,W,,,,Plano
+2026-2027,junior-varsity,1374473,2026-12-06,14:30,regular,home,Raiders SB,725003,1,3,L,,,,Plano
+2026-2027,varsity,1374461,2026-12-06,14:30,regular,home,Shreveport VB,725007,3,5,L,,,,Euless
+2026-2027,junior-varsity,1374453,2026-12-20,11:00,regular,home,Mansfield SB,724982,3,2,W,,,,Richardson
+2026-2027,junior-varsity,1374525,2026-12-20,17:00,regular,away,Shreveport SB,725006,2,5,L,,,,Richardson
+2026-2027,varsity,1374378,2026-12-20,18:15,regular,away,Keller VB,724979,5,6,L,,,,NYTEX
+2026-2027,varsity,1374457,2027-01-06,21:30,regular,away,Frisco VB,724968,,,,,,Not Started,McKinney
+2026-2027,varsity,1374515,2027-01-10,15:30,regular,away,Raiders VB,725004,,,,,,Not Started,Richardson
+2026-2027,junior-varsity,1374341,2027-01-10,17:00,regular,away,Highland Park SB,724973,,,,,,Not Started,Richardson
+2026-2027,varsity,1374456,2027-01-13,21:30,regular,home,Arlington VB,724952,,,,,,Not Started,Farmers Branch
+2026-2027,junior-varsity,1374236,2027-01-24,17:30,regular,away,Birdville SB,724954,,,,,,Not Started,NYTEX
+2026-2027,varsity,1374421,2027-01-24,18:15,regular,away,McKinney VB,724987,,,,,,Not Started,Richardson
+2026-2027,varsity,1374462,2027-01-31,13:30,regular,home,Tulsa VB,725013,,,,,,Not Started,Plano
+2026-2027,junior-varsity,1374373,2027-01-31,15:00,regular,home,Keller SB,724978,,,,,,Not Started,Plano
+2026-2027,varsity,1374317,2027-02-03,20:45,regular,home,Frisco VB,724968,,,,,,Not Started,Plano
+2026-2027,junior-varsity,1374342,2027-02-07,14:00,regular,away,Highland Park SB,724973,,,,,,Not Started,Richardson
+2026-2027,varsity,1374458,2027-02-07,15:00,regular,home,Highland Park VB,724974,,,,,,Not Started,Plano
+2026-2027,junior-varsity,1374526,2027-02-21,12:30,regular,away,Shreveport SB,725006,,,,,,Not Started,Richardson
+2026-2027,varsity,1374567,2027-02-21,13:30,regular,away,Tulsa VB,725013,,,,,,Not Started,Plano
+2026-2027,junior-varsity,1374452,2027-02-28,14:30,regular,home,Birdville SB,724954,,,,,,Not Started,Plano

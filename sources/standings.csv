@@ -65,3 +65,7 @@ season,team,league_team_id,team_name,division,rank,teams,gp,reg_wins,ot_wins,so_
 2026-texas-cup,varsity,641936,Plano Senior-VS,Silver Division,3,10,3,1,0,0,2,0,3,11,14,16
 2026-summer,junior-varsity,667037,Plano Senior-LJV,Lower JV,8,25,10,2,1,1,6,0,8,41,54,22
 2026-summer,varsity,667004,Plano Senior-LV,Lower Varsity East,8,10,10,2,0,0,7,1,7,30,59,38
+2026-tshl-leveling,junior-varsity,708069,Plano Senior SB,Scholastic Blue,14,17,3,1,0,0,2,0,2,6,14,0
+2026-tshl-leveling,varsity,708047,Plano Senior VB,Varsity Bronze,4,13,3,3,0,0,0,0,6,12,7,4
+2026-2027,junior-varsity,724994,Plano Senior SB,Scholastic Blue Lower,8,8,12,3,0,0,8,1,9,24,45,58
+2026-2027,varsity,724995,Plano Senior VB,Varsity Bronze,6,12,10,5,0,0,4,1,16,53,48,101

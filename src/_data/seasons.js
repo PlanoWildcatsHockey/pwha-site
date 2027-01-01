@@ -53,16 +53,23 @@ const loadGames = (seasonLeague) => {
       gameType: g.game_type,
       gameTypeLabel: GAME_TYPES[g.game_type] ?? g.game_type,
       home: g.home_away === 'home',
-      // Archive names carry a division suffix ("Allen-VS", "McKinney-VAR-Gray");
+      // ATT names carry a division suffix ("Allen-VS", "McKinney-VAR-Gray");
       // drop it for display but keep a trailing team color/number.
-      opponent: g.opponent.replace(/-[A-Z]{1,4}\d?(?:-([A-Za-z0-9]+))?$/, (m, extra) => (extra ? ` ${extra}` : '')),
+      // TSHL names end in a space and a code instead ("Raiders VB", "Denton Co SB").
+      opponent: g.opponent
+        .replace(/-[A-Z]{1,4}\d?(?:-([A-Za-z0-9]+))?$/, (m, extra) => (extra ? ` ${extra}` : ''))
+        .replace(/ [VS][A-Z]{1,3}$/, ''),
       opponentFull: g.opponent,
       goalsFor: num(g.goals_for),
       goalsAgainst: num(g.goals_against),
       result: orNull(g.result),
       overtime: ot && !so,
       shootout: so,
-      status: orNull(g.status),
+      // The league marks unplayed games "Not Started": upcoming if still
+      // ahead at build time (UTC date), otherwise never played (e.g. postponed).
+      status: g.status === 'Not Started'
+        ? (g.date >= new Date().toISOString().slice(0, 10) ? 'Upcoming' : 'Not played')
+        : orNull(g.status),
       facility: orNull(g.facility),
       url: leagueUrl(leagueShort, leagueId, `game/${g.league_game_id}`)
     });

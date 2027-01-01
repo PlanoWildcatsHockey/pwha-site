@@ -73,7 +73,15 @@ hold until they say to start. Plan we agreed on:
   Senior team in the ATT MHSHL archive (starcenter.hockeyshift.com/stats#/31,
   league 31), 2014-15 through Summer 2026, pulled 2026-12-31. Format is
   described at the top of `scripts/import-archive.py`.
-- `python3 scripts/import-archive.py [--apply]` merges it into seasons,
+- `sources/archive/tshl-plano-senior.txt` is the same dump for TSHL (league
+  3964, texasscholastichockeyleague.com): the 2026 TSHL Leveling event and the
+  2026-27 regular season (played and upcoming games), pulled 2026-12-31. Its
+  first line `L|TSHL|3964` tells the importer which league it is. To refresh
+  mid-season, re-pull it the same way (team `scores/table` for played games,
+  `schedule/table` for upcoming) and re-run the importer.
+- TSHL score sheets don't name goalies, so TSHL goalie lines credit every
+  rostered goalie with each game (GP is inflated; W/L/saves are split).
+- `python3 scripts/import-archive.py [--apply]` merges them into seasons,
   players, roster, stats, coaches and coaching-staff CSVs and writes
   `sources/games.csv` and `sources/standings.csv`. It never overwrites values
   already filled in (grad years, schools, captains, photos).
@@ -83,6 +91,8 @@ hold until they say to start. Plan we agreed on:
 - HockeyShift gives players a new person id most seasons; all of them are in
   `players.csv` `league_player_ids`. Name variants are merged via
   `PLAYER_ALIASES` in the script.
+- Unplayed games are "Not Started" in `games.csv`; `seasons.js` shows them as
+  Upcoming or, once the date has passed, Not played.
 - Records on the site come from the league's standings (`standings.csv`);
   forfeits in `games.csv` keep their status but no W/L, because the score
   doesn't say who was awarded the game.

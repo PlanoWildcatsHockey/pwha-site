@@ -275,6 +275,11 @@ coach_id,season,team,role
 6,2026-summer,varsity,Assistant Coach
 7,2026-summer,varsity,Assistant Coach
 8,2026-summer,varsity,Assistant Coach
+8,2026-tshl-leveling,junior-varsity,Head Coach
+7,2026-tshl-leveling,junior-varsity,Assistant Coach
+5,2026-tshl-leveling,varsity,Head Coach
+10,2026-tshl-leveling,varsity,Assistant Coach
+11,2026-tshl-leveling,varsity,Assistant Coach
 8,2026-2027,junior-varsity,Head Coach
 7,2026-2027,junior-varsity,Assistant Coach
 10,2026-2027,junior-varsity,Assistant Coach
