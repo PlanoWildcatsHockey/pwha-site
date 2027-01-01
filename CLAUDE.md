@@ -73,6 +73,9 @@ hold until they say to start. Plan we agreed on:
   gold). The accent token (`Accent` in `src/_data/designTokens/colorsBase.json`)
   is `#c4c4c4`, matched to the school's 2026 logo update (switched from gold
   2026-12-31).
+- Dark mode uses the silver accent as `--color-primary` (headings, links,
+  nav bars), not a light maroon, which turned pink (user decision
+  2027-01-01). Maroon surfaces (page headers, buttons) stay maroon.
 - **Keep the current maroon for now** (`#641529`, from the current hockey
   logo; user decision 2026-12-31). The school's new logo uses a warmer,
   browner maroon. Switch only when the hockey wildcat is redrawn to match.
