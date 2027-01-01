@@ -27,7 +27,9 @@
     <div class="page-hero__inner">
       <div class="page-hero__text">
         <p class="page-hero__kicker">
-          {%- if isAlumni -%}
+          {%- if isFormer -%}
+            Former Plano Wildcat{% if player.gradYear %} · Class of {{ player.gradYear }}{% endif %}
+          {%- elif isAlumni -%}
             Plano Wildcats alumni{% if player.gradYear %} · Class of {{ player.gradYear }}{% endif %}
           {%- else -%}
             Plano Wildcats {{ player.currentTeamLabel or ("Varsity" if player.team == "varsity" else "Scholastic") }}{% if player.currentSeasonName %} · {{ player.currentSeasonName }}{% endif %}
@@ -152,7 +154,9 @@
     </div>
 
     <p>
-      {% if isAlumni %}
+      {% if isFormer %}
+        <a href="/players/">&larr; Back to the Player Database</a>
+      {% elif isAlumni %}
         <a href="/history/alumni/">&larr; Back to alumni</a>
       {% else %}
         <a href="/teams/{{ player.team }}/">&larr; Back to the {{ "Varsity" if player.team == "varsity" else "Scholastic" }} roster</a>

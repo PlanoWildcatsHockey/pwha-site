@@ -72,9 +72,10 @@ layout: base
                   <td class="stats-table__wide">{{ p.lastTeamLabel or "—" }}</td>
                   <td class="stats-table__n">{{ p.career.gp if p.career else "—" }}</td>
                   <td class="stats-table__n stats-table__key">{{ p.career.skater.pts if p.career and p.career.skater else "—" }}</td>
-                  <td data-sort="{{ '1' if p.status == 'current' else ('2' if p.status == 'alumni' else '') }}">
+                  <td data-sort="{{ '1' if p.status == 'current' else ('2' if p.status == 'alumni' else '3') }}">
                     {% if p.status == "current" %}<span class="status-tag" data-status="current">Current</span>
                     {% elif p.status == "alumni" %}<span class="status-tag">Alumni</span>
+                    {% elif p.status == "former" %}<span class="status-tag" data-status="former">Former</span>
                     {% else %}—{% endif %}
                   </td>
                 </tr>

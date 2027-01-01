@@ -1,0 +1,15 @@
+---
+layout: base
+pagination:
+  data: formerPlayers
+  size: 1
+  alias: player
+permalink: "players/{{ player.slug }}/index.html"
+eleventyComputed:
+  title: "{{ player.name }} — Plano Wildcats"
+  description: "{{ player.name }}, former Plano Wildcats Hockey player."
+---
+
+{% set isAlumni = true %}
+{% set isFormer = true %}
+{% include "partials/player-page.njk" %}
