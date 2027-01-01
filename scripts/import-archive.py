@@ -18,6 +18,13 @@ from the league's public stats site (starcenter.hockeyshift.com/stats#/31) on
   C|team_id|name|role                 bench staff (or, on 2014-2016 teams, the
                                       whole roster: "Last, First @id|#")
   M|team_id|game_id|date|time|gt|opp_id|H/A|gf|ga|status|ot|so|facility_idx
+  Z|team_id|game_id|player_id|#|decision|sa|ga|sv|mp   goalie line from one game's
+                                      Team Stats tab (TSHL). The league's season
+                                      totals credit every dressed goalie with a
+                                      game; a goalie only played if mp > 0, so
+                                      Z lines, where present, set goalie GP.
+  Y|team_id|player_id|game_id,game_id,...   the same for ATT, compacted: the
+                                      games where that goalie logged minutes.
 
 game_type: R = regular season, P = playoffs, E = other (festival seeding).
 
@@ -373,10 +380,40 @@ def main():
         member(row, t, num, pos)
         stat_lines.append([row[col['id']], t['season'], t['team'], {'R': 'regular', 'P': 'playoffs'}.get(gt, 'other'),
                            gp, g, a, str(int(g) + int(a)), ms_to_min(pim), ppg, shg, gwg] + [''] * 8)
+    goalie_real = {}  # (player row id, season, team, game_type) -> games in net
+    # Goalie games actually played, from per-game lines: (team, player, gt) -> n
+    game_type = {gid: gt for tid, gid, date, time, gt, *_ in A['M']}
+    teams_with_z = {z[0] for z in A['Z']} | {y[0] for y in A['Y']}
+    played = Counter((tid, pid, game_type.get(gid, ''))
+                     for tid, gid, pid, num, dec, zsa, zga, zsv, zmp in A['Z']
+                     if ms_to_min(zmp) not in ('', '0'))
+    for tid, pid, gids in A['Y']:
+        for gid in gids.split(','):
+            played[(tid, pid, game_type.get(gid, ''))] += 1
+    # Only trust a team's sheets if nearly every scored game has a goalie with
+    # minutes; some old sheets never recorded goalie minutes at all.
+    scored = Counter(m[0] for m in A['M'] if m[7] != '' and m[9] != 'Forfeit')
+    appearances = Counter()
+    for (tid, _, _), n in played.items():
+        appearances[tid] += n
+    for tid in list(teams_with_z):
+        if appearances[tid] < 0.9 * scored[tid]:
+            teams_with_z.discard(tid)
+            report['goalie_gp'].append(f"{teams[tid]['season']} {teams[tid]['team']}: sheets incomplete "
+                                       f"({appearances[tid]} goalie appearances, {scored[tid]} games); kept league GP")
     for tid, gt, hsid, num, gp, w, l, tt, otl, sa, ga, so, mp, pim, g, a in A['G']:
         t = teams[tid]
         if is_staff(hsid):
             continue
+        if tid in teams_with_z:
+            real = str(played[(tid, hsid, gt)])
+            if real != gp:
+                report['goalie_gp'].append(f"{t['season']} {t['team']} #{num}: league {gp}, played {real}")
+            gp = real
+            goalie_real[(resolve(hsid)[col['id']], t['season'], t['team'],
+                         {'R': 'regular', 'P': 'playoffs'}.get(gt, 'other'))] = gp
+            if gp == '0':
+                continue
         row = resolve(hsid)
         member(row, t, num, 'G')
         sv = str(int(sa) - int(ga)) if sa and ga else ''
@@ -404,9 +441,14 @@ def main():
     # Skater stat lines for goalies duplicate their goalie lines; keep both
     # (the archive lists goalies in both tables) but drop the skater copy
     # when it has no points and the player has a goalie line.
-    goalie_keys = {(r[0], r[1], r[2], r[3]) for r in stat_lines if r[12] != ''}
+    goalie_keys = {(r[0], r[1], r[2], r[3]) for r in stat_lines if r[12] != ''} | set(goalie_real)
     stat_lines = [r for r in stat_lines
                   if not (r[12] == '' and (r[0], r[1], r[2], r[3]) in goalie_keys and r[7] == '0')]
+    # A goalie's skater copy that kept points gets the corrected games too.
+    for r in stat_lines:
+        k = (r[0], r[1], r[2], r[3])
+        if r[12] == '' and k in goalie_real and goalie_real[k] != '0':
+            r[4] = goalie_real[k]
 
     # Prefer the most common proper spelling for new players
     for key, c in seen_spellings.items():
@@ -556,6 +598,8 @@ def main():
     print(f"teams: {len(teams)}  games: {len(g_rows)}  standings: {len(st_rows)}  stat lines: {len(stat_lines)}")
     print(f"players: {len(p_rows)} total, {len(report['new_players'])} new; roster rows added: {added_roster}")
     print(f"seasons added: {len(report['new_seasons'])}; coaches added: {report['new_coaches']}")
+    for line in report['goalie_gp']:
+        print('goalie GP from game sheets:', line)
     if report['unlinked_stats']:
         print('stat lines with no player link:', report['unlinked_stats'])
 

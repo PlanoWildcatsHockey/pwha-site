@@ -79,8 +79,11 @@ hold until they say to start. Plan we agreed on:
   first line `L|TSHL|3964` tells the importer which league it is. To refresh
   mid-season, re-pull it the same way (team `scores/table` for played games,
   `schedule/table` for upcoming) and re-run the importer.
-- TSHL score sheets don't name goalies, so TSHL goalie lines credit every
-  rostered goalie with each game (GP is inflated; W/L/saves are split).
+- Both leagues' season stats credit every dressed goalie with a game played.
+  The dumps also carry each game's goalie lines (`Z` for TSHL, compacted `Y`
+  for ATT, from the game page's Team Stats tab, `partials/stats/game/team-stats`),
+  and the importer sets goalie GP to the games where that goalie logged
+  minutes. W/L, shots and saves stay as the league reports them.
 - `python3 scripts/import-archive.py [--apply]` merges them into seasons,
   players, roster, stats, coaches and coaching-staff CSVs and writes
   `sources/games.csv` and `sources/standings.csv`. It never overwrites values
