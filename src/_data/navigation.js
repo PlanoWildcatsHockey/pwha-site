@@ -23,6 +23,8 @@ export default {
       submenu: [
         {text: 'Our story', url: '/history/'},
         {text: 'Seasons', url: '/history/seasons/'},
+        {text: 'Championships', url: '/history/championships/'},
+        {text: 'All-time leaders', url: '/history/leaders/'},
         {text: 'Alumni', url: '/history/alumni/'}
       ]
     },
@@ -53,6 +55,8 @@ export default {
         {text: 'Teams', url: '/teams/'},
         {text: 'Player Database', url: '/players/'},
         {text: 'History', url: '/history/'},
+        {text: 'Championships', url: '/history/championships/'},
+        {text: 'All-time leaders', url: '/history/leaders/'},
         {text: 'Search', url: '/search/'}
       ]
     },

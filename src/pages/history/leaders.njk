@@ -1,0 +1,143 @@
+---
+title: All-time leaders
+permalink: /history/leaders/index.html
+description: Plano Wildcats hockey all-time leaders and single-season records, from every game in the league archives since 2014-15.
+layout: base
+---
+
+{#
+  Career leaders count every game on record (league, playoff and
+  tournament, ATT MHSHL and TSHL). Single-season records count league
+  seasons only. Ties share a place. Filters: src/_config/filters/records.js.
+#}
+{% set skaterCareer = [
+  {title: "Points", path: "skater.pts"},
+  {title: "Goals", path: "skater.g"},
+  {title: "Assists", path: "skater.a"},
+  {title: "Games played", path: "gp"},
+  {title: "Power-play goals", path: "skater.ppg"},
+  {title: "Short-handed goals", path: "skater.shg"},
+  {title: "Game-winning goals", path: "skater.gwg"},
+  {title: "Penalty minutes", path: "skater.pim"}
+] %}
+{% set goalieCareer = [
+  {title: "Wins", path: "goalie.w"},
+  {title: "Save percentage", path: "goalie.svPct", minGp: 20, note: "Minimum 20 games", pct: true},
+  {title: "Shutouts", path: "goalie.so"},
+  {title: "Saves", path: "goalie.sv"},
+  {title: "Games in goal", path: "goalie.gp"}
+] %}
+{% set seasonRecords = [
+  {title: "Points", path: "skater.pts"},
+  {title: "Goals", path: "skater.g"},
+  {title: "Assists", path: "skater.a"},
+  {title: "Goalie wins", path: "goalie.w"},
+  {title: "Save percentage", path: "goalie.svPct", minGp: 8, note: "Minimum 8 games", pct: true},
+  {title: "Shutouts", path: "goalie.so"}
+] %}
+
+{% macro value(v, pct) %}{{ v | savePct if pct else v | round }}{% endmacro %}
+
+{% macro board(cat, rows, single) %}
+  <section class="leader-card" aria-label="{{ 'Single-season ' if single }}{{ cat.title }} leaders">
+    <div class="leader-card__head">
+      <h3 class="leader-card__title">{{ cat.title }}</h3>
+      {% if cat.note %}<span class="leader-card__note">{{ cat.note }}</span>{% endif %}
+    </div>
+    {% if rows.length %}
+      {% set top = rows[0] %}
+      <div class="leader-card__top">
+        <span class="leader-card__value">{{ value(top.value, cat.pct) }}</span>
+        <span class="leader-card__who">
+          {% if top.player.status %}<a href="/players/{{ top.player.slug }}/">{{ top.player.name }}</a>{% else %}{{ top.player.name }}{% endif %}
+          <span class="leader-card__meta">{{ top.seasonName | replace(" Season", "") + " · " + top.teamLabel if single else top.years }}</span>
+        </span>
+      </div>
+      <ol class="leader-card__list" role="list">
+        {% for r in rows %}
+          {% if r.more %}
+            <li class="leader-card__more">
+              <span class="leader-card__rank">{{ r.rank }}</span>
+              <span class="leader-card__name">{{ r.more }} players tied</span>
+              <span class="leader-card__num">{{ value(r.value, cat.pct) }}</span>
+            </li>
+          {% elif not loop.first %}
+            <li>
+              <span class="leader-card__rank">{{ r.rank }}</span>
+              <span class="leader-card__name">
+                {% if r.player.status %}<a href="/players/{{ r.player.slug }}/">{{ r.player.name }}</a>{% else %}{{ r.player.name }}{% endif %}
+                <span class="leader-card__meta">{{ r.seasonName | replace(" Season", "") if single else r.years }}</span>
+              </span>
+              <span class="leader-card__num">{{ value(r.value, cat.pct) }}</span>
+            </li>
+          {% endif %}
+        {% endfor %}
+      </ol>
+    {% else %}
+      <p class="leader-card__meta">No games on record yet.</p>
+    {% endif %}
+  </section>
+{% endmacro %}
+
+<section class="page-hero" aria-labelledby="page-title">
+  <div class="wrapper">
+    <div class="page-hero__inner">
+      <div class="page-hero__text">
+        <p class="page-hero__kicker">Plano Wildcats history</p>
+        <div class="page-hero__heading">
+          <h1 id="page-title" class="page-hero__title">All-time leaders</h1>
+        </div>
+        <p class="page-hero__meta">Every game in the league archives since 2014-15, varsity and JV/Scholastic together. Ties share a place.</p>
+        <ul class="page-hero__pills" role="list">
+          <li class="page-hero__pill"><a href="#career-skaters">Career</a></li>
+          <li class="page-hero__pill"><a href="#career-goalies">Goalies</a></li>
+          <li class="page-hero__pill"><a href="#single-season">Single season</a></li>
+          <li class="page-hero__pill" data-variant="silver"><a href="/history/championships/">Championships</a></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="wrapper">
+  <div class="flow region" style="--flow-space: var(--space-2xl); --region-space-top: var(--space-l)">
+
+    <section id="career-skaters" class="flow" style="--flow-space: var(--space-m)" aria-labelledby="career-skaters-heading">
+      <div class="section-head">
+        <h2 id="career-skaters-heading">Career leaders</h2>
+        <span class="section-head__note">League, playoff and tournament games</span>
+      </div>
+      <div class="leader-grid">
+        {% for cat in skaterCareer %}
+          {{ board(cat, players | careerLeaders(cat.path, {minGp: cat.minGp or 0}), false) }}
+        {% endfor %}
+      </div>
+    </section>
+
+    <section id="career-goalies" class="flow" style="--flow-space: var(--space-m)" aria-labelledby="career-goalies-heading">
+      <div class="section-head">
+        <h2 id="career-goalies-heading">Goalies</h2>
+        <span class="section-head__note">Games counted only when the goalie played in net</span>
+      </div>
+      <div class="leader-grid">
+        {% for cat in goalieCareer %}
+          {{ board(cat, players | careerLeaders(cat.path, {minGp: cat.minGp or 0}), false) }}
+        {% endfor %}
+      </div>
+    </section>
+
+    <section id="single-season" class="flow" style="--flow-space: var(--space-m)" aria-labelledby="single-season-heading">
+      <div class="section-head">
+        <h2 id="single-season-heading">Single-season records</h2>
+        <span class="section-head__note">League seasons only; tournaments and festivals left out</span>
+      </div>
+      <div class="leader-grid">
+        {% for cat in seasonRecords %}
+          {{ board(cat, players | seasonLeaders(cat.path, {minGp: cat.minGp or 0}), true) }}
+        {% endfor %}
+      </div>
+    </section>
+
+    <p class="section-subhead__note">Stats come from the ATT MHSHL and TSHL archives, so seasons before 2014-15 aren't counted. Players without a graduation year on file are listed by name only.</p>
+  </div>
+</div>

@@ -1,0 +1,73 @@
+/* Championship banners (history/championships): maroon pennants like the
+   ones hanging in a rink, with a silver stripe and a notched bottom.
+   Each links to its season page. */
+
+.banner-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 14rem), 1fr));
+  gap: var(--space-l);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.banner {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-2xs);
+  block-size: 100%;
+  box-sizing: border-box;
+  padding: var(--space-l) var(--space-m) var(--space-2xl);
+  background:
+    linear-gradient(var(--color-tertiary), var(--color-tertiary)) top / 100% var(--space-xs) no-repeat,
+    var(--color-primary-surface);
+  color: var(--color-light);
+  text-align: center;
+  text-decoration: none;
+  clip-path: polygon(0 0, 100% 0, 100% 100%, 50% calc(100% - var(--space-xl)), 0 100%);
+}
+
+.banner:hover .banner__year {
+  color: var(--color-tertiary);
+}
+
+.banner__finish {
+  font-family: var(--font-condensed);
+  font-weight: var(--font-bold);
+  font-size: var(--size-step-min-1);
+  letter-spacing: 0.24em;
+  text-transform: uppercase;
+  color: var(--color-tertiary);
+}
+
+.banner__year {
+  font-family: var(--font-condensed);
+  font-style: italic;
+  font-weight: var(--font-extra-bold);
+  font-size: var(--size-step-4);
+  line-height: 1;
+  white-space: nowrap;
+}
+
+.banner__team {
+  font-family: var(--font-display);
+  font-style: italic;
+  font-weight: var(--font-extra-bold);
+  font-size: var(--size-step-2);
+  line-height: 1;
+  text-transform: uppercase;
+}
+
+.banner__event {
+  font-family: var(--font-condensed);
+  font-weight: var(--font-bold);
+  font-size: var(--size-step-0);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.banner__meta {
+  font-size: var(--size-step-min-2);
+  color: var(--color-maroon-200);
+}

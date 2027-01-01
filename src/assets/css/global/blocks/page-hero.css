@@ -99,6 +99,10 @@
 
 .page-hero__title {
   font-size: var(--size-step-6);
+  /* Long single words (CHAMPIONSHIPS) hyphenate rather than run off a phone. */
+  min-inline-size: 0;
+  overflow-wrap: anywhere;
+  hyphens: auto;
   line-height: 0.9;
   letter-spacing: -0.02em;
   color: var(--color-light);
