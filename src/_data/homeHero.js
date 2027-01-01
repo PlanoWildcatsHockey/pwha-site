@@ -1,20 +1,24 @@
 /**
- * Homepage hero photos. The page shows one per visit and moves to the next
- * on each reload (hero-rotator in src/pages/index.njk). Up to four; any
- * file that isn't in src/assets/images is skipped, so the list can name
- * photos before they're added. `focus` aims the crop (CSS object-position).
- * The photos sit under an 80% maroon wash, so action shots work best.
+ * Homepage hero photos: every image in src/assets/images/home-hero/.
+ * Drop a photo in to add it to the rotation; delete it to take it out.
+ * The page shows one per visit and moves to the next on each reload
+ * (the hero rotator in src/pages/index.njk), in file-name order.
+ * Photos are centered under an 80% maroon wash, so landscape action shots
+ * work best; downsize to about 2000-2600 px wide before adding.
  */
-import {imagePath} from '../_config/utils/parse-csv.js';
+import {readdirSync} from 'node:fs';
 
-const photos = [
-  {src: 'IMG_9055.jpeg', focus: '50% 40%'},
-  {src: '2026-12-20-varsity-keller.jpg', focus: '50% 40%'},
-  {src: '2026-12-02-varsity-raiders.jpg', focus: '50% 45%'},
-  {src: '2026-11-18-highland-park-shootout.jpg', focus: '50% 45%'}
-];
+const FOLDER = 'home-hero';
+const IMAGE = /\.(jpe?g|png|webp|avif)$/i;
 
-export default photos
-  .map(p => ({...p, src: imagePath(p.src)}))
-  .filter(p => p.src)
-  .slice(0, 4);
+let files = [];
+try {
+  files = readdirSync(`./src/assets/images/${FOLDER}`);
+} catch {
+  // No folder: the hero falls back to the plain maroon band.
+}
+
+export default files
+  .filter(f => IMAGE.test(f) && !f.startsWith('.'))
+  .sort((a, b) => a.localeCompare(b, undefined, {numeric: true}))
+  .map(f => ({src: `/assets/images/${FOLDER}/${f}`}));

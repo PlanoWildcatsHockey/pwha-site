@@ -189,10 +189,12 @@ When the new hockey logo arrives:
   sitemap columns from `navigation.js` `footer`, social icons and the
   theme switch. It's dark in both themes.
 - Homepage hero: "Thirty Years. One Original." and the h1 stay; the lead is
-  "We are Plano Wildcats Hockey." Background photos rotate one per visit
-  (next one on each reload, kept in localStorage) from
-  `src/_data/homeHero.js`: up to four, missing files skipped, `focus`
-  aims the crop.
+  "We are Plano Wildcats Hockey." The button says "Support the Club" and
+  goes to /support/. Background photos are every image in
+  `src/assets/images/home-hero/` (read by `src/_data/homeHero.js`, in
+  file-name order, centered): one per visit, the next on each reload (kept
+  in localStorage). Without JavaScript the first file shows. Downsize new
+  photos to about 2000-2600 px wide before adding them.
 
 ## Gotchas
 
