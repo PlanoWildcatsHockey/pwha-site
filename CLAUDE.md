@@ -157,6 +157,10 @@ When the new hockey logo arrives:
   when front matter lists them in `players:` or the post links
   `/players/<slug>/`. `season` is also a global data file
   (`src/_data/season.js`), so the filter ignores non-string values.
+- List pages use the same look: the Player Database (`players/index.njk`,
+  sortable-table.js; a cell's `data-sort` overrides its text for sorting)
+  and Alumni (`history/alumni.njk`, `alum-card` block, grouped by class).
+  Both go by `players.js` status, never a hard-coded year.
 - The importer marks a player G only when goalie appearances outnumber
   skater appearances (skaters who filled in once or twice stay F/D/P).
 

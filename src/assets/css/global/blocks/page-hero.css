@@ -137,3 +137,20 @@
   inline-size: 100%;
   block-size: auto;
 }
+
+/* A pill can be a link (list pages: "12 current", "Player database"). */
+.page-hero__pill:has(a) {
+  padding: 0;
+}
+
+.page-hero__pill a {
+  display: block;
+  padding: var(--space-2xs) var(--space-s);
+  color: inherit;
+  text-decoration: none;
+}
+
+.page-hero__pill:has(a):hover {
+  background: var(--color-light);
+  color: var(--color-primary-surface);
+}

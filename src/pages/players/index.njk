@@ -2,66 +2,91 @@
 title: Player Database
 permalink: /players/index.html
 description: The full Plano Wildcats player database — current rosters and historical entries across all seasons.
-layout: page
+layout: base
 ---
 
-<div class="flow" style="--flow-space: var(--space-l)">
+{#
+  Every player in sources/players.csv: current roster first in the counts,
+  one sortable, filterable table (sortable-table.js). Current players and
+  alumni have profile pages; anyone else is listed by name only.
+#}
+{% set sorted = players | sort(false, false, "lastName") %}
+{% set currentCount = players | filterStatus("current") | length %}
+{% set alumniCount = players | filterStatus("alumni") | length %}
 
-  <p>
-    Every player who has worn the maroon, current and past.
-    Alumni entries link to individual profile pages.
-  </p>
-
-  {% if players.length %}
-    {% set sorted = players | sort(false, false, "lastName") %}
-    <sortable-table>
-    <div class="table-wrap">
-      <table>
-        <thead>
-          <tr>
-            <th scope="col">#</th>
-            <th scope="col">Name</th>
-            <th scope="col">Pos</th>
-            <th scope="col">School</th>
-            <th scope="col">Grad</th>
-            <th scope="col">Team</th>
-            <th scope="col">Status</th>
-          </tr>
-        </thead>
-        <tbody>
-          {% for p in sorted %}
-            <tr>
-              <td data-label="#">{{ p.number if p.number else "—" }}</td>
-              <td data-label="Name">
-                {% if p.dateOfDeath %}
-                  <a href="/players/{{ p.slug }}/">{{ p.name }}</a>
-                {% elif p.status == "alumni" and p.gradYear and p.gradYear <= 2026 %}
-                  <a href="/players/{{ p.slug }}/">{{ p.name }}</a>
-                {% elif p.status == "current" %}
-                  <a href="/players/{{ p.slug }}/">{{ p.name }}</a>
-                {% else %}
-                  {{ p.name }}
-                {% endif %}
-              </td>
-              <td data-label="Pos">{{ p.position if p.position and p.position != "P" else "—" }}</td>
-              <td data-label="School">{{ p.school if p.school else "—" }}</td>
-              <td data-label="Grad">{{ p.gradYear if p.gradYear else "—" }}</td>
-              <td data-label="Team">
-                {% if p.team == "varsity" %}Varsity
-                {% elif p.team == "junior-varsity" %}JV
-                {% else %}—{% endif %}
-              </td>
-              <td data-label="Status">{{ "Current" if p.status == "current" else ("Alumni" if p.status == "alumni" else "—") }}</td>
-            </tr>
-          {% endfor %}
-        </tbody>
-      </table>
+<section class="page-hero" aria-labelledby="page-title">
+  <div class="wrapper">
+    <div class="page-hero__inner">
+      <div class="page-hero__text">
+        <p class="page-hero__kicker">Plano Wildcats history</p>
+        <div class="page-hero__heading">
+          <h1 id="page-title" class="page-hero__title">Player database</h1>
+        </div>
+        <p class="page-hero__meta">Everyone who has worn the maroon since 2014, from the league archives and our own rosters.</p>
+        <ul class="page-hero__pills" role="list">
+          <li class="page-hero__pill" data-variant="silver">{{ players.length }} players</li>
+          <li class="page-hero__pill"><a href="/teams/">{{ currentCount }} current</a></li>
+          <li class="page-hero__pill"><a href="/history/alumni/">{{ alumniCount }} alumni</a></li>
+        </ul>
+      </div>
     </div>
-    </sortable-table>
-    <script src="/assets/scripts/components/sortable-table.js" type="module"></script>
-    <p><small>{{ players.length }} players total — {{ players | filterStatus("current") | length }} current, {{ players | filterStatus("alumni") | length }} alumni.</small></p>
-  {% else %}
-    <p><em>No players found.</em></p>
-  {% endif %}
+  </div>
+</section>
 
+<div class="wrapper">
+  <div class="flow region" style="--flow-space: var(--space-m); --region-space-top: var(--space-m)">
+    {% if players.length %}
+      <div class="section-head">
+        <h2>All players</h2>
+        <span class="section-head__note">Filter by name, school or team · click a heading to sort</span>
+      </div>
+
+      <sortable-table>
+        <div class="stats-table-wrap">
+          <table class="stats-table player-db" aria-label="Plano Wildcats player database">
+            <thead>
+              <tr>
+                <th scope="col" class="stats-table__n">#</th>
+                <th scope="col">Name</th>
+                <th scope="col" class="stats-table__wide">Pos</th>
+                <th scope="col" class="stats-table__wide">School</th>
+                <th scope="col" class="stats-table__n stats-table__wide">Grad</th>
+                <th scope="col" class="stats-table__wide">Years</th>
+                <th scope="col" class="stats-table__wide">Last team</th>
+                <th scope="col" class="stats-table__n">GP</th>
+                <th scope="col" class="stats-table__n">Pts</th>
+                <th scope="col">Status</th>
+              </tr>
+            </thead>
+            <tbody>
+              {% for p in sorted %}
+                <tr>
+                  <td class="stats-table__n stats-table__num">{{ p.number or "—" }}</td>
+                  <th scope="row" class="stats-table__nowrap" data-sort="{{ p.lastName }} {{ p.firstName }}">
+                    {% if p.status %}<a href="/players/{{ p.slug }}/">{{ p.name }}</a>{% else %}{{ p.name }}{% endif %}
+                  </th>
+                  <td class="stats-table__wide">{{ p.position if p.position and p.position != "P" else "—" }}</td>
+                  <td class="stats-table__wide">{{ p.school or "—" }}</td>
+                  <td class="stats-table__n stats-table__wide">{{ p.gradYear or "—" }}</td>
+                  <td class="stats-table__nowrap stats-table__wide">{{ p.yearsPlayed or "—" }}</td>
+                  <td class="stats-table__wide">{{ p.lastTeamLabel or "—" }}</td>
+                  <td class="stats-table__n">{{ p.career.gp if p.career else "—" }}</td>
+                  <td class="stats-table__n stats-table__key">{{ p.career.skater.pts if p.career and p.career.skater else "—" }}</td>
+                  <td data-sort="{{ '1' if p.status == 'current' else ('2' if p.status == 'alumni' else '') }}">
+                    {% if p.status == "current" %}<span class="status-tag" data-status="current">Current</span>
+                    {% elif p.status == "alumni" %}<span class="status-tag">Alumni</span>
+                    {% else %}—{% endif %}
+                  </td>
+                </tr>
+              {% endfor %}
+            </tbody>
+          </table>
+        </div>
+      </sortable-table>
+      <script src="/assets/scripts/components/sortable-table.js" type="module"></script>
+      <p class="section-subhead__note">Players without a graduation year on file have no profile page yet. Know one? <a href="/contact/">Let us know</a>.</p>
+    {% else %}
+      <p><em>No players found.</em></p>
+    {% endif %}
+  </div>
 </div>

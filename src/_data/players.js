@@ -97,6 +97,15 @@ const historyByLeague = seasons => {
  *   seasons                number of seasons/events with at least one game
  *   first / last           names of the first and last season with stats
  */
+/** Calendar years a player's seasons cover: "2022-2026", or "2024" alone. */
+const yearSpan = seasons => {
+  const years = seasons.flatMap(s => (s.season.match(/\d{4}/g) ?? []).map(Number));
+  if (!years.length) return null;
+  const from = Math.min(...years);
+  const to = Math.max(...years);
+  return from === to ? String(from) : `${from}-${to}`;
+};
+
 const careerTotals = seasons => {
   const withStats = seasons
     .filter(s => s.stats && Object.values(s.stats).some(l => l.gp))
@@ -250,6 +259,10 @@ export default function () {
           ].filter(([, url]) => url).map(([label, url]) => ({label, url}))
         : [],
       currentTeamLabel: currentEntry?.teamLabel ?? null,
+      // Last team played for ("Varsity", "JV", "Scholastic") and the calendar
+      // years of their seasons ("2022-2026"), for the database and alumni lists.
+      lastTeamLabel: (currentEntry ?? lastEntry)?.teamLabel ?? null,
+      yearsPlayed: yearSpan(seasons),
       currentSeasonName: currentEntry?.seasonName ?? null,
       seasons,
       history: historyByLeague(seasons),

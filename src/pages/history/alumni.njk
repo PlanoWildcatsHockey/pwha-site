@@ -2,58 +2,117 @@
 title: Alumni
 permalink: /history/alumni/index.html
 description: Plano Wildcats hockey alumni — players who built the program and those who carry it forward.
-layout: page
+layout: base
 ---
 
-<div class="flow" style="--flow-space: var(--space-l)">
+{#
+  Alumni by class (players.js status "alumni": graduated, or passed away),
+  newest class first, with In Memoriam at the top. Every alum has a profile
+  page at /players/<slug>/.
+#}
+{% set alums = players | filterStatus("alumni") %}
+{% set inMemoriam = alums | filterDeceased %}
+{% set byYear = alums | groupByYear %}
 
-  <p>
-    Plano Wildcats hockey alumni — players whose seasons are behind them,
-    but whose contributions live on in the program. PWHA members receive
-    an individual profile page to share their story, college, and social links.
-  </p>
+<section class="page-hero" aria-labelledby="page-title">
+  <div class="wrapper">
+    <div class="page-hero__inner">
+      <div class="page-hero__text">
+        <p class="page-hero__kicker">Plano Wildcats history</p>
+        <div class="page-hero__heading">
+          <h1 id="page-title" class="page-hero__title">Alumni</h1>
+        </div>
+        <p class="page-hero__meta">Players whose seasons in maroon are behind them. Each has a page with their Plano career, and alumni can add a short bio, college and links.</p>
+        <ul class="page-hero__pills" role="list">
+          <li class="page-hero__pill" data-variant="silver">{{ alums.length }} alumni</li>
+          <li class="page-hero__pill"><a href="/players/">Player database</a></li>
+          <li class="page-hero__pill"><a href="/history/seasons/">Every season</a></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
 
-  {% set alums = players | filterStatus("alumni") %}
+<div class="wrapper">
+  <div class="flow region" style="--flow-space: var(--space-xl); --region-space-top: var(--space-m)">
 
-  {% if alums.length %}
-    {% set byYear = alums | groupByYear %}
-    {# Memorial section — players who have passed away, shown first #}
-    {% set inMemoriam = alums | filterDeceased %}
     {% if inMemoriam.length %}
-      <section>
-        <h2 class="section-heading-accent">In Memoriam</h2>
-        <ul class="flow" role="list" style="--flow-space: var(--space-2xs); list-style: none; padding: 0;">
-          {% for p in inMemoriam %}
+      <section class="flow" style="--flow-space: var(--space-m)" aria-labelledby="memoriam-heading">
+        <div class="section-head">
+          <h2 id="memoriam-heading">In memoriam</h2>
+          <span class="section-head__note">Forever Wildcats</span>
+        </div>
+        <ul class="grid" role="list" style="--grid-min-item-size: 18rem; --gutter: var(--space-s)">
+          {% asyncEach p in inMemoriam %}
             <li>
-              <a href="/players/{{ p.slug }}/">{{ p.name }}</a>
-              {% if p.position and p.position != "P" %} — {{ p.position }}{% endif %}
-              <span style="color: var(--color-text-accent); font-size: var(--size-step-min-1);">{{ p.dateOfDeath | formatDate("MMMM D, YYYY") }}</span>
+              <a class="alum-card no-indicator" data-memorial href="/players/{{ p.slug }}/">
+                <span class="alum-card__avatar" aria-hidden="true">
+                  {% if p.headshot %}
+                    {% imageKeys { "src": p.headshot, "alt": "", "widths": [120, 240], "sizes": "4rem", "imageClass": "alum-card__photo" } %}
+                  {% else %}{{ p.firstName | first }}{{ p.lastName | first }}{% endif %}
+                </span>
+                <span class="alum-card__text">
+                  <span class="alum-card__name">{{ p.name }}</span>
+                  <span class="alum-card__meta">{{ p.dateOfDeath | formatDate("MMMM D, YYYY") }}</span>
+                  <span class="alum-card__meta">{% if p.positionLabel %}{{ p.positionLabel }} · {% endif %}{% if p.number %}#{{ p.number }} · {% endif %}{{ p.yearsPlayed }}</span>
+                </span>
+              </a>
             </li>
-          {% endfor %}
+          {% endeach %}
         </ul>
       </section>
     {% endif %}
 
-    {# Alumni by graduation year — only graduated classes #}
-    {% for entry in byYear %}
-      {% if entry.year and entry.year != "Unknown" and entry.year <= 2026 %}
-      <section>
-        <h2 class="section-heading-accent">Class of {{ entry.year }}</h2>
-        <ul class="flow" role="list" style="--flow-space: var(--space-2xs); list-style: none; padding: 0;">
-          {% for p in entry.players %}
-            {% if not p.dateOfDeath %}{# deceased shown in In Memoriam above #}
-            <li>
-              <a href="/players/{{ p.slug }}/">{{ p.name }}</a>
-              {% if p.position and p.position != "P" %} — {{ p.position }}{% endif %}
-            </li>
-            {% endif %}
-          {% endfor %}
-        </ul>
-      </section>
+    {% asyncEach entry in byYear %}
+      {% if entry.year and entry.year != "Unknown" %}
+        {% set classmates = [] %}
+        {% for p in entry.players %}{% if not p.dateOfDeath %}{% set classmates = (classmates.push(p), classmates) %}{% endif %}{% endfor %}
+        {% if classmates.length %}
+          <section class="flow" style="--flow-space: var(--space-m)" aria-labelledby="class-{{ entry.year }}">
+            <div class="section-head">
+              <h2 id="class-{{ entry.year }}">Class of {{ entry.year }}</h2>
+              <span class="section-head__note">{{ classmates.length }} {{ "player" if classmates.length == 1 else "players" }}</span>
+            </div>
+            <ul class="grid" role="list" style="--grid-min-item-size: 18rem; --gutter: var(--space-s)">
+              {% asyncEach p in classmates %}
+                <li>
+                  <a class="alum-card no-indicator" href="/players/{{ p.slug }}/">
+                    <span class="alum-card__avatar" aria-hidden="true">
+                      {% if p.headshot %}
+                        {% imageKeys { "src": p.headshot, "alt": "", "widths": [120, 240], "sizes": "4rem", "imageClass": "alum-card__photo" } %}
+                      {% else %}{{ p.firstName | first }}{{ p.lastName | first }}{% endif %}
+                    </span>
+                    <span class="alum-card__text">
+                      <span class="alum-card__name">{{ p.name }}</span>
+                      <span class="alum-card__meta">
+                        {%- set bits = [] -%}
+                        {%- if p.positionLabel %}{% set bits = (bits.push(p.positionLabel), bits) %}{% endif -%}
+                        {%- if p.number %}{% set bits = (bits.push("#" + p.number), bits) %}{% endif -%}
+                        {%- if p.lastTeamLabel %}{% set bits = (bits.push(p.lastTeamLabel), bits) %}{% endif -%}
+                        {{ bits | join(" · ") }}
+                      </span>
+                      {% if p.career %}
+                        <span class="alum-card__stats">
+                          {{ p.yearsPlayed }} · <strong>{{ p.career.gp }}</strong> GP
+                          {%- if p.career.primaryRole == "goalie" and p.career.goalie.sa %} · <strong>{{ p.career.goalie.svPct | savePct }}</strong> SV%
+                          {%- elif p.career.skater %} · <strong>{{ p.career.skater.pts }}</strong> {{ "pt" if p.career.skater.pts == 1 else "pts" }}{% endif %}
+                        </span>
+                      {% elif p.yearsPlayed %}
+                        <span class="alum-card__stats">{{ p.yearsPlayed }}</span>
+                      {% endif %}
+                      {% if p.college %}<span class="alum-card__meta">{{ p.college }}</span>{% endif %}
+                    </span>
+                  </a>
+                </li>
+              {% endeach %}
+            </ul>
+          </section>
+        {% endif %}
       {% endif %}
-    {% endfor %}
-  {% else %}
-    <p><em>No alumni yet — they'll appear here once players graduate from the program.</em></p>
-  {% endif %}
+    {% endeach %}
 
+    {% if not alums.length %}
+      <p><em>No alumni yet — they'll appear here once players graduate from the program.</em></p>
+    {% endif %}
+  </div>
 </div>
