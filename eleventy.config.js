@@ -82,6 +82,12 @@ export default async function (eleventyConfig) {
   eleventyConfig.addFilter('formatDate', filters.formatDate);
   eleventyConfig.addFilter('ordinal', filters.ordinal);
   eleventyConfig.addFilter('savePct', filters.savePct);
+  eleventyConfig.addFilter('clock', filters.clock);
+  eleventyConfig.addFilter('storiesForSeason', filters.storiesForSeason);
+  eleventyConfig.addFilter('storiesForPlayer', filters.storiesForPlayer);
+  eleventyConfig.addFilter('teamSheet', filters.teamSheet);
+  eleventyConfig.addFilter('seasonStaff', filters.seasonStaff);
+  eleventyConfig.addFilter('seasonNeighbors', filters.seasonNeighbors);
   eleventyConfig.addFilter('markdownFormat', filters.markdownFormat);
   eleventyConfig.addFilter('splitlines', filters.splitlines);
   eleventyConfig.addFilter('striptags', filters.striptags);

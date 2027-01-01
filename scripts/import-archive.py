@@ -364,8 +364,12 @@ def main():
         m = members.setdefault(k, {'number': '', 'pos': Counter()})
         if number and not m['number']:
             m['number'] = number
+        # Count skater appearances too ('S' for an unlisted skater position),
+        # so a few games in net don't outvote a career as a skater.
         if pos in ('F', 'D', 'G'):
             m['pos'][pos] += 1
+        elif pos == 'P':
+            m['pos']['S'] += 1
 
     def is_staff(hsid):
         return bool(STAFF_RE.search(hs_people.get(hsid, '')))
@@ -461,9 +465,17 @@ def main():
     pos_by_player = defaultdict(Counter)
     for (pid, _, _), m in members.items():
         pos_by_player[pid].update(m['pos'])
+    def usual_position(c):
+        skater = c['F'] + c['D'] + c['S']
+        if c['G'] > skater:
+            return 'G'
+        if c['F'] or c['D']:
+            return 'F' if c['F'] >= c['D'] else 'D'
+        return 'P'
+
     for row in p_rows:
         if not row[col['position']] and pos_by_player.get(row[col['id']]):
-            row[col['position']] = pos_by_player[row[col['id']]].most_common(1)[0][0]
+            row[col['position']] = usual_position(pos_by_player[row[col['id']]])
 
     # ── Roster ──
     r_header, r_rows = read_csv('roster.csv')
@@ -472,6 +484,8 @@ def main():
     added_roster = 0
     for (pid, season, team), m in sorted(members.items(), key=lambda kv: (kv[0][1], kv[0][2], int(kv[0][0]))):
         pos = m['pos'].most_common(1)[0][0] if m['pos'] else ''
+        if pos == 'S':
+            pos = 'P'
         r = existing.get((pid, season, team))
         if r:
             r += [''] * (len(r_header) - len(r))

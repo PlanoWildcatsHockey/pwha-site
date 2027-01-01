@@ -136,13 +136,37 @@ When the new hockey logo arrives:
 - New archive players have no grad year, so they get no profile page (status
   is null) and show by name only on season rosters until one is added.
 
+## Player and season pages
+
+- Player pages (`partials/player-page.njk`, shared by `player-profile.njk`
+  and `alumni-profile.njk` via `isAlumni`) and season pages
+  (`history/season-profile.njk` + `partials/season-team.njk`) follow the
+  mockups on the design canvas (claude.ai/artifact/VnaPiRnm92LQycmgzEeCa1).
+  Blocks: `page-hero`, `stat-panel`, `stats-table`, `section-head`,
+  `side-card`, `story-card`, `season-history`.
+- Player season history groups by league; tournament rows hide behind a
+  CSS-only "Show tournaments" checkbox (`:has()`). Goalie-first players
+  (more goalie than skater appearances) get goalie tables and an SV% panel.
+- `players.csv` `bio` shows an About card; socials (instagram, twitter,
+  facebook, linkedin, website) show only when `show_socials` is TRUE.
+- Stories = our posts + `sources/season-links.csv` (outside links: video,
+  articles; columns `date,season,team,kind,title,source,url,players,game_id`,
+  players as slugs separated by spaces). A post counts for a season when
+  front matter has `season: <id>` (string or list), otherwise when it's
+  dated from the season's first game to a week after its last; for a player
+  when front matter lists them in `players:` or the post links
+  `/players/<slug>/`. `season` is also a global data file
+  (`src/_data/season.js`), so the filter ignores non-string values.
+- The importer marks a player G only when goalie appearances outnumber
+  skater appearances (skaters who filled in once or twice stay F/D/P).
+
 ## Gotchas
 
 - `sources/*.csv` are CRLF + latin1. Edit bytes carefully and keep column
   counts equal.
-- Player nicknames live in the last column of `sources/players.csv`
-  (`nickname`, e.g. Hudson Mun = "No Mercy"). Use them now and then in
-  recaps, not every time.
+- Player nicknames live in the `nickname` column of `sources/players.csv`
+  (e.g. Hudson Mun = "No Mercy"). Use them now and then in recaps, not
+  every time.
 - Game recaps need `recap: true` in their front matter. Posts without an
   `image` get a default logo from `src/posts/posts.11tydata.js`: maroon
   (`default-logo-on-maroon.jpg`) for recaps, white for everything else.
@@ -173,3 +197,6 @@ When the new hockey logo arrives:
   at 6 p.m. Central on Dec. 31. Local builds here run in Central time; test
   date logic with `TZ=UTC npm run build`. Alumni status comes from
   `players.js` (current roster wins over grad year), not from `alumni.js`.
+- `stats-table.css` loads before the global `table.css`, which styles
+  `th[scope=row]` and `td:last-child` at equal specificity, so those two
+  are restated in `stats-table.css`. Watch for this when adding overrides.

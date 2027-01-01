@@ -1,42 +1,64 @@
 {#
-  Career summary for player and alumni profile pages, from `player.career`
-  (players.js: totals of every stat line from the ATT MHSHL and TSHL archives).
-  Skaters get GP / G / A / Pts / PIM; goalies get GP / record / SV% / SO.
+  Career panel for player and alumni pages, from `player.career` (players.js:
+  every ATT MHSHL and TSHL stat line added up). Skaters lead with points,
+  goalies (career.primaryRole) with save percentage.
 #}
 {% set c = player.career %}
 {% if c %}
-  <section class="flow" style="--flow-space: var(--space-s)" aria-labelledby="career-heading">
-    <h2 id="career-heading" class="section-heading-accent">Career</h2>
+  {% set k = c.byKind %}
+  <section class="stat-panel" aria-labelledby="career-heading">
+    <div class="stat-panel__head">
+      <h2 id="career-heading">{{ "Career goaltending" if c.primaryRole == "goalie" else "Career" }}</h2>
+      <span>{{ c.leagues | join(" + ") }}{% if c.first != c.last %} · {{ c.first | replace(" Season", "") }} to {{ c.last | replace(" Season", "") }}{% endif %}</span>
+    </div>
 
-    {% macro statItem(value, label) %}
-      <div class="career-stats__item">
-        <dt class="career-stats__label">{{ label }}</dt>
-        <dd class="career-stats__value">{{ value }}</dd>
-      </div>
-    {% endmacro %}
+    <div class="stat-panel__main">
+      {% if c.primaryRole == "goalie" %}
+        <div class="stat-panel__hero">
+          <span class="stat-panel__hero-value">{{ c.goalie.svPct | savePct if c.goalie.sa else "—" }}</span>
+          <span class="stat-panel__hero-label">Save percentage</span>
+        </div>
+        <dl class="stat-panel__list">
+          <div class="stat-panel__item"><dt>Games</dt><dd>{{ c.goalie.gp }}</dd></div>
+          <div class="stat-panel__item"><dt>W-L{% if c.goalie.otl %}-OTL{% endif %}</dt><dd>{{ c.goalie.w }}-{{ c.goalie.l }}{% if c.goalie.otl %}-{{ c.goalie.otl }}{% endif %}</dd></div>
+          <div class="stat-panel__item"><dt>Saves</dt><dd>{{ c.goalie.sv }}</dd></div>
+          <div class="stat-panel__item"><dt>Shutouts</dt><dd>{{ c.goalie.so }}</dd></div>
+        </dl>
+      {% else %}
+        <div class="stat-panel__hero">
+          <span class="stat-panel__hero-value">{{ c.skater.pts }}</span>
+          <span class="stat-panel__hero-label">Points</span>
+        </div>
+        <dl class="stat-panel__list">
+          <div class="stat-panel__item"><dt>Games</dt><dd>{{ c.gp }}</dd></div>
+          <div class="stat-panel__item"><dt>Goals</dt><dd>{{ c.skater.g }}</dd></div>
+          <div class="stat-panel__item"><dt>Assists</dt><dd>{{ c.skater.a }}</dd></div>
+          <div class="stat-panel__item"><dt>PIM</dt><dd>{{ c.skater.pim | round }}</dd></div>
+        </dl>
+      {% endif %}
+    </div>
 
-    <dl class="career-stats">
-      {{ statItem(c.gp, "Games") }}
-      {% if c.goalie %}
-        {{ statItem(c.goalie.w + "-" + c.goalie.l + ("-" + c.goalie.otl if c.goalie.otl else ""), "W-L" + ("-OTL" if c.goalie.otl else "")) }}
-        {% if c.goalie.sa %}{{ statItem(c.goalie.svPct | savePct, "Save %") }}{% endif %}
-        {{ statItem(c.goalie.so, "Shutouts") }}
+    <div class="stat-panel__extra">
+      {% if c.primaryRole == "goalie" %}
+        {% if c.skater and (c.skater.pts or c.skater.pim) %}
+          <span class="stat-panel__extra-label">Also</span>
+          {% if c.skater.g %}<span><strong>{{ c.skater.g }}</strong> goals</span>{% endif %}
+          <span><strong>{{ c.skater.a }}</strong> assists</span>
+          <span><strong>{{ c.skater.pim | round }}</strong> PIM</span>
+        {% endif %}
+      {% else %}
+        <span class="stat-panel__extra-label">Special teams</span>
+        <span><strong>{{ c.skater.ppg }}</strong> power-play goals</span>
+        <span><strong>{{ c.skater.shg }}</strong> short-handed</span>
+        <span><strong>{{ c.skater.gwg }}</strong> game-winners</span>
       {% endif %}
-      {% if c.skater %}
-        {{ statItem(c.skater.g, "Goals") }}
-        {{ statItem(c.skater.a, "Assists") }}
-        {{ statItem(c.skater.pts, "Points") }}
-        {% if not c.goalie %}{{ statItem(c.skater.pim | round, "PIM") }}{% endif %}
-      {% endif %}
-    </dl>
-
-    <p class="career-stats__note">
-      {{ c.seasons }} {{ "season" if c.seasons == 1 else "seasons and events" }}{% if c.first != c.last %}, {{ c.first }} to {{ c.last }}{% endif %}.
-      {% set k = c.byKind %}
-      {% if (k.playoffs.gp or k.tournament.gp) and k.league.gp %}
-        {{ k.league.gp }} league{% if k.playoffs.gp %}, {{ k.playoffs.gp }} playoff{% endif %}{% if k.tournament.gp %}, {{ k.tournament.gp }} tournament{% endif %} games.
-      {% endif %}
-      {% if c.leagues.length %}From {{ c.leagues | join(" and ") }} game records.{% endif %}
-    </p>
+      <span class="stat-panel__extra-note">
+        {%- if k.playoffs.gp or k.tournament.gp -%}
+          {{ k.league.gp }} league{% if k.playoffs.gp %} · {{ k.playoffs.gp }} playoff{% endif %}{% if k.tournament.gp %} · {{ k.tournament.gp }} tournament{% endif %} games
+        {%- else -%}
+          {{ c.seasons }} {{ "season" if c.seasons == 1 else "seasons" }}
+        {%- endif -%}
+      </span>
+    </div>
   </section>
 {% endif %}

@@ -13,3 +13,11 @@ export const savePct = v => {
   if (v === null || v === undefined || !Number.isFinite(n)) return '';
   return n >= 1 ? '1.000' : n.toFixed(3).replace(/^0/, '');
 };
+
+/** League 24-hour game time to a clock label: "21:30" -> "9:30 PM". */
+export const clock = t => {
+  const m = /^(\d{1,2}):(\d{2})/.exec(t ?? '');
+  if (!m) return t ?? '';
+  const h = Number(m[1]);
+  return `${h % 12 || 12}:${m[2]} ${h < 12 ? 'AM' : 'PM'}`;
+};

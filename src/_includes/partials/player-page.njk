@@ -1,0 +1,136 @@
+{#
+  Player page body, shared by players/player-profile.njk (current roster)
+  and players/alumni-profile.njk. Set `isAlumni` before including.
+
+  Maroon hero (number, name, pills, headshot) → career panel → season
+  history by league, with an aside for About, Profiles & links and In the
+  news (our posts that link or tag the player, plus sources/season-links.csv
+  rows that name them).
+#}
+{% set stories = collections.allPosts | storiesForPlayer(player, 6) %}
+{% set hasAside = player.bio or player.hockeyProfiles.length or player.leagueProfileUrl or player.socials.length or stories.length %}
+
+<section class="page-hero" aria-labelledby="player-name">
+  <div class="wrapper">
+    <div class="page-hero__inner">
+      <div class="page-hero__text">
+        <p class="page-hero__kicker">
+          {%- if isAlumni -%}
+            Plano Wildcats alumni{% if player.gradYear %} · Class of {{ player.gradYear }}{% endif %}
+          {%- else -%}
+            Plano Wildcats {{ player.currentTeamLabel or ("Varsity" if player.team == "varsity" else "Scholastic") }}{% if player.currentSeasonName %} · {{ player.currentSeasonName }}{% endif %}
+          {%- endif -%}
+        </p>
+        <div class="page-hero__heading">
+          {% if player.number and not isAlumni %}
+            <span class="page-hero__number"><span class="visually-hidden">Number </span>{{ player.number }}</span>
+          {% endif %}
+          <h1 id="player-name" class="page-hero__title">{{ player.name }}</h1>
+        </div>
+        {% if player.pronunciation %}
+          <p class="page-hero__pronunciation">Pronounced <strong>{{ player.pronunciation }}</strong></p>
+        {% endif %}
+        <ul class="page-hero__pills" role="list">
+          {% if player.captain and not isAlumni %}
+            <li class="page-hero__pill" data-variant="silver">{{ "Captain" if player.captain == "C" else "Alternate captain" }}</li>
+          {% endif %}
+          {% if player.positionLabel %}<li class="page-hero__pill">{{ player.positionLabel }}</li>{% endif %}
+          {% if player.shoots %}<li class="page-hero__pill">Shoots {{ player.shoots }}</li>{% endif %}
+          {% if player.gradYear and not isAlumni %}<li class="page-hero__pill">Class of {{ player.gradYear }}</li>{% endif %}
+          {% if isAlumni and player.number %}<li class="page-hero__pill">Wore #{{ player.number }}</li>{% endif %}
+        </ul>
+      </div>
+      {% if player.headshot %}
+        {%
+          imageKeys {
+            "src": player.headshot,
+            "alt": player.name,
+            "loading": "eager",
+            "containerClass": "page-hero__media",
+            "widths": [300, 500, 800],
+            "sizes": "16rem"
+          }
+        %}
+      {% endif %}
+    </div>
+  </div>
+</section>
+
+<div class="wrapper">
+  <div class="flow region" style="--flow-space: var(--space-xl); --region-space-top: var(--space-m)">
+
+    {% if player.dateOfDeath %}
+      <div class="memorial-banner" role="note">
+        <p>
+          In memory of <strong>{{ player.name }}</strong>,
+          who passed away on {{ player.dateOfDeath | formatDate("MMMM D, YYYY") }}.
+          {% if player.notes %}{{ player.notes }}.{% endif %}
+          Forever a Wildcat.
+        </p>
+      </div>
+    {% endif %}
+
+    <div{% if hasAside %} class="sidebar" data-direction="rtl"{% endif %} style="--sidebar-target-width: 20rem; --sidebar-content-min-width: 60%; --gutter: var(--space-xl)">
+      <div class="flow" style="--flow-space: var(--space-xl)">
+        {% include "partials/player-career.njk" %}
+
+        {% if isAlumni and (player.college or player.collegeHockey or player.postHsHockey) %}
+          <section class="flow" style="--flow-space: var(--space-s)" aria-labelledby="after-heading">
+            <div class="section-head"><h2 id="after-heading">After Plano</h2></div>
+            <dl class="after-plano">
+              {% if player.college %}<div><dt>College</dt><dd>{{ player.college }}</dd></div>{% endif %}
+              {% if player.collegeHockey %}<div><dt>College hockey</dt><dd>{{ player.collegeHockey }}{% if player.collegeHockeyLevel %} ({{ player.collegeHockeyLevel }}){% endif %}</dd></div>{% endif %}
+              {% if player.postHsHockey %}<div><dt>Also plays</dt><dd>{{ player.postHsHockey }}</dd></div>{% endif %}
+            </dl>
+          </section>
+        {% endif %}
+
+        {% include "partials/player-history.njk" %}
+      </div>
+
+      {% if hasAside %}
+        <aside class="flow" style="--flow-space: var(--space-m)" aria-label="About {{ player.name }}">
+          {% if player.bio %}
+            <section class="side-card flow" aria-labelledby="about-heading">
+              <h2 id="about-heading" class="side-card__title">About</h2>
+              <p class="side-card__body">{{ player.bio }}</p>
+            </section>
+          {% endif %}
+
+          {% if player.hockeyProfiles.length or player.leagueProfileUrl or player.socials.length %}
+            <section class="side-card flow" aria-labelledby="links-heading">
+              <h2 id="links-heading" class="side-card__title">Profiles &amp; links</h2>
+              <ul class="link-list" role="list">
+                {% for link in player.hockeyProfiles %}
+                  <li><a href="{{ link.url }}" class="no-indicator" target="_blank" rel="noopener">{{ link.label }}<span aria-hidden="true">↗</span><span class="visually-hidden"> profile for {{ player.name }} (opens another site)</span></a></li>
+                {% endfor %}
+                {% if player.leagueProfileUrl %}
+                  <li><a href="{{ player.leagueProfileUrl }}" class="no-indicator" target="_blank" rel="noopener">ATT MHSHL archive<span aria-hidden="true">↗</span><span class="visually-hidden"> for {{ player.name }} (opens another site)</span></a></li>
+                {% endif %}
+                {% for link in player.socials %}
+                  <li><a href="{{ link.url }}" class="no-indicator" target="_blank" rel="noopener me">{{ link.label }}<span aria-hidden="true">↗</span><span class="visually-hidden"> (opens another site)</span></a></li>
+                {% endfor %}
+              </ul>
+            </section>
+          {% endif %}
+
+          {% if stories.length %}
+            <section class="side-card flow" aria-labelledby="news-heading">
+              <h2 id="news-heading" class="side-card__title">In the news</h2>
+              {% set storiesStacked = true %}
+              {% include "partials/story-list.njk" %}
+            </section>
+          {% endif %}
+        </aside>
+      {% endif %}
+    </div>
+
+    <p>
+      {% if isAlumni %}
+        <a href="/history/alumni/">&larr; Back to alumni</a>
+      {% else %}
+        <a href="/teams/{{ player.team }}/">&larr; Back to the {{ "Varsity" if player.team == "varsity" else "Scholastic" }} roster</a>
+      {% endif %}
+    </p>
+  </div>
+</div>

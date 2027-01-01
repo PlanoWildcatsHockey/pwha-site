@@ -9,6 +9,7 @@
 import {readFileSync} from 'node:fs';
 import {parseCSV, orNull, imagePath} from '../_config/utils/parse-csv.js';
 import {LEAGUES, ICAL_BASE, leagueUrl, jvLabel} from '../_config/utils/league-links.js';
+import {loadSeasonLinks} from '../_config/utils/season-links.js';
 
 const num = v => (v === undefined || v === '' ? null : Number(v));
 
@@ -40,7 +41,7 @@ const loadStandings = () => {
 
 const GAME_TYPES = {regular: 'Regular season', playoffs: 'Playoffs', other: 'Tournament'};
 
-const loadGames = (seasonLeague) => {
+const loadGames = seasonLeague => {
   const out = {};
   for (const g of parseCSV(readFileSync('./sources/games.csv', 'latin1'))) {
     const [leagueShort, leagueId] = seasonLeague[g.season] ?? [];
@@ -67,9 +68,12 @@ const loadGames = (seasonLeague) => {
       shootout: so,
       // The league marks unplayed games "Not Started": upcoming if still
       // ahead at build time (UTC date), otherwise never played (e.g. postponed).
-      status: g.status === 'Not Started'
-        ? (g.date >= new Date().toISOString().slice(0, 10) ? 'Upcoming' : 'Not played')
-        : orNull(g.status),
+      status:
+        g.status === 'Not Started'
+          ? g.date >= new Date().toISOString().slice(0, 10)
+            ? 'Upcoming'
+            : 'Not played'
+          : orNull(g.status),
       facility: orNull(g.facility),
       url: leagueUrl(leagueShort, leagueId, `game/${g.league_game_id}`)
     });
@@ -105,59 +109,85 @@ const teamLinks = (leagueShort, leagueId, teamId) => {
 export default function () {
   const records = parseCSV(readFileSync('./sources/seasons.csv', 'latin1'));
   const standings = loadStandings();
-  const games = loadGames(Object.fromEntries(records.map(s => [s.id, [s.league_short, orNull(s.league_id)]])));
+  const games = loadGames(
+    Object.fromEntries(records.map(s => [s.id, [s.league_short, orNull(s.league_id)]]))
+  );
   const team = (s, slug, teamId) => {
     const links = teamLinks(s.league_short, orNull(s.league_id), teamId);
     if (!links) return null;
-    const teamGames = (games[`${s.id}|${slug}`] ?? []).sort((a, b) => (a.date + a.time).localeCompare(b.date + b.time));
+    const teamGames = (games[`${s.id}|${slug}`] ?? []).sort((a, b) =>
+      (a.date + a.time).localeCompare(b.date + b.time)
+    );
     // Events without league standings (City Championships) get a W-L(-T)
     // record counted from their games instead; forfeits aren't counted.
     const count = r => teamGames.filter(g => g.result === r).length;
     const gameRecord = teamGames.some(g => g.result)
       ? `${count('W')}-${count('L')}${count('T') ? `-${count('T')}` : ''}`
       : null;
+    const played = teamGames.filter(g => g.status !== 'Upcoming');
+    const upcoming = teamGames.filter(g => g.status === 'Upcoming');
+    // "18 games · all regular season" / "5 regular season, 1 playoffs"
+    const typeCounts = Object.entries(
+      played.reduce((acc, g) => ({...acc, [g.gameTypeLabel]: (acc[g.gameTypeLabel] ?? 0) + 1}), {})
+    ).map(([label, n]) => ({label, n}));
     return {
       ...links,
+      slug,
       standing: standings[`${s.id}|${slug}`] ?? null,
       gameRecord,
-      games: teamGames
+      games: teamGames,
+      played,
+      upcoming,
+      nextGame: upcoming[0] ?? null,
+      typeCounts
     };
   };
-  return records.map(s => ({
-    id: s.id,
-    name: s.name,
-    // "JV" (ATT MHSHL seasons) or "Scholastic" (TSHL) for the second team
-    jvLabel: jvLabel(s.league_short),
-    active: s.active?.toLowerCase() === 'true',
-    sortOrder: parseInt(s.sort_order) || 0,
-    heroImage: imagePath(s.hero_image),
-    finish: orNull(s.finish),
-    jvFinish: orNull(s.jv_finish),
-    varsityTeamPhoto: imagePath(s.varsity_team_photo),
-    jvTeamPhoto: imagePath(s.jv_team_photo),
-    league: {
-      name: orNull(s.league_name),
-      shortName: orNull(s.league_short),
-      division: orNull(s.division),
-      // Older seasons shared one division between Varsity and JV; TSHL
-      // (2026-27+) splits them, so jv_division falls back to division
-      // when it isn't set. hasOwnJvDivision keeps the pre-fallback signal
-      // around so season pages can tell "JV shared Varsity's division"
-      // apart from "no JV team that season" (e.g. the 1997 inaugural
-      // season, which predates JV/Scholastic hockey entirely).
-      jvDivision: orNull(s.jv_division) || orNull(s.division),
-      hasOwnJvDivision: Boolean(orNull(s.jv_division))
-    },
-    // The league's own id for this season; links to league-wide standings
-    // and scores for it (the team links above are per team).
-    leagueSeasonId: orNull(s.league_season_id),
-    standingsUrl: s.league_season_id
-      ? leagueUrl(s.league_short, orNull(s.league_id), `standings?season_id=${s.league_season_id}`)
-      : null,
-    leagueScoresUrl: s.league_season_id
-      ? leagueUrl(s.league_short, orNull(s.league_id), `scores?season_id=${s.league_season_id}`)
-      : null,
-    varsity: team(s, 'varsity', orNull(s.varsity_team_id)),
-    juniorVarsity: team(s, 'junior-varsity', orNull(s.jv_team_id))
-  }));
+  const seasonLinks = loadSeasonLinks();
+  return records.map(s => {
+    const varsity = team(s, 'varsity', orNull(s.varsity_team_id));
+    const juniorVarsity = team(s, 'junior-varsity', orNull(s.jv_team_id));
+    const dates = [...(varsity?.games ?? []), ...(juniorVarsity?.games ?? [])].map(g => g.date).sort();
+    return {
+      id: s.id,
+      name: s.name,
+      // "JV" (ATT MHSHL seasons) or "Scholastic" (TSHL) for the second team
+      jvLabel: jvLabel(s.league_short),
+      active: s.active?.toLowerCase() === 'true',
+      sortOrder: parseInt(s.sort_order) || 0,
+      heroImage: imagePath(s.hero_image),
+      finish: orNull(s.finish),
+      jvFinish: orNull(s.jv_finish),
+      varsityTeamPhoto: imagePath(s.varsity_team_photo),
+      jvTeamPhoto: imagePath(s.jv_team_photo),
+      league: {
+        name: orNull(s.league_name),
+        shortName: orNull(s.league_short),
+        division: orNull(s.division),
+        // Older seasons shared one division between Varsity and JV; TSHL
+        // (2026-27+) splits them, so jv_division falls back to division
+        // when it isn't set. hasOwnJvDivision keeps the pre-fallback signal
+        // around so season pages can tell "JV shared Varsity's division"
+        // apart from "no JV team that season" (e.g. the 1997 inaugural
+        // season, which predates JV/Scholastic hockey entirely).
+        jvDivision: orNull(s.jv_division) || orNull(s.division),
+        hasOwnJvDivision: Boolean(orNull(s.jv_division))
+      },
+      // The league's own id for this season; links to league-wide standings
+      // and scores for it (the team links above are per team).
+      leagueSeasonId: orNull(s.league_season_id),
+      standingsUrl: s.league_season_id
+        ? leagueUrl(s.league_short, orNull(s.league_id), `standings?season_id=${s.league_season_id}`)
+        : null,
+      leagueScoresUrl: s.league_season_id
+        ? leagueUrl(s.league_short, orNull(s.league_id), `scores?season_id=${s.league_season_id}`)
+        : null,
+      varsity,
+      juniorVarsity,
+      // First and last game dates, used to find our posts from the season
+      // (the postsForSeason filter). Null for seasons with no games on record.
+      dateRange: dates.length ? {start: dates[0], end: dates.at(-1)} : null,
+      // Outside links for this season, newest first (sources/season-links.csv)
+      links: seasonLinks.filter(l => l.season === s.id)
+    };
+  });
 }

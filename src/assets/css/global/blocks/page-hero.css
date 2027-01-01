@@ -1,0 +1,139 @@
+/* Page hero: the maroon band at the top of player and season pages.
+   Kicker (silver, spaced caps), a big italic title with an optional jersey
+   number, pill tags, optional links row, and a photo on the right. Ends in
+   a silver stripe that runs most of the way across, like a blue line.
+
+   <section class="page-hero">
+     <div class="wrapper"><div class="page-hero__inner">
+       <div class="page-hero__text">…</div>
+       <div class="page-hero__media">…</div>
+     </div></div>
+   </section> */
+
+.page-hero {
+  background: var(--color-primary-surface);
+  color: var(--color-light);
+}
+
+.page-hero::after {
+  content: '';
+  display: block;
+  block-size: var(--space-xs);
+  background: linear-gradient(90deg, var(--color-tertiary) 0 72%, var(--color-maroon-900) 72% 100%);
+}
+
+.page-hero__inner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: var(--space-l-xl);
+  padding-block: var(--space-xl) var(--space-l);
+}
+
+.page-hero__text {
+  flex: 999 1 30rem;
+  min-inline-size: 0;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-s-m);
+}
+
+.page-hero__kicker {
+  font-family: var(--font-condensed);
+  font-weight: var(--font-bold);
+  font-size: var(--size-step-min-1);
+  letter-spacing: 0.24em;
+  text-transform: uppercase;
+  color: var(--color-tertiary);
+}
+
+.page-hero__heading {
+  display: flex;
+  align-items: flex-end;
+  gap: var(--space-s-m);
+}
+
+.page-hero__number {
+  font-family: var(--font-condensed);
+  font-style: italic;
+  font-weight: var(--font-extra-bold);
+  font-size: var(--size-step-6);
+  line-height: 0.8;
+  color: var(--color-tertiary);
+}
+
+.page-hero__title {
+  font-size: var(--size-step-6);
+  line-height: 0.9;
+  letter-spacing: -0.02em;
+  color: var(--color-light);
+}
+
+.page-hero__pronunciation {
+  font-size: var(--size-step-min-1);
+  color: var(--color-maroon-200);
+}
+
+.page-hero__pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-xs);
+  padding: 0;
+  margin: 0;
+  list-style: none;
+}
+
+.page-hero__pill {
+  padding: var(--space-2xs) var(--space-s);
+  border: 2px solid color-mix(in oklab, var(--color-light) 55%, transparent);
+  font-family: var(--font-display);
+  font-size: var(--size-step-min-2);
+  font-weight: var(--font-bold);
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+.page-hero__pill[data-variant='silver'] {
+  background: var(--color-tertiary);
+  border-color: var(--color-tertiary);
+  color: var(--color-maroon-900);
+}
+
+.page-hero__meta {
+  font-size: var(--size-step-min-1);
+  color: var(--color-maroon-200);
+}
+
+.page-hero__links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2xs) var(--space-l);
+  font-size: var(--size-step-min-1);
+}
+
+.page-hero__links a {
+  color: var(--color-maroon-200);
+}
+
+.page-hero__links a:hover {
+  color: var(--color-light);
+}
+
+/* Headshot (portrait) or season photo (landscape) on the right. */
+.page-hero__media {
+  flex: 1 1 12rem;
+  max-inline-size: 13rem;
+  box-shadow: var(--space-xs) var(--space-xs) 0 var(--color-maroon-900);
+}
+
+.page-hero__media--landscape {
+  flex: 999 1 24rem;
+  max-inline-size: 40rem;
+}
+
+.page-hero__media img {
+  display: block;
+  inline-size: 100%;
+  block-size: auto;
+}

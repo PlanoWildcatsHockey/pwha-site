@@ -1,20 +1,6 @@
-/* Season history pages — optional hero image on the season profile page */
+/* Season pages: team photos and finish badges. */
 
-.season-hero {
-  display: block;
-  aspect-ratio: 16 / 9;
-  overflow: hidden;
-  border: var(--stroke);
-}
-
-.season-hero__img {
-  inline-size: 100%;
-  block-size: 100%;
-  object-fit: cover;
-  object-position: center;
-}
-
-/* Team photo inside a roster section — unlike .season-hero this is a formal
+/* Team photo inside a team section on a season page. It's a formal
    team photo, so it isn't cropped to a fixed ratio (would risk clipping
    heads/skates); full width, natural height, sits above the roster table. */
 .team-photo {
