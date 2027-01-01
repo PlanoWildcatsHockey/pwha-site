@@ -217,22 +217,22 @@ export default function () {
     const gradYear = parseInt(p.grad_year) || null;
     const dateOfDeath = orNull(p.date_of_death);
     const currentYear = new Date().getFullYear();
-    // Alumni means actually graduated (or deceased) — a future grad year
-    // or no grad year at all just means the record is incomplete/not yet
-    // graduated, so leave status blank instead of mislabeling them.
+    // Alumni means actually graduated (or deceased). Everyone else who
+    // isn't on the active roster (left the team, or no grad year on file)
+    // is a former player: they get a page too, just not on the Alumni list.
     const status = currentEntry
       ? 'current'
       : (gradYear && gradYear <= currentYear) || dateOfDeath
         ? 'alumni'
-        : null;
+        : 'former';
 
     const slug = slugify(`${p.first_name} ${p.last_name}`);
     return {
       id: parseInt(p.id),
       slug,
-      firstName: p.first_name,
-      lastName: p.last_name,
-      name: `${p.first_name} ${p.last_name}`,
+      firstName: p.first_name.trim(),
+      lastName: p.last_name.trim(),
+      name: `${p.first_name.trim()} ${p.last_name.trim()}`,
       // Phonetic respelling, stressed syllable in caps: "roo-GAR-mee"
       pronunciation: orNull(p.pronunciation),
       // Team nickname, e.g. "No Mercy" (Hudson Mun); handy for recaps.
