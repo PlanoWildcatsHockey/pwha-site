@@ -147,6 +147,15 @@ When the new hockey logo arrives:
 - Player season history groups by league; tournament rows hide behind a
   CSS-only "Show tournaments" checkbox (`:has()`). Goalie-first players
   (more goalie than skater appearances) get goalie tables and an SV% panel.
+- Player page photos (`players.csv`): `portrait` is a plain photo shown at a
+  fixed 2:3, cropped to fill and aimed by `photo_focus` (e.g. `50% 20%`).
+  Without one the page shows `headshot` (usually the 1:2 player card) whole,
+  since cropping a card cuts its name and logo. `hero_photo` is a background
+  for the maroon band under an 80% wash, aimed by `hero_focus`, with
+  `hero_credit` shown small in the band. Specs: portrait at least
+  1000 x 1500; background landscape, at least 2400 px wide, player in the
+  right half (the name sits on the left). Mockups: the "Player photo hero"
+  section of the design canvas.
 - `players.csv` `bio` shows an About card; socials (instagram, twitter,
   facebook, linkedin, website) show only when `show_socials` is TRUE.
 - Stories = our posts + `sources/season-links.csv` (outside links: video,

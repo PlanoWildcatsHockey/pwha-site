@@ -10,7 +10,19 @@
 {% set stories = collections.allPosts | storiesForPlayer(player, 6) %}
 {% set hasAside = player.bio or player.hockeyProfiles.length or player.leagueProfileUrl or player.socials.length or stories.length %}
 
-<section class="page-hero" aria-labelledby="player-name">
+<section class="page-hero"{% if player.heroPhoto %} data-photo{% endif %} aria-labelledby="player-name" style="{% if player.heroFocus %}--hero-focus: {{ player.heroFocus }};{% endif %}{% if player.photoFocus %} --photo-focus: {{ player.photoFocus }};{% endif %}">
+  {% if player.heroPhoto %}
+    {%
+      imageKeys {
+        "src": player.heroPhoto,
+        "alt": "",
+        "loading": "eager",
+        "containerClass": "page-hero__backdrop",
+        "widths": [800, 1400, 2000, 2600],
+        "sizes": "100vw"
+      }
+    %}
+  {% endif %}
   <div class="wrapper">
     <div class="page-hero__inner">
       <div class="page-hero__text">
@@ -43,19 +55,31 @@
           {% if isAlumni and player.number %}<li class="page-hero__pill">Wore #{{ player.number }}</li>{% endif %}
         </ul>
       </div>
-      {% if player.headshot %}
+      {% if player.portrait %}
+        {%
+          imageKeys {
+            "src": player.portrait,
+            "alt": player.name,
+            "loading": "eager",
+            "containerClass": "page-hero__media page-hero__media--portrait",
+            "widths": [300, 520, 800],
+            "sizes": "16.25rem"
+          }
+        %}
+      {% elif player.headshot %}
         {%
           imageKeys {
             "src": player.headshot,
             "alt": player.name,
             "loading": "eager",
-            "containerClass": "page-hero__media",
-            "widths": [300, 500, 800],
-            "sizes": "16rem"
+            "containerClass": "page-hero__media page-hero__media--card",
+            "widths": [300, 400, 800],
+            "sizes": "12.5rem"
           }
         %}
       {% endif %}
     </div>
+    {% if player.heroPhoto and player.heroCredit %}<p class="page-hero__credit">Background: {{ player.heroCredit }}</p>{% endif %}
   </div>
 </section>
 

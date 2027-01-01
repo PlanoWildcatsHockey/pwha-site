@@ -228,6 +228,15 @@ export default function () {
       shoots: orNull(p.shoots),
       school: orNull(p.school),
       headshot: imagePath(p.headshot),
+      // Player page photos: a plain 2:3 portrait (cropped to fill, aimed by
+      // photo_focus) and a wide background photo for the maroon band
+      // (hero_focus aims the crop). Without a portrait the page shows the
+      // headshot/player card whole; without a hero photo the band stays plain.
+      portrait: imagePath(p.portrait),
+      photoFocus: orNull(p.photo_focus),
+      heroPhoto: imagePath(p.hero_photo),
+      heroFocus: orNull(p.hero_focus),
+      heroCredit: orNull(p.hero_credit),
       college: orNull(p.college),
       collegeHockey: orNull(p.college_hockey),
       collegeHockeyLevel: orNull(p.college_hockey_level),

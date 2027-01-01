@@ -11,8 +11,48 @@
    </section> */
 
 .page-hero {
+  position: relative;
   background: var(--color-primary-surface);
   color: var(--color-light);
+}
+
+/* Optional background photo (player pages: players.csv hero_photo). It
+   fills the band at any width, aimed by --hero-focus, under an 80% maroon
+   wash like the homepage hero so the white and silver text stay readable. */
+.page-hero__backdrop {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+}
+
+.page-hero__backdrop img {
+  inline-size: 100%;
+  block-size: 100%;
+  object-fit: cover;
+  object-position: var(--hero-focus, center);
+}
+
+.page-hero__backdrop::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: color-mix(in oklab, var(--color-primary-surface) 80%, transparent);
+}
+
+.page-hero > .wrapper,
+.page-hero::after {
+  position: relative;
+}
+
+.page-hero[data-photo] .page-hero__inner {
+  padding-block-start: var(--space-2xl);
+}
+
+.page-hero__credit {
+  margin: 0;
+  padding-block-end: var(--space-xs);
+  font-size: var(--size-step-min-2);
+  color: var(--color-maroon-200);
 }
 
 .page-hero::after {
@@ -120,11 +160,33 @@
   color: var(--color-light);
 }
 
-/* Headshot (portrait) or season photo (landscape) on the right. */
+/* Photo on the right: a player portrait (always 2:3, cropped to fill and
+   aimed by --photo-focus), a player card (shown whole at its own shape),
+   or a season photo (landscape). */
 .page-hero__media {
   flex: 1 1 12rem;
   max-inline-size: 13rem;
   box-shadow: var(--space-xs) var(--space-xs) 0 var(--color-maroon-900);
+}
+
+.page-hero__media--portrait {
+  flex: 0 0 auto;
+  inline-size: clamp(11.25rem, 28vw, 16.25rem);
+  max-inline-size: none;
+  aspect-ratio: 2 / 3;
+  overflow: hidden;
+}
+
+.page-hero__media--portrait img {
+  block-size: 100%;
+  object-fit: cover;
+  object-position: var(--photo-focus, center);
+}
+
+.page-hero__media--card {
+  flex: 0 0 auto;
+  inline-size: clamp(9rem, 22vw, 12.5rem);
+  max-inline-size: none;
 }
 
 .page-hero__media--landscape {
