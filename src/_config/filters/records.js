@@ -130,3 +130,38 @@ const rank = (rows, ascending, limit) => {
   if (more) ranked.push({...more, rank: ranked.length + 1});
   return ranked;
 };
+
+/**
+ * Leading career scorer for each graduating class (players.csv grad_year),
+ * newest class first. Skaters by career points (games as the tie-break),
+ * every game on record. Rows: {year, leader, next: [2nd, 3rd], count,
+ * current} where `current` means the class still has players on a roster.
+ * Players without a grad year aren't counted.
+ */
+export const classLeaders = players => {
+  if (!Array.isArray(players)) return [];
+  const byYear = new Map();
+  for (const p of players) {
+    if (!p.gradYear || !p.career?.skater) continue;
+    if (!byYear.has(p.gradYear)) byYear.set(p.gradYear, []);
+    byYear.get(p.gradYear).push(p);
+  }
+  return [...byYear.entries()]
+    .map(([year, list]) => {
+      list.sort(
+        (a, b) =>
+          (b.career.skater.pts ?? 0) - (a.career.skater.pts ?? 0) ||
+          (b.career.gp ?? 0) - (a.career.gp ?? 0) ||
+          a.lastName.localeCompare(b.lastName)
+      );
+      return {
+        year,
+        leader: list[0],
+        next: list.slice(1, 3),
+        count: list.length,
+        current: list.some(p => p.status === 'current')
+      };
+    })
+    .filter(c => (c.leader.career.skater.pts ?? 0) > 0)
+    .sort((a, b) => b.year - a.year);
+};

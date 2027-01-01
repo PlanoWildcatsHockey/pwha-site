@@ -187,7 +187,10 @@ When the new hockey logo arrives:
   SV% needs 20 career games or 8 in a season. No GAA: period lengths
   vary. Ties share a place; a tie that would push a list past 12 folds
   into one "N players tied" row.
-- Filters: `championships`, `careerLeaders`, `seasonLeaders` in
+- `/history/leaders/by-class/` (`history/class-leaders.njk`, `class-roll`
+  block): top career scorer per graduating class (plus the next two),
+  newest class first. Only players with a grad year count.
+- Filters: `championships`, `careerLeaders`, `seasonLeaders`, `classLeaders` in
   `src/_config/filters/records.js`. Blocks: `banner`, `leader-card`.
 
 ## Site header, footer and homepage hero

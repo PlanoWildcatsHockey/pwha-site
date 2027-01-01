@@ -92,6 +92,7 @@ export default async function (eleventyConfig) {
   eleventyConfig.addFilter('championships', filters.championships);
   eleventyConfig.addFilter('careerLeaders', filters.careerLeaders);
   eleventyConfig.addFilter('seasonLeaders', filters.seasonLeaders);
+  eleventyConfig.addFilter('classLeaders', filters.classLeaders);
   eleventyConfig.addFilter('markdownFormat', filters.markdownFormat);
   eleventyConfig.addFilter('splitlines', filters.splitlines);
   eleventyConfig.addFilter('striptags', filters.striptags);
