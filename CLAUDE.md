@@ -100,3 +100,7 @@ hold until they say to start. Plan we agreed on:
   async partial placed directly inside `{% if %}` renders empty, so put the
   `if` inside the partial.
 - New or changed `_data` files need a dev-server restart.
+- Cloudflare builds run in UTC, so `new Date()` there flips to the new year
+  at 6 p.m. Central on Dec. 31. Local builds here run in Central time; test
+  date logic with `TZ=UTC npm run build`. Alumni status comes from
+  `players.js` (current roster wins over grad year), not from `alumni.js`.
