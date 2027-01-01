@@ -5,19 +5,16 @@
  * - Players who have graduated (gradYear ≤ current year), OR
  * - Players who have passed away (dateOfDeath is set), regardless of grad year
  *
- * Players with future grad years who are still active are excluded
- * unless they have a dateOfDeath.
+ * Players on the active season's roster are always excluded (they're
+ * "current" in players.js), even once their grad year arrives.
  */
 
 import getPlayers from './players.js';
 
 export default function () {
-  const currentYear = new Date().getFullYear();
-  return getPlayers().filter(p =>
-    p.listed &&
-    (
-      (p.gradYear && p.gradYear <= currentYear) ||
-      p.dateOfDeath
-    )
-  );
+  // Go by the status players.js already works out: anyone on the active
+  // season's roster is "current" even in their graduation year (seniors
+  // graduate in May, but the calendar year ticks over in January), so they
+  // must not also get an alumni page at the same /players/<slug>/ URL.
+  return getPlayers().filter(p => p.listed && p.status === 'alumni');
 }
