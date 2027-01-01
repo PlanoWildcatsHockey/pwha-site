@@ -113,6 +113,10 @@ When the new hockey logo arrives:
   first line `L|TSHL|3964` tells the importer which league it is. To refresh
   mid-season, re-pull it the same way (team `scores/table` for played games,
   `schedule/table` for upcoming) and re-run the importer.
+- School years run summer to spring: a `*-summer` or leveling season
+  starts the next school year (graduates can't play it), and spring City
+  Championships / Texas Cup close the current one. Years played
+  (`yearSpan` in `players.js`) and grad-year guesses follow that.
 - Both leagues' season stats credit every dressed goalie with a game played.
   The dumps also carry each game's goalie lines (`Z` for TSHL, compacted `Y`
   for ATT, from the game page's Team Stats tab, `partials/stats/game/team-stats`),

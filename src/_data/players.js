@@ -99,11 +99,24 @@ const historyByLeague = seasons => {
  *   first / last           names of the first and last season with stats
  */
 /** Calendar years a player's seasons cover: "2022-2026", or "2024" alone. */
+// School years a season belongs to, as [start, end]. A school year runs
+// from summer to spring: summer leagues and leveling events start the next
+// school year (graduates can't play them), and the spring City
+// Championships / Texas Cup close the year that began the fall before.
+const schoolYears = id => {
+  const [y1, y2] = (id.match(/\d{4}/g) ?? []).map(Number);
+  if (!y1) return null;
+  if (y2) return [y1, y2];
+  if (/summer|leveling/.test(id)) return [y1, y1 + 1];
+  if (/championship|cup/.test(id)) return [y1 - 1, y1];
+  return [y1, y1];
+};
+
 const yearSpan = seasons => {
-  const years = seasons.flatMap(s => (s.season.match(/\d{4}/g) ?? []).map(Number));
-  if (!years.length) return null;
-  const from = Math.min(...years);
-  const to = Math.max(...years);
+  const spans = seasons.map(s => schoolYears(s.season)).filter(Boolean);
+  if (!spans.length) return null;
+  const from = Math.min(...spans.map(([a]) => a));
+  const to = Math.max(...spans.map(([, b]) => b));
   return from === to ? String(from) : `${from}-${to}`;
 };
 
