@@ -99,9 +99,7 @@ eleventyComputed:
       </section>
     {% endif %}
 
-    {% if player.leagueProfileUrl %}
-      <p><a href="{{ player.leagueProfileUrl }}" target="_blank" rel="noopener">{{ player.name }} in the ATT MHSHL archive</a></p>
-    {% endif %}
+    {% include "partials/hockey-profiles.njk" %}
 
     <p>
       <a href="/teams/{{ player.team }}/">&larr; Back to {{ "Varsity" if player.team == "varsity" else "Scholastic Division" }} roster</a>

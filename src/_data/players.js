@@ -181,6 +181,12 @@ export default function () {
       seasons,
       career: careerTotals(seasons),
       leaguePlayerIds,
+      // Outside hockey profiles (full URLs in players.csv), in display order.
+      hockeyProfiles: [
+        ['Elite Prospects', p.eliteprospects],
+        ['GRAET', p.graet],
+        ['ACHA', p.acha]
+      ].filter(([, url]) => orNull(url)).map(([label, url]) => ({label, url: url.trim()})),
       // Newest archive profile (ATT MHSHL); older ids stay in leaguePlayerIds.
       leagueProfileUrl: leaguePlayerIds.length
         ? leagueUrl('ATT MHSHL', '31', `player/${leaguePlayerIds.at(-1)}`)

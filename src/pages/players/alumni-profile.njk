@@ -137,9 +137,7 @@ eleventyComputed:
       </section>
     {% endif %}
 
-    {% if player.leagueProfileUrl %}
-      <p><a href="{{ player.leagueProfileUrl }}" target="_blank" rel="noopener">{{ player.name }} in the ATT MHSHL archive</a></p>
-    {% endif %}
+    {% include "partials/hockey-profiles.njk" %}
 
     {# ── Connect (members with social links only) ──
        Disabled for now — not ready to show anyone's social links publicly.

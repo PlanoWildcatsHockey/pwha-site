@@ -90,8 +90,10 @@
   }
 }
 
-/* Social links cluster on member profiles */
+/* Link cluster on profiles (hockey profiles; social links for members).
+   Also used as a <ul role="list">, so drop the list indent. */
 .profile-links {
+  padding: 0;
   display: flex;
   flex-wrap: wrap;
   gap: var(--space-xs);
