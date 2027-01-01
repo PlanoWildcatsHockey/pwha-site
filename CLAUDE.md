@@ -174,7 +174,8 @@ When the new hockey logo arrives:
   drops double quote marks inside values.
 - Profile update form: every player page links to
   `/players/<slug>/update/` (`players/update-form.njk`, paginated over
-  `players`), prefilled with what's on the page, sent by Web3Forms to the
+  `players`), prefilled with what's on the page (grad year, position,
+  shoots, school, pronunciation, then the profile fields), sent by Web3Forms to the
   president like the other forms, thanks page `/players/update/thanks/`.
   Socials are prefilled only when `show_socials` is on. Photo uploads need
   Web3Forms Pro ($149/yr); for now (user, 2027-01-01) the form and thanks

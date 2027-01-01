@@ -62,6 +62,40 @@ eleventyComputed:
   </fieldset>
 
   <fieldset class="flow">
+    <legend>Player details</legend>
+    <div class="contact-form__field">
+      <label for="pu-grad-year">Graduation year</label>
+      <input type="number" id="pu-grad-year" name="grad_year" value="{{ player.gradYear or '' }}" min="1990" max="2040" inputmode="numeric" placeholder="e.g. 2028">
+    </div>
+    <div class="contact-form__field">
+      <label for="pu-position">Position</label>
+      <select id="pu-position" name="position">
+        <option value="">Choose one</option>
+        {% for code, label in [["F", "Forward"], ["D", "Defense"], ["G", "Goalie"]] %}
+          <option value="{{ label }}"{% if player.position == code %} selected{% endif %}>{{ label }}</option>
+        {% endfor %}
+      </select>
+    </div>
+    <div class="contact-form__field">
+      <label for="pu-shoots">Shoots</label>
+      <select id="pu-shoots" name="shoots">
+        <option value="">Choose one</option>
+        {% for code, label in [["L", "Left"], ["R", "Right"]] %}
+          <option value="{{ label }}"{% if player.shoots == code %} selected{% endif %}>{{ label }}</option>
+        {% endfor %}
+      </select>
+    </div>
+    <div class="contact-form__field">
+      <label for="pu-school">High school</label>
+      <input type="text" id="pu-school" name="school" value="{{ player.school or '' }}" autocomplete="off">
+    </div>
+    <div class="contact-form__field">
+      <label for="pu-pronunciation">How to say {{ player.firstName }}’s name</label>
+      <input type="text" id="pu-pronunciation" name="pronunciation" value="{{ player.pronunciation or '' }}" placeholder="e.g. roo-GAR-mee" autocomplete="off">
+    </div>
+  </fieldset>
+
+  <fieldset class="flow">
     <legend>Profile</legend>
     <div class="contact-form__field">
       <label for="pu-nickname">Nickname</label>
@@ -130,7 +164,7 @@ eleventyComputed:
   </fieldset>
 
   <div class="contact-form__field">
-    <label for="pu-other">Anything else to add or fix? (grad year, school, how to say the name…)</label>
+    <label for="pu-other">Anything else to add or fix?</label>
     <textarea id="pu-other" name="other_changes" rows="3"></textarea>
   </div>
 
