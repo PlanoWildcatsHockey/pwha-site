@@ -353,6 +353,14 @@ When the new hockey logo arrives:
   (base.njk drops `data-pagefind-body`, so Pagefind skips the page) and adds
   `noindex` robots meta. Set on the player update forms and every form
   thanks page. `data-pagefind-ignore` alone still indexes the page title.
+- Build memory: the production build peaks around 2.3 GB of heap (2027-01-01,
+  ~230 players x profile + update form, 38 coach pages), over Node's
+  default ~2 GB on Cloudflare's build machine, which failed every deploy
+  with "JavaScript heap out of memory". `build:11ty` sets
+  `NODE_OPTIONS=--max-old-space-size=4096` (Workers Builds have 8 GB). Local
+  machines with more RAM get a bigger default heap, so a local build can
+  pass while Cloudflare's fails: test with `NODE_OPTIONS=--max-old-space-size=2048`
+  to see the gap, and check the Cloudflare build log when deploys fail.
 - eleventy-fetch returns a Buffer on cache hits; wrap it with `String()`.
 - The `image`/`imageKeys` shortcode writes resized images to `.cache/@11ty/img/`
   and copies the ones each build uses into `dist/assets/images/` after the
