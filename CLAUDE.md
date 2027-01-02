@@ -169,6 +169,12 @@ When the new hockey logo arrives:
   1000 x 1500; background landscape, at least 2400 px wide, player in the
   right half (the name sits on the left). Mockups: the "Player photo hero"
   section of the design canvas.
+- Memorial helmet stickers: `src/assets/images/players/stickers/<slug>.jpg`
+  (found by name) shows tilted in the memorial banner with "The Wildcats
+  wear this helmet sticker in <first>'s memory", plus `players.csv`
+  `sticker_credit` (linked when the name is a player). First one: Carter
+  Heise's HEISE 66, made by William Wallace (user, 2027-01-01), cleaned
+  from a scan with the drawing untouched.
 - `players.csv` `bio` shows an About card; socials (instagram, twitter,
   facebook, linkedin, youtube, website) show only when `show_socials` is TRUE.
 - More profile columns in `players.csv` (added 2027-01-01): `interests`

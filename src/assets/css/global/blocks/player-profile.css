@@ -6,6 +6,42 @@
   font-style: italic;
 }
 
+/* Exception: a memorial helmet sticker (players/stickers/) beside the text,
+   stuck on at a slight angle with a white sticker edge. */
+.memorial-banner[data-sticker] {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-s) var(--space-m);
+}
+
+.memorial-banner__text {
+  flex: 1 1 18rem;
+}
+
+.memorial-banner__sticker {
+  flex: none;
+  display: block;
+  inline-size: 7rem;
+  padding: var(--space-3xs);
+  background: var(--color-light);
+  border-radius: var(--border-radius-small);
+  box-shadow: 0 var(--space-3xs) var(--space-xs) color-mix(in oklab, var(--color-dark) 30%, transparent);
+  rotate: -4deg;
+}
+
+.memorial-banner__sticker img {
+  display: block;
+  inline-size: 100%;
+  block-size: auto;
+}
+
+.memorial-banner__note {
+  font-style: normal;
+  font-size: var(--size-step-min-1);
+  color: var(--color-text-accent);
+}
+
 /* Captain / Alternate Captain badge (rosters, stat tables) */
 .captain-badge {
   display: inline-block;

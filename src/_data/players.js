@@ -263,6 +263,16 @@ export default function () {
       photoFocus: orNull(p.photo_focus),
       heroPhoto: photoPath(p.hero_photo, 'players/backgrounds') ?? findPhoto('players/backgrounds', slug),
       heroFocus: orNull(p.hero_focus),
+      // Memorial helmet sticker the team wears (players/stickers/<slug>.jpg,
+      // found by name) and who made it (sticker_credit; linked when that
+      // name is also a player). Shown in the memorial banner.
+      sticker: findPhoto('players/stickers', slug),
+      stickerCredit: orNull(p.sticker_credit)
+        ? {
+            name: p.sticker_credit.trim(),
+            slug: people().playerSlugs.has(slugify(p.sticker_credit.trim())) ? slugify(p.sticker_credit.trim()) : null
+          }
+        : null,
       college: orNull(p.college),
       collegeHockey: orNull(p.college_hockey),
       collegeHockeyLevel: orNull(p.college_hockey_level),

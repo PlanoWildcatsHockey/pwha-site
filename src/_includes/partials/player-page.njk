@@ -91,13 +91,32 @@
   <div class="flow region" style="--flow-space: var(--space-xl); --region-space-top: var(--space-m)">
 
     {% if player.dateOfDeath %}
-      <div class="memorial-banner" role="note">
-        <p>
-          In memory of <strong>{{ player.name }}</strong>,
-          who passed away on {{ player.dateOfDeath | formatDate("MMMM D, YYYY") }}.
-          {% if player.notes %}{{ player.notes }}.{% endif %}
-          Forever a Wildcat.
-        </p>
+      <div class="memorial-banner" role="note"{% if player.sticker %} data-sticker{% endif %}>
+        {% if player.sticker %}
+          {%
+            imageKeys {
+              "src": player.sticker,
+              "alt": "Hand-drawn " + (player.lastName | upper) + (" " + player.number if player.number else "") + " helmet sticker",
+              "containerClass": "memorial-banner__sticker",
+              "widths": [240, 480],
+              "sizes": "7rem"
+            }
+          %}
+        {% endif %}
+        <div class="memorial-banner__text flow" style="--flow-space: var(--space-xs)">
+          <p>
+            In memory of <strong>{{ player.name }}</strong>,
+            who passed away on {{ player.dateOfDeath | formatDate("MMMM D, YYYY") }}.
+            {% if player.notes %}{{ player.notes }}.{% endif %}
+            Forever a Wildcat.
+          </p>
+          {% if player.sticker %}
+            <p class="memorial-banner__note">
+              The Wildcats wear this helmet sticker in {{ player.firstName }}’s memory.
+              {%- if player.stickerCredit %} Made by {% if player.stickerCredit.slug %}<a href="/players/{{ player.stickerCredit.slug }}/">{{ player.stickerCredit.name }}</a>{% else %}{{ player.stickerCredit.name }}{% endif %}.{% endif %}
+            </p>
+          {% endif %}
+        </div>
       </div>
     {% endif %}
 
