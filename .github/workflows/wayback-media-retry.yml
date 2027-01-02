@@ -1,0 +1,40 @@
+name: Retry missing recovered media
+
+# Second pass over the files the first media run couldn't find; commits what
+# it recovers to the `wayback-media` branch. See scripts/wayback-retry-missing.py.
+on:
+  workflow_dispatch:
+  push:
+    branches: [wayback-fixes]
+    paths:
+      - scripts/wayback-retry-missing.py
+      - .github/workflows/wayback-media-retry.yml
+
+permissions:
+  contents: write
+
+jobs:
+  retry:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          ref: wayback-media
+          path: wayback-media
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Retry missing files
+        timeout-minutes: 75
+        run: python3 scripts/wayback-retry-missing.py
+      - name: Commit to wayback-media branch
+        if: always()
+        run: |
+          cd wayback-media
+          git config user.name "github-actions[bot]"
+          git config user.email "41898281+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -q -m "Second pass: files recovered from resized or alternate captures" || exit 0
+          git push origin HEAD:wayback-media
