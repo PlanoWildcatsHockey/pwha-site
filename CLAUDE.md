@@ -144,8 +144,10 @@ When the new hockey logo arrives:
   forfeits in `games.csv` keep their status but no W/L, because the score
   doesn't say who was awarded the game.
 - Every listed player gets a page. Status (`players.js`): `current` (on
-  the active roster), `alumni` (grad year passed, or deceased) or `former`
-  (everyone else: left the team, or no grad year on file). Former players
+  the active roster), `alumni` (grad year passed) or `former`
+  (everyone else: left the team, no grad year on file, or passed away
+  before graduating; user, 2027-01-01). Everyone who passed away is in the
+  Alumni page's In Memoriam section, whatever their status. Former players
   use `players/former-profile.njk` (`formerPlayers.js`) and aren't on the
   Alumni list; the Player Database tags them Former.
 
