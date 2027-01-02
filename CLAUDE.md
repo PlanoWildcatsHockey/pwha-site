@@ -215,6 +215,11 @@ When the new hockey logo arrives:
 - The importer marks a player G only when goalie appearances outnumber
   skater appearances (skaters who filled in once or twice stay F/D/P).
 
+- Captains (`roster.csv` `captain`, C or A) are named after summer and
+  hold through that school year's leveling event, regular season and
+  post-season (City Championships / Texas Cup), never the summer season
+  (user, 2027-01-01). Mark all three rows for that team.
+
 ## Championships and all-time leaders
 
 - `/history/championships/` (`history/championships.njk`): title banners
