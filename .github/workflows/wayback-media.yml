@@ -22,7 +22,9 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - run: python3 scripts/wayback-fetch-media.py
+      - name: Download files
+        timeout-minutes: 110
+        run: python3 scripts/wayback-fetch-media.py
       - uses: actions/upload-artifact@v4
         if: always()
         with:
