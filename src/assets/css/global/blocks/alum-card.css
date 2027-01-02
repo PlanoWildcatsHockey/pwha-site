@@ -1,4 +1,4 @@
-/* Alumni list: one card per player, photo (or initials) beside the name,
+/* Alumni list, coach and officer cards: one card per person, photo (or initials) beside the name,
    position/number/team and a career line. The whole card is the link.
    data-memorial gives the In Memoriam cards a silver edge. */
 
@@ -88,4 +88,9 @@
   background: var(--color-primary-surface);
   border-color: var(--color-primary-surface);
   color: var(--color-light);
+}
+
+/* Long lines (officer role emails) wrap inside the card. */
+.alum-card__meta {
+  overflow-wrap: anywhere;
 }

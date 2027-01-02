@@ -49,7 +49,7 @@ layout: page
               <tr>
                 <td data-label="Role">{{ c.role }}</td>
                 <td data-label="Name">
-                  {{ c.name }}
+                  <a href="/coaches/{{ c.slug }}/">{{ c.name }}</a>
                   {% if c.email %}
                     <a href="mailto:{{ c.email }}" aria-label="Email {{ c.name }}" style="margin-inline-start: var(--space-xs)">✉</a>
                   {% endif %}

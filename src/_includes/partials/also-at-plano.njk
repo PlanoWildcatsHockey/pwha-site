@@ -1,0 +1,27 @@
+{#
+  "Around the club" side card: links a person's player, coach and board
+  pages together (same name in players / coaches / officers CSVs; see
+  src/_config/utils/people.js). Set before including:
+    personFirst   first name, for the link text
+    linkPlayer    player page slug, or null (leave null on the player page)
+    linkCoach     coach page slug, or null (leave null on the coach page)
+    boardRoles    [{seasonLabel, role}] from officers.csv, newest first
+#}
+{% if linkPlayer or linkCoach or boardRoles.length %}
+  <section class="side-card flow" aria-labelledby="club-heading">
+    <h2 id="club-heading" class="side-card__title">Around the club</h2>
+    {% if linkPlayer or linkCoach %}
+      <ul class="link-list" role="list">
+        {% if linkPlayer %}<li><a href="/players/{{ linkPlayer }}/" class="no-indicator">{{ personFirst }}’s player page<span aria-hidden="true">→</span></a></li>{% endif %}
+        {% if linkCoach %}<li><a href="/coaches/{{ linkCoach }}/" class="no-indicator">{{ personFirst }}’s coaching page<span aria-hidden="true">→</span></a></li>{% endif %}
+      </ul>
+    {% endif %}
+    {% if boardRoles.length %}
+      <p class="side-card__body"><strong>PWHA board</strong></p>
+      <ul class="honor-list side-card__body" role="list">
+        {% for r in boardRoles %}<li>{{ r.role }}, {{ r.seasonLabel }}</li>{% endfor %}
+      </ul>
+      <p class="side-card__more"><a href="/about/officers/">PWHA officers</a></p>
+    {% endif %}
+  </section>
+{% endif %}

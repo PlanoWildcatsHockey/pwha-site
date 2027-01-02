@@ -1,0 +1,26 @@
+{#
+  One coach as an alum-card (block: alum-card.css): photo or initials, name,
+  a role line and a years line. Set `c` (a coach from coaches.js) and, for
+  the current staff, `cardRole` (that team's role this season).
+#}
+<a class="alum-card no-indicator" href="/coaches/{{ c.slug }}/">
+  <span class="alum-card__avatar" aria-hidden="true">
+    {% if c.photo %}
+      {% imageKeys { "src": c.photo, "alt": "", "widths": [120, 240], "sizes": "4rem", "imageClass": "alum-card__photo" } %}
+    {% else %}{{ c.firstName | first }}{{ c.lastName | first }}{% endif %}
+  </span>
+  <span class="alum-card__text">
+    <span class="alum-card__name">{{ c.name }}</span>
+    <span class="alum-card__meta">
+      {%- if cardRole -%}{{ cardRole }}{%- else -%}{{ c.mainRole }}{% if c.lastTeamLabel %} · {{ c.lastTeamLabel }}{% endif %}{%- endif -%}
+    </span>
+    <span class="alum-card__stats">
+      {%- if cardRole -%}
+        {% if c.firstYear and c.firstYear < c.lastYear - 1 %}With Plano since {{ c.firstYear }}{% else %}First season with Plano{% endif %}
+      {%- else -%}
+        {{ c.yearsCoached }} · {{ c.schoolYearCount }} {{ "season" if c.schoolYearCount == 1 else "seasons" }}
+      {%- endif -%}
+      {%- if c.headRecord %} · <strong>{{ c.headRecord }}</strong> as head coach{% endif -%}
+    </span>
+  </span>
+</a>

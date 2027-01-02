@@ -31,11 +31,22 @@ export const filterCurrentStaff = (coaches, teamSlug) => {
   if (!Array.isArray(coaches)) return [];
   return coaches
     .filter(c => c.status === 'current' && c.currentAssignments?.some(a => a.team === teamSlug))
-    .map(c => ({
-      ...c,
-      role: c.currentAssignments.find(a => a.team === teamSlug)?.role ?? c.role
-    }));
+    .map(c => {
+      const a = c.currentAssignments.find(x => x.team === teamSlug);
+      return {...c, role: a?.role ?? c.role, teamLabel: a?.teamLabel ?? null};
+    });
 };
+
+/** Staff in bench order: head coach first, then assistants, other roles, managers last. */
+export const sortStaff = staff => {
+  if (!Array.isArray(staff)) return [];
+  const rank = r => (/head coach/i.test(r ?? '') ? 0 : /assistant/i.test(r ?? '') ? 1 : /manager/i.test(r ?? '') ? 3 : 2);
+  return [...staff].sort((a, b) => rank(a.role) - rank(b.role) || a.lastName.localeCompare(b.lastName));
+};
+
+/** First school year any coach on record coached (for "since 2014"). */
+export const staffSince = coaches =>
+  Array.isArray(coaches) ? Math.min(...coaches.map(c => c.firstYear).filter(Boolean)) : null;
 
 /**
  * Players rostered for a given season, optionally restricted to one team.

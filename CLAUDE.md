@@ -220,6 +220,28 @@ When the new hockey logo arrives:
   post-season (City Championships / Texas Cup), never the summer season
   (user, 2027-01-01). Mark all three rows for that team.
 
+## Coaches, officers and cross-links (2027-01-01)
+
+- `/coaches/` (`coaches/index.njk`): this season's staff as cards by team
+  (`partials/coach-card.njk`, `alum-card` block), former coaches and staff
+  by most recent season, then a sortable table of everyone. Each coach has
+  `/coaches/<slug>/` (`coaches/coach-profile.njk`): page-hero, "Behind the
+  bench" stat panel (record as head coach, seasons, games, win %, titles),
+  titles, coaching history with each team's record (tournament rows behind
+  the same checkbox as player pages). Records come from `games.csv` and
+  count every game with a result, tournaments included; titles from
+  seasons.csv `finish` / `jv_finish`. Photos: `src/assets/images/coaches/
+  <slug>.jpg` (found by name, like player portraits).
+- `/about/officers/` (`about/officers.njk`): this year's board as cards with
+  role emails, then past boards by year. No separate officer pages.
+- Cross-links: the same first and last name in players.csv, coaches.csv and
+  officers.csv is the same person (`src/_config/utils/people.js`). Player
+  and coach pages get an "Around the club" side card
+  (`partials/also-at-plano.njk`) linking each other and listing board roles;
+  player heroes get a "Plano coach" pill, coach heroes "Played for Plano";
+  officer cards link to the coach (or player) page. Spell names the same in
+  every file. Season pages and team pages link staff names to coach pages.
+
 ## Championships and all-time leaders
 
 - `/history/championships/` (`history/championships.njk`): title banners

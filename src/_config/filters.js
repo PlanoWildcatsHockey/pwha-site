@@ -9,7 +9,7 @@ import {sortAlphabetically} from './filters/sort-alphabetic.js';
 import {splitlines} from './filters/splitlines.js';
 import {striptags} from './filters/striptags.js';
 import {slugifyString} from './filters/slugify.js';
-import {filterCurrentStaff, filterDeceased, filterStatus, groupByYear, playersInSeason, rosterGroups} from './filters/players.js';
+import {filterCurrentStaff, sortStaff, staffSince, filterDeceased, filterStatus, groupByYear, playersInSeason, rosterGroups} from './filters/players.js';
 
 export default {
   toISOString,
@@ -34,6 +34,8 @@ export default {
   sortAlphabetically,
   slugifyString,
   filterCurrentStaff,
+  sortStaff,
+  staffSince,
   filterDeceased,
   filterStatus,
   groupByYear,

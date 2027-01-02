@@ -1,0 +1,192 @@
+---
+layout: base
+pagination:
+  data: coaches
+  size: 1
+  alias: coach
+permalink: "coaches/{{ coach.slug }}/index.html"
+eleventyComputed:
+  title: "{{ coach.name }} — Plano Wildcats"
+  description: "{{ coach.name }}, {{ 'Plano Wildcats ' + coach.mainRole if coach.status == 'current' else 'former Plano Wildcats ' + (coach.mainRole | lower) }}{% if coach.yearsCoached %} ({{ coach.yearsCoached }}){% endif %}."
+---
+
+{#
+  Coach page, in the player pages' look (partials/player-page.njk): maroon
+  hero with this season's roles, a "Behind the bench" stat panel (record as
+  head coach, seasons, games, titles), coaching history by season with the
+  team's record, and an aside for About, a link to their player page when
+  they also played for Plano, contact (current staff) and links.
+  Data: coaches.js.
+#}
+{% set isCurrent = coach.status == "current" %}
+{% set eventCount = 0 %}
+{% for r in coach.history %}{% if r.isTournament %}{% set eventCount = eventCount + 1 %}{% endif %}{% endfor %}
+{% set hasAside = coach.bio or coach.playerSlug or coach.officerRoles.length or (isCurrent and coach.email) or coach.socials.length %}
+
+<section class="page-hero" aria-labelledby="coach-name">
+  <div class="wrapper">
+    <div class="page-hero__inner">
+      <div class="page-hero__text">
+        <p class="page-hero__kicker">
+          {%- if isCurrent -%}
+            Plano Wildcats {{ "staff" if coach.isManager else "coaching staff" }} · {{ coach.activeSeasonName }}
+          {%- else -%}
+            Former Plano Wildcats {{ "staff" if coach.isManager else "coach" }}{% if coach.yearsCoached %} · {{ coach.yearsCoached }}{% endif %}
+          {%- endif -%}
+        </p>
+        <div class="page-hero__heading" style="--fit-em: {{ coach.name | heroFit }}">
+          <h1 id="coach-name" class="page-hero__title">{{ coach.name }}</h1>
+        </div>
+        <ul class="page-hero__pills" role="list">
+          {% if isCurrent %}
+            {% for a in coach.currentAssignments %}
+              <li class="page-hero__pill"{% if loop.first %} data-variant="silver"{% endif %}>{{ a.teamLabel }} · {{ a.role }}</li>
+            {% endfor %}
+          {% elif coach.mainRole %}
+            <li class="page-hero__pill" data-variant="silver">{{ coach.mainRole }}</li>
+          {% endif %}
+          {% if coach.firstYear %}<li class="page-hero__pill">{{ "Since " + coach.firstYear if isCurrent else coach.yearsCoached }}</li>{% endif %}
+          {% if coach.playerSlug %}<li class="page-hero__pill"><a href="/players/{{ coach.playerSlug }}/">Played for Plano</a></li>{% endif %}
+        </ul>
+      </div>
+      {% if coach.photo %}
+        {%
+          imageKeys {
+            "src": coach.photo,
+            "alt": coach.name,
+            "loading": "eager",
+            "containerClass": "page-hero__media page-hero__media--portrait",
+            "widths": [300, 520, 800],
+            "sizes": "16.25rem"
+          }
+        %}
+      {% endif %}
+    </div>
+  </div>
+</section>
+
+<div class="wrapper">
+  <div class="flow region" style="--flow-space: var(--space-xl); --region-space-top: var(--space-m)">
+    <div{% if hasAside %} class="sidebar" data-direction="rtl"{% endif %} style="--sidebar-target-width: 20rem; --sidebar-content-min-width: 60%; --gutter: var(--space-xl)">
+      <div class="flow" style="--flow-space: var(--space-xl)">
+
+        {% if coach.seasons.length %}
+          <section class="stat-panel" aria-labelledby="bench-heading">
+            <div class="stat-panel__head">
+              <h2 id="bench-heading">Behind the bench</h2>
+              <span>{{ coach.yearsCoached }}</span>
+            </div>
+            <div class="stat-panel__main">
+              {% if coach.headRecord %}
+                <div class="stat-panel__hero">
+                  <span class="stat-panel__hero-value">{{ coach.headRecord }}</span>
+                  <span class="stat-panel__hero-label">Record as head coach</span>
+                </div>
+              {% else %}
+                <div class="stat-panel__hero">
+                  <span class="stat-panel__hero-value">{{ coach.schoolYearCount }}</span>
+                  <span class="stat-panel__hero-label">{{ "Season" if coach.schoolYearCount == 1 else "Seasons" }}</span>
+                </div>
+              {% endif %}
+              <dl class="stat-panel__list">
+                {% if coach.headRecord %}<div class="stat-panel__item"><dt>Seasons</dt><dd>{{ coach.schoolYearCount }}</dd></div>{% endif %}
+                <div class="stat-panel__item"><dt>Games</dt><dd>{{ coach.gamesCoached }}</dd></div>
+                {% if coach.headWinPct !== null %}<div class="stat-panel__item"><dt>Win %</dt><dd>{{ coach.headWinPct | savePct }}</dd></div>{% endif %}
+                {% if coach.titles.length %}<div class="stat-panel__item"><dt>Titles</dt><dd>{{ coach.titles.length }}</dd></div>{% endif %}
+              </dl>
+            </div>
+            <div class="stat-panel__extra">
+              <span class="stat-panel__extra-label">{{ "Roles" if coach.roles.length > 1 else "Role" }}</span>
+              <span>{{ coach.roles | join(" · ") }}</span>
+              {% if coach.headCoachSeasons %}<span><strong>{{ coach.headCoachSeasons }}</strong> {{ "season" if coach.headCoachSeasons == 1 else "seasons" }} as head coach</span>{% endif %}
+              <span class="stat-panel__extra-note">Records count every game with a result, tournaments included</span>
+            </div>
+          </section>
+        {% endif %}
+
+        {% if coach.titles.length %}
+          <section class="flow" style="--flow-space: var(--space-s)" aria-labelledby="titles-heading">
+            <div class="section-head"><h2 id="titles-heading">Titles</h2></div>
+            <ul class="honor-list" role="list">
+              {% for t in coach.titles %}
+                <li><a href="/history/seasons/{{ t.season }}/">{{ t.seasonName }}</a> {{ t.teamLabel }}: {{ t.title }} ({{ t.role }})</li>
+              {% endfor %}
+            </ul>
+          </section>
+        {% endif %}
+
+        {% if coach.history.length %}
+          <section class="season-history flow" aria-labelledby="history-heading" style="--flow-space: var(--space-m)">
+            <div class="section-head">
+              <h2 id="history-heading">Coaching history</h2>
+              {% if eventCount %}
+                <label class="season-history__toggle">
+                  <input type="checkbox" class="season-history__checkbox">
+                  Show tournaments and festivals ({{ eventCount }})
+                </label>
+              {% endif %}
+            </div>
+            <div class="stats-table-wrap">
+              <table class="stats-table" aria-label="{{ coach.name }} coaching history">
+                <thead>
+                  <tr>
+                    <th scope="col">Season</th>
+                    <th scope="col">Team</th>
+                    <th scope="col">Role</th>
+                    <th scope="col" class="stats-table__n">Record</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  {% for r in coach.history %}
+                    <tr{% if r.isTournament %} class="stats-table__event"{% endif %}>
+                      <th scope="row"><a href="/history/seasons/{{ r.season }}/#team-{{ r.team }}">{{ r.seasonName }}</a></th>
+                      <td class="stats-table__nowrap">{{ r.teamLabel }}{% if r.title %} <span class="finish-badge" data-finish="{{ r.title | slugify }}">{{ r.title }}</span>{% endif %}</td>
+                      <td>{{ r.role }}</td>
+                      <td class="stats-table__n{% if r.isHeadCoach %} stats-table__key{% endif %}">{{ r.recordText or "—" }}</td>
+                    </tr>
+                  {% endfor %}
+                </tbody>
+              </table>
+            </div>
+          </section>
+        {% else %}
+          <p><em>No seasons on record yet.</em></p>
+        {% endif %}
+      </div>
+
+      {% if hasAside %}
+        <aside class="flow" style="--flow-space: var(--space-m)" aria-label="About {{ coach.name }}">
+          {% if coach.bio %}
+            <section class="side-card flow" aria-labelledby="about-heading">
+              <h2 id="about-heading" class="side-card__title">About</h2>
+              <p class="side-card__body">{{ coach.bio }}</p>
+            </section>
+          {% endif %}
+
+          {% set personFirst = coach.firstName %}{% set linkPlayer = coach.playerSlug %}{% set linkCoach = null %}{% set boardRoles = coach.officerRoles %}
+          {% include "partials/also-at-plano.njk" %}
+
+          {% if (isCurrent and coach.email) or coach.socials.length %}
+            <section class="side-card flow" aria-labelledby="links-heading">
+              <h2 id="links-heading" class="side-card__title">{{ "Contact & links" if (isCurrent and coach.email) else "Links" }}</h2>
+              <ul class="link-list" role="list">
+                {% if isCurrent and coach.email %}
+                  <li><a href="mailto:{{ coach.email }}" class="no-indicator">Email {{ coach.firstName }}<span aria-hidden="true">✉</span></a></li>
+                {% endif %}
+                {% for link in coach.socials %}
+                  <li><a href="{{ link.url }}" class="no-indicator" target="_blank" rel="noopener me">{{ link.label }}<span aria-hidden="true">↗</span><span class="visually-hidden"> (opens another site)</span></a></li>
+                {% endfor %}
+              </ul>
+            </section>
+          {% endif %}
+        </aside>
+      {% endif %}
+    </div>
+
+    <p class="profile-update" data-pagefind-ignore>
+      Something missing or out of date? <a href="/contact/">Let us know</a>.
+    </p>
+
+    <p><a href="/coaches/">&larr; Back to coaches &amp; staff</a></p>
+  </div>
+</div>

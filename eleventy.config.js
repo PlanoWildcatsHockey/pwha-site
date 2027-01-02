@@ -101,6 +101,8 @@ export default async function (eleventyConfig) {
   eleventyConfig.addFilter('slugify', filters.slugifyString);
   // Player-data filters used by Teams and History pages
   eleventyConfig.addFilter('filterCurrentStaff', filters.filterCurrentStaff);
+  eleventyConfig.addFilter('sortStaff', filters.sortStaff);
+  eleventyConfig.addFilter('staffSince', filters.staffSince);
   eleventyConfig.addFilter('filterDeceased', filters.filterDeceased);
   eleventyConfig.addFilter('filterStatus', filters.filterStatus);
   eleventyConfig.addFilter('groupByYear', filters.groupByYear);

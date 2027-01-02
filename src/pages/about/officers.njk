@@ -1,75 +1,91 @@
 ---
 title: PWHA Officers
 permalink: /about/officers/index.html
-description: The current officers of the Plano Wildcats Hockey Association.
-layout: page
+description: The officers of the Plano Wildcats Hockey Association, this year and every board on record.
+layout: base
 ---
 
-<div class="flow" style="--flow-space: var(--space-l)">
+{#
+  PWHA officers in the player and coach pages' look: this year's board as
+  cards (alum-card block), then every past board by year. A name links to
+  the person's coaching or player page when they have one (officers.js via
+  src/_config/utils/people.js); role emails show for the current board.
+#}
+{% macro officerCard(o, showEmail) %}
+  <div class="alum-card">
+    <span class="alum-card__avatar" aria-hidden="true">{{ o.firstName | first }}{{ o.lastName | first }}</span>
+    <span class="alum-card__text">
+      <span class="alum-card__name">
+        {%- if o.coachSlug %}<a href="/coaches/{{ o.coachSlug }}/">{{ o.name }}</a>
+        {%- elif o.playerSlug %}<a href="/players/{{ o.playerSlug }}/">{{ o.name }}</a>
+        {%- else %}{{ o.name }}{% endif -%}
+      </span>
+      <span class="alum-card__meta">{{ o.role }}</span>
+      {% if o.boardYears > 1 %}
+        <span class="alum-card__stats">{{ o.boardYears }} years on the board · since {{ o.since }}</span>
+      {% endif %}
+      {% if o.coachSlug %}<span class="alum-card__meta"><a href="/coaches/{{ o.coachSlug }}/">Also on the coaching staff</a></span>{% endif %}
+      {% if showEmail and o.email %}<span class="alum-card__meta"><a href="mailto:{{ o.email }}">Email {{ o.firstName }}<span class="visually-hidden"> ({{ o.email }})</span></a></span>{% endif %}
+    </span>
+  </div>
+{% endmacro %}
 
-  <p>
-    The Plano Wildcats Hockey Association is a parent-run organization.
-    Officers serve on a volunteer basis and are elected each season.
-  </p>
-
-  {% if officers.current.length %}
-    <section>
-      <h2 class="section-heading-accent">{{ officers.currentSeason }} Officers</h2>
-      <div class="table-wrap">
-        <table>
-          <thead>
-            <tr>
-              <th scope="col">Role</th>
-              <th scope="col">Officer</th>
-            </tr>
-          </thead>
-          <tbody>
-            {% for o in officers.current %}
-              <tr>
-                <td data-label="Role">{{ o.role }}</td>
-                <td data-label="Officer">{{ o.name }}</td>
-              </tr>
-            {% endfor %}
-          </tbody>
-        </table>
+<section class="page-hero" aria-labelledby="page-title">
+  <div class="wrapper">
+    <div class="page-hero__inner">
+      <div class="page-hero__text">
+        <p class="page-hero__kicker">Plano Wildcats Hockey Association</p>
+        <div class="page-hero__heading" style="--fit-em: {{ "Officers" | heroFit }}">
+          <h1 id="page-title" class="page-hero__title">Officers</h1>
+        </div>
+        <p class="page-hero__meta">The PWHA is a parent-run club. Officers are volunteers, elected each year to run the club alongside the coaching staff.</p>
+        <ul class="page-hero__pills" role="list">
+          {% if officers.currentLabel %}<li class="page-hero__pill" data-variant="silver">{{ officers.currentLabel }} board</li>{% endif %}
+          <li class="page-hero__pill">{{ officers.everyone.length }} officers on record</li>
+          <li class="page-hero__pill"><a href="/coaches/">Coaches &amp; staff</a></li>
+        </ul>
       </div>
-    </section>
-  {% endif %}
+    </div>
+  </div>
+</section>
 
-  <p>For general inquiries, use the <a href="/contact/">Contact Us</a> page.</p>
+<div class="wrapper">
+  <div class="flow region" style="--flow-space: var(--space-xl); --region-space-top: var(--space-m)">
 
-  {# Past boards — all seasons except the current one #}
-  {% if officers.bySeason.length > 1 %}
-    <section>
-      <h2 class="section-heading-accent">Past Boards</h2>
-      <div class="flow" style="--flow-space: var(--space-m)">
+    {% if officers.current.length %}
+      <section class="flow" style="--flow-space: var(--space-m)" aria-labelledby="current-heading">
+        <div class="section-head">
+          <h2 id="current-heading">{{ officers.currentLabel }} board</h2>
+          <a class="section-head__note" href="/contact/">Contact the club</a>
+        </div>
+        <ul class="grid" role="list" style="--grid-min-item-size: min(100%, 18rem); --gutter: var(--space-s)">
+          {% for o in officers.current %}<li>{{ officerCard(o, true) }}</li>{% endfor %}
+        </ul>
+      </section>
+    {% endif %}
+
+    {% if officers.bySeason.length > 1 %}
+      <section class="flow" style="--flow-space: var(--space-l)" aria-labelledby="past-heading">
+        <div class="section-head">
+          <h2 id="past-heading">Past boards</h2>
+          <span class="section-head__note">Newest first</span>
+        </div>
         {% for entry in officers.bySeason %}
-          {% if entry.season != officers.currentSeason %}
-            <details>
-              <summary style="font-weight: var(--font-bold); cursor: pointer;">{{ entry.season }}</summary>
-              <div class="table-wrap" style="margin-block-start: var(--space-xs)">
-                <table>
-                  <thead>
-                    <tr>
-                      <th scope="col">Role</th>
-                      <th scope="col">Officer</th>
-                    </tr>
-                  </thead>
-                  <tbody>
-                    {% for o in entry.officers %}
-                      <tr>
-                        <td data-label="Role">{{ o.role }}</td>
-                        <td data-label="Officer">{{ o.name }}</td>
-                      </tr>
-                    {% endfor %}
-                  </tbody>
-                </table>
+          {% if not loop.first %}
+            <section class="flow" style="--flow-space: var(--space-xs)" aria-labelledby="board-{{ entry.season }}">
+              <div class="section-subhead">
+                <h3 id="board-{{ entry.season }}">{{ entry.label }}</h3>
+                <span class="section-subhead__note">{{ entry.officers.length }} {{ "officer" if entry.officers.length == 1 else "officers" }}</span>
               </div>
-            </details>
+              <ul class="grid" role="list" style="--grid-min-item-size: min(100%, 18rem); --gutter: var(--space-s)">
+                {% for o in entry.officers %}<li>{{ officerCard(o, false) }}</li>{% endfor %}
+              </ul>
+            </section>
           {% endif %}
         {% endfor %}
-      </div>
-    </section>
-  {% endif %}
+      </section>
+    {% endif %}
 
+    <p class="section-subhead__note">Served on an earlier board, or see something missing? <a href="/contact/">Let us know</a>.</p>
+  </div>
 </div>

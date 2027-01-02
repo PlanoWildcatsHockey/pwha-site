@@ -14,6 +14,7 @@ import {leagueUrl, jvLabel} from '../_config/utils/league-links.js';
 import {loadSeasonLinks} from '../_config/utils/season-links.js';
 import {findPhoto, photoPath} from '../_config/utils/photos.js';
 import {normalizeInterest, interestGroups} from '../_config/utils/interests.js';
+import {people} from '../_config/utils/people.js';
 
 // "Band; Robotics; Fishing" -> ['Band', 'Robotics', 'Fishing']
 const splitList = v => (orNull(v) ? v.split(';').map(s => s.trim()).filter(Boolean) : []);
@@ -313,6 +314,9 @@ export default function () {
       // Outside links that name this player (sources/season-links.csv)
       links: seasonLinks.filter(l => l.players.includes(slugify(`${p.first_name} ${p.last_name}`))),
       leaguePlayerIds,
+      // Also on the coaching staff or the board (same name; utils/people.js).
+      coachSlug: people().coachSlugs.has(slug) ? slug : null,
+      officerRoles: people().officerRoles[slug] ?? [],
       // Outside hockey profiles (full URLs in players.csv), in display order.
       hockeyProfiles: [
         ['Elite Prospects', p.eliteprospects],

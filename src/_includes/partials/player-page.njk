@@ -10,7 +10,7 @@
   Every page links to its profile update form (players/update-form.njk).
 #}
 {% set stories = collections.allPosts | storiesForPlayer(player, 6) %}
-{% set hasAside = player.bio or player.honors.length or player.interests.length or player.hockeyProfiles.length or player.leagueProfileUrl or player.socials.length or stories.length %}
+{% set hasAside = player.coachSlug or player.officerRoles.length or player.bio or player.honors.length or player.interests.length or player.hockeyProfiles.length or player.leagueProfileUrl or player.socials.length or stories.length %}
 
 <section class="page-hero"{% if player.heroPhoto %} data-photo{% endif %} aria-labelledby="player-name" style="{% if player.heroFocus %}--hero-focus: {{ player.heroFocus }};{% endif %}{% if player.photoFocus %} --photo-focus: {{ player.photoFocus }};{% endif %}">
   {% if player.heroPhoto %}
@@ -57,6 +57,7 @@
           {% if player.shoots %}<li class="page-hero__pill">Shoots {{ player.shoots }}</li>{% endif %}
           {% if player.gradYear and not isAlumni %}<li class="page-hero__pill">Class of {{ player.gradYear }}</li>{% endif %}
           {% if isAlumni and player.number %}<li class="page-hero__pill">Wore #{{ player.number }}</li>{% endif %}
+          {% if player.coachSlug %}<li class="page-hero__pill"><a href="/coaches/{{ player.coachSlug }}/">Plano coach</a></li>{% endif %}
         </ul>
       </div>
       {% if player.portrait %}
@@ -176,6 +177,9 @@
               </ul>
             </section>
           {% endif %}
+
+          {% set personFirst = player.firstName %}{% set linkPlayer = null %}{% set linkCoach = player.coachSlug %}{% set boardRoles = player.officerRoles %}
+          {% include "partials/also-at-plano.njk" %}
 
           {% if stories.length %}
             <section class="side-card flow" aria-labelledby="news-heading">

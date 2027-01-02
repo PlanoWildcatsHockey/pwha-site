@@ -17,7 +17,7 @@
     {% if staff.length %}
       <span class="section-head__note">
         {%- for c in staff -%}
-          {{ c.role }} {{ c.name }}{% if not loop.last %} · {% endif %}
+          {{ c.role }} <a href="/coaches/{{ c.slug }}/">{{ c.name }}</a>{% if not loop.last %} · {% endif %}
         {%- endfor -%}
       </span>
     {% endif %}
