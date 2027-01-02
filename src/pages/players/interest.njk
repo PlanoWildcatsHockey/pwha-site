@@ -72,9 +72,6 @@
                       {{ bits | join(" · ") }}
                     </span>
                     {% if p.gradYear %}<span class="alum-card__meta">Class of {{ p.gradYear }}</span>{% endif %}
-                    {% set others = [] %}
-                    {% for t in p.interestTags %}{% if t.name != interest.name %}{% set others = (others.push(t.name), others) %}{% endif %}{% endfor %}
-                    {% if others.length %}<span class="alum-card__stats">Also: {{ others | join(", ") }}</span>{% endif %}
                   </span>
                 </a>
               </li>
