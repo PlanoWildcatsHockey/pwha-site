@@ -1,0 +1,36 @@
+name: Copy recovered media to a branch
+
+# One-off: takes the wayback-media zip from run 53330884665 and commits it to
+# the orphan branch `wayback-media` (not merged, not deployed), so it can be
+# fetched over git.
+on:
+  workflow_dispatch:
+  push:
+    branches: [wayback-fixes]
+    paths:
+      - .github/workflows/wayback-media-branch.yml
+
+permissions:
+  contents: write
+  actions: read
+
+jobs:
+  copy:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          name: wayback-media
+          run-id: 53330884665
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          path: media
+      - name: Commit to wayback-media branch
+        run: |
+          cd media
+          git init -q -b wayback-media
+          git config user.name "github-actions[bot]"
+          git config user.email "41898281+github-actions[bot]@users.noreply.github.com"
+          printf '# Recovered media\n\nPhotos and documents from the club'"'"'s old websites, pulled from the Wayback Machine on 2027-01-02 (run 53330884665). Not part of the site. See sources/wayback/README.md on the wayback-fixes branch.\n' > README.md
+          git add -A
+          git commit -q -m "Recovered media from the Wayback Machine (run 53330884665)"
+          git push -f "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}" wayback-media
