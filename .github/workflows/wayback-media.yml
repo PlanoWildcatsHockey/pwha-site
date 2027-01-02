@@ -1,0 +1,31 @@
+name: Recover media from old sites
+
+# One-off: downloads the photos, flyers and documents from the club's earlier
+# websites (eTeamz, Weebly, SportsEngine, Hostinger) out of the Wayback
+# Machine and uploads them as a zip (the "wayback-media" artifact on the run).
+# Nothing is committed. See scripts/wayback-fetch-media.py.
+on:
+  workflow_dispatch:
+  push:
+    branches: [wayback-fixes]
+    paths:
+      - scripts/wayback-fetch-media.py
+      - sources/wayback/media-manifest.tsv
+      - .github/workflows/wayback-media.yml
+
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python3 scripts/wayback-fetch-media.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: wayback-media
+          path: wayback-media/
+          retention-days: 30

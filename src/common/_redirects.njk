@@ -12,6 +12,45 @@ excludeFromSitemap: true
 {{ oldUrl }} {{ page.url }}
 {%- endfor %}
 {%- endif -%}
-{%- endfor -%}
+{%- endfor %}
+{#- Addresses from the club's earlier sites (found in the Wayback Machine,
+    2027-01-02). Old links to these 404'd after the move, so crawlers and
+    visitors following them hit dead ends. Exact paths first. -#}
+{#- Hostinger site (2024-2026) #}
+/varsity  /teams/varsity/  301
+/junior-varsity  /teams/junior-varsity/  301
+/alumni  /history/alumni/  301
+/sponsor  /sponsors/  301
+{#- Weebly site (about 2013-2017) #}
+/index.html  /  301
+/coaching-staff.html  /coaches/  301
+/pwha-board.html  /about/officers/  301
+/future-wildcats.html  /join/  301
+/contact-us.html  /contact/  301
+/links.html  /resources/  301
+/forms--info.html  /resources/  301
+/impact-concussion-test.html  /resources/  301
+/summer-league.html  /schedule/  301
+/photo-gallery.html  /history/  301
+/logos.html  /about/  301
+/2013-2014-at-a-glance.html  /history/seasons/  301
+/2014-2015-at-a-glance.html  /history/seasons/  301
+/2015-2016-at-a-glance.html  /history/seasons/  301
+/2016-2017-at-a-glance.html  /history/seasons/  301
+/2017-2018-at-a-glance.html  /history/seasons/  301
+{#- SportsEngine site (about 2018-2024) #}
+/spiritwear  /support/  301
+/page/show/4100113-sponsors  /sponsors/  301
+/page/show/4100015-future-wildcats  /join/  301
+/page/show/4099981-varsity  /teams/varsity/  301
+/page/show/4099987-junior-varsity  /teams/junior-varsity/  301
 {# Blog was renamed to News; catch the listing, its pagination, and every individual post. #}
 /blog/*  /news/:splat  301
+{#- Catch-alls for the rest of the SportsEngine addresses. #}
+/page/show/*  /teams/  301
+/roster/show/*  /teams/  301
+/schedule/team_instance/*  /schedule/  301
+/stats/*  /history/leaders/  301
+/news_article/*  /news/  301
+/photo_gallery/*  /history/  301
+/gallery/*  /history/  301
