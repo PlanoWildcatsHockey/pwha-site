@@ -22,7 +22,7 @@ eleventyComputed:
   Answers go into sources/players.csv: grad_year, position, shoots, school,
   pronunciation, bio, nickname, plano_means, memories, honors and interests
   (lists separated by semicolons), college columns, socials (instagram,
-  twitter, linkedin, facebook, youtube) and show_socials, eliteprospects and
+  twitter, linkedin, facebook, youtube, website) and show_socials, eliteprospects and
   graet. Hockey profiles always show, so they aren't behind show_socials.
 #}
 {% set isPast = player.status != "current" %}
@@ -167,6 +167,10 @@ eleventyComputed:
     <div class="contact-form__field">
       <label for="pu-youtube">YouTube channel link</label>
       <input type="url" id="pu-youtube" name="youtube" value="{% for link in player.socials %}{% if link.label == 'YouTube' %}{{ link.url }}{% endif %}{% endfor %}" placeholder="https://www.youtube.com/@…" autocomplete="off">
+    </div>
+    <div class="contact-form__field">
+      <label for="pu-website">Personal website</label>
+      <input type="url" id="pu-website" name="website" value="{% for link in player.socials %}{% if link.label == 'Website' %}{{ link.url }}{% endif %}{% endfor %}" placeholder="https://…" autocomplete="url">
     </div>
     <label class="contact-form__agree">
       <input type="checkbox" name="show_social_links" value="Yes"{% if player.socials.length %} checked{% endif %}>
