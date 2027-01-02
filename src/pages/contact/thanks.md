@@ -1,4 +1,5 @@
 ---
+noindex: true
 title: Message Sent
 permalink: /contact/thanks/index.html
 description: Your message to the Plano Wildcats Hockey Association board has been sent.

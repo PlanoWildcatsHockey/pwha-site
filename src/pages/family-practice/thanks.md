@@ -1,4 +1,5 @@
 ---
+noindex: true
 title: You're Signed Up
 permalink: /family-practice/thanks/index.html
 description: Your Family Practice sign-up has been sent to the Plano Wildcats Hockey Association.

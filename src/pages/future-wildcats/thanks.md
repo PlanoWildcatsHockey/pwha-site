@@ -1,4 +1,5 @@
 ---
+noindex: true
 title: You're Signed Up
 permalink: /future-wildcats/thanks/index.html
 description: Your Future Wildcats sign-up has been sent to the Plano Wildcats Hockey Association.

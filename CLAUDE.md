@@ -316,6 +316,10 @@ When the new hockey logo arrives:
 - Goalies on TSHL score sheets aren't named; go by jersey number. Varsity:
   #1 Raudeen Roodgarmi, #35 Andrew Drake. Scholastic: #88 Ayden Shobe,
   #18 Isaac Bywater.
+- `noindex: true` in a page's front matter keeps it out of site search
+  (base.njk drops `data-pagefind-body`, so Pagefind skips the page) and adds
+  `noindex` robots meta. Set on the player update forms and every form
+  thanks page. `data-pagefind-ignore` alone still indexes the page title.
 - eleventy-fetch returns a Buffer on cache hits; wrap it with `String()`.
 - The `image`/`imageKeys` shortcode writes resized images to `.cache/@11ty/img/`
   and copies the ones each build uses into `dist/assets/images/` after the

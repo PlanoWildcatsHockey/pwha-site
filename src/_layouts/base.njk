@@ -51,7 +51,7 @@
     {% endset %}
     {% include "partials/header.njk" %}
 
-    <main id="main" class="flow" data-pagefind-body>
+    <main id="main" class="flow"{% if not noindex %} data-pagefind-body{% endif %}>
       {{ content | safe }}
     </main>
 

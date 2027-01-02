@@ -12,8 +12,11 @@
 <meta name="theme-color" content="{{ meta.themeDark }}" media="(prefers-color-scheme: dark)" />
 <meta name="theme-color" content="{{ meta.themeLight }}" media="(prefers-color-scheme: light)" />
 <!-- Search Engines -->
-<meta name="robots" content="index,follow" />
-<meta name="googlebot" content="index,follow" />
+{#- noindex: true in front matter keeps a page out of site search (no
+    data-pagefind-body in base.njk) and out of search engines. -#}
+{%- set robots = "noindex,follow" if noindex else "index,follow" %}
+<meta name="robots" content="{{ robots }}" />
+<meta name="googlebot" content="{{ robots }}" />
 <!-- Made with Eleventy! -->
 <meta name="generator" content="{{ eleventy.generator }}" />
 <!-- Disable automatic detection and formatting of possible phone numbers -->

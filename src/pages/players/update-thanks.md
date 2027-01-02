@@ -1,4 +1,5 @@
 ---
+noindex: true
 title: Thanks for the Update
 permalink: /players/update/thanks/index.html
 description: Your player profile update has been sent to the Plano Wildcats Hockey Association.
