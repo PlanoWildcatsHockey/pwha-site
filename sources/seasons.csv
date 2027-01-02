@@ -1,5 +1,7 @@
 id,name,active,sort_order,league_name,league_short,division,jv_division,league_id,varsity_team_id,jv_team_id,hero_image,finish,jv_finish,varsity_team_photo,jv_team_photo,league_season_id
 1997,Inaugural Season,FALSE,1,,,High School,,,,,,Champions,,,,
+2006-2007,2006-2007 Season,FALSE,5,,,High School,,,,,,,,,,
+2010-2011,2010-2011 Season,FALSE,7,,,High School,,,,,,,,,,
 2014-2015,2014-2015 Season,FALSE,10,AT&T Metro High School Hockey League,ATT MHSHL,,JV-Silver,31,,873,,,,,,74
 2015-city-championships,2015 City Championships,FALSE,20,AT&T Metro High School Hockey League,ATT MHSHL,,JV-Silver,31,,2092,,,,,,108
 2015-summer,Summer 2015,FALSE,30,AT&T Metro High School Hockey League,ATT MHSHL,Varsity,JV,31,2994,3009,,,,,,138

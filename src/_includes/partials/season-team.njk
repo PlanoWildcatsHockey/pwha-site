@@ -110,11 +110,15 @@
                     {% if p.status %}<a href="/players/{{ p.slug }}/">{{ p.name }}</a>{% else %}{{ p.name }}{% endif %}
                     {%- if e.captain %}<span class="captain-badge" title="{{ 'Captain' if e.captain == 'C' else 'Alternate captain' }}">{{ e.captain }}</span>{% endif %}
                   </th>
-                  <td class="stats-table__n">{{ l.gp }}</td>
-                  <td class="stats-table__n">{{ l.w }}-{{ l.l }}{% if l.otl %}-{{ l.otl }}{% endif %}</td>
-                  <td class="stats-table__n stats-table__wide">{{ l.sv }}</td>
-                  <td class="stats-table__n stats-table__key">{{ l.svPct | savePct if l.sa else "—" }}</td>
-                  <td class="stats-table__n">{{ l.so }}</td>
+                  {% if l %}
+                    <td class="stats-table__n">{{ l.gp }}</td>
+                    <td class="stats-table__n">{{ l.w }}-{{ l.l }}{% if l.otl %}-{{ l.otl }}{% endif %}</td>
+                    <td class="stats-table__n stats-table__wide">{{ l.sv }}</td>
+                    <td class="stats-table__n stats-table__key">{{ l.svPct | savePct if l.sa else "—" }}</td>
+                    <td class="stats-table__n">{{ l.so }}</td>
+                  {% else %}
+                    <td class="stats-table__n">—</td><td class="stats-table__n">—</td><td class="stats-table__n stats-table__wide">—</td><td class="stats-table__n stats-table__key">—</td><td class="stats-table__n">—</td>
+                  {% endif %}
                 </tr>
               {% endfor %}
             </tbody>

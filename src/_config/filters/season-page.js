@@ -12,8 +12,12 @@ import {playersInSeason} from './players.js';
  */
 export const teamSheet = (players, seasonId, team) => {
   const roster = playersInSeason(players, seasonId, team);
+  // Goalies by their stats; without any (seasons we only have a roster
+  // for), by the position they were listed at.
+  const isGoalie = p =>
+    p.seasonEntry.total?.goalie || (!p.seasonEntry.total?.skater && p.seasonEntry.position === 'G');
   const skaters = roster
-    .filter(p => !p.seasonEntry.total?.goalie || p.seasonEntry.total?.skater?.gp)
+    .filter(p => !isGoalie(p) || p.seasonEntry.total?.skater?.gp)
     .map(p => ({...p, line: p.seasonEntry.total?.skater ?? null}))
     .sort(
       (a, b) =>
@@ -24,9 +28,9 @@ export const teamSheet = (players, seasonId, team) => {
         a.lastName.localeCompare(b.lastName)
     );
   const goalies = roster
-    .filter(p => p.seasonEntry.total?.goalie)
-    .map(p => ({...p, line: p.seasonEntry.total.goalie}))
-    .sort((a, b) => b.line.gp - a.line.gp);
+    .filter(isGoalie)
+    .map(p => ({...p, line: p.seasonEntry.total?.goalie ?? null}))
+    .sort((a, b) => (b.line?.gp ?? 0) - (a.line?.gp ?? 0) || a.lastName.localeCompare(b.lastName));
   return {skaters, goalies, count: roster.length, hasStats: roster.some(p => p.seasonEntry.total?.skater || p.seasonEntry.total?.goalie)};
 };
 
