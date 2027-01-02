@@ -172,6 +172,15 @@ When the new hockey logo arrives:
   alumni and former players only, never current players; user decision).
   Each shows only when filled in. Keep answers on one line; the CSV parser
   drops double quote marks inside values.
+- "Off the ice" pages (2027-01-01): `/players/off-the-ice/` lists every
+  interest (`players/off-the-ice.njk`), and each interest two or more
+  players share gets `/players/off-the-ice/<slug>/` (`players/interest.njk`,
+  paginated over `src/_data/interests.js`). Player page tags link there
+  only once shared (`interestTags` in `players.js`); single-player tags stay
+  plain. Grouping, the two-player threshold and the spelling alias list
+  (Drama/Theater -> Theatre) are in `src/_config/utils/interests.js`; add
+  aliases there as form submissions bring new spellings. Blocks:
+  `interest-card`, `alum-card` for the player cards.
 - Profile update form: every player page links to
   `/players/<slug>/update/` (`players/update-form.njk`, paginated over
   `players`), prefilled with what's on the page (grad year, position,

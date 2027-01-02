@@ -1,0 +1,44 @@
+/* Off the ice overview (/players/off-the-ice/): one card per interest with
+   its name, how many Wildcats share it and their names. The whole card is
+   the link. Same panel look as alum-card. */
+
+.interest-card {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3xs);
+  block-size: 100%;
+  box-sizing: border-box;
+  padding: var(--space-s);
+  background: var(--color-bg);
+  border: 1px solid var(--color-bg-accent-2);
+  border-inline-start: var(--space-2xs) solid var(--color-primary);
+  color: var(--color-text);
+  text-decoration: none;
+}
+
+.interest-card:hover .interest-card__name,
+.interest-card:focus-visible .interest-card__name {
+  text-decoration: underline;
+}
+
+.interest-card__name {
+  font-family: var(--font-condensed);
+  font-weight: var(--font-bold);
+  font-size: var(--size-step-1);
+  line-height: 1.1;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.interest-card__count {
+  font-size: var(--size-step-min-2);
+  font-weight: var(--font-bold);
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--color-text-accent);
+}
+
+.interest-card__names {
+  font-size: var(--size-step-min-1);
+  line-height: 1.5;
+}

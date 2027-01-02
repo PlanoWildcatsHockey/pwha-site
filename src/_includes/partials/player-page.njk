@@ -154,8 +154,9 @@
             <section class="side-card flow" aria-labelledby="interests-heading">
               <h2 id="interests-heading" class="side-card__title">Off the ice</h2>
               <ul class="tag-list" role="list">
-                {% for interest in player.interests %}<li>{{ interest }}</li>{% endfor %}
+                {% for tag in player.interestTags %}<li>{% if tag.url %}<a href="{{ tag.url }}">{{ tag.name }}<span class="visually-hidden">: all {{ tag.count }} Wildcats</span></a>{% else %}{{ tag.name }}{% endif %}</li>{% endfor %}
               </ul>
+              <p class="side-card__more"><a href="/players/off-the-ice/">Wildcats off the ice</a></p>
             </section>
           {% endif %}
 
