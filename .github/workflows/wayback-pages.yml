@@ -1,0 +1,53 @@
+name: Save archived page text
+concurrency: wayback-media-branch
+
+# Saves the text of every archived page and the YouTube links they hold,
+# committed to the `wayback-media` branch. See scripts/wayback-fetch-pages.py.
+on:
+  workflow_dispatch:
+  push:
+    branches: [wayback-fixes]
+    paths:
+      - scripts/wayback-fetch-pages.py
+      - .github/workflows/wayback-pages.yml
+
+permissions:
+  contents: write
+  actions: read
+
+jobs:
+  pages:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          ref: wayback-media
+          fetch-depth: 0
+          path: wayback-media
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Save page text
+        timeout-minutes: 75
+        run: python3 scripts/wayback-fetch-pages.py
+      - name: Wait for the photo retry job to finish
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          for i in $(seq 1 60); do
+            n=$(gh run list -R ${{ github.repository }} --workflow wayback-media-retry.yml --json status -q '[.[]|select(.status!="completed")]|length')
+            [ "$n" = 0 ] && break; sleep 30
+          done
+      - name: Commit to wayback-media branch
+        if: always()
+        run: |
+          cd wayback-media
+          git config user.name "github-actions[bot]"
+          git config user.email "41898281+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -q -m "Text of archived pages and YouTube links" || exit 0
+          git pull -q --rebase origin wayback-media
+          git push origin HEAD:wayback-media
