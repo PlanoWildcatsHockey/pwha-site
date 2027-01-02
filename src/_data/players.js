@@ -222,12 +222,14 @@ export default function () {
     const gradYear = parseInt(p.grad_year) || null;
     const dateOfDeath = orNull(p.date_of_death);
     const currentYear = new Date().getFullYear();
-    // Alumni means actually graduated (or deceased). Everyone else who
-    // isn't on the active roster (left the team, or no grad year on file)
-    // is a former player: they get a page too, just not on the Alumni list.
+    // Alumni means actually graduated. Everyone else who isn't on the
+    // active roster (left the team, no grad year on file, or passed away
+    // before graduating) is a former player: they get a page too, just not
+    // on the Alumni list. Players who passed away are in the Alumni page's
+    // In Memoriam section either way.
     const status = currentEntry
       ? 'current'
-      : (gradYear && gradYear <= currentYear) || dateOfDeath
+      : gradYear && gradYear <= currentYear
         ? 'alumni'
         : 'former';
 

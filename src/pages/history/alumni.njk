@@ -6,12 +6,13 @@ layout: base
 ---
 
 {#
-  Alumni by class (players.js status "alumni": graduated, or passed away),
-  newest class first, with In Memoriam at the top. Every alum has a profile
+  Alumni by class (players.js status "alumni": graduated), newest class
+  first, with In Memoriam at the top: every listed player who passed away,
+  graduated or not (those who died before graduating are "former"). Every alum has a profile
   page at /players/<slug>/.
 #}
 {% set alums = players | filterStatus("alumni") %}
-{% set inMemoriam = alums | filterDeceased %}
+{% set inMemoriam = players | filterDeceased %}
 {% set byYear = alums | groupByYear %}
 
 <section class="page-hero" aria-labelledby="page-title">

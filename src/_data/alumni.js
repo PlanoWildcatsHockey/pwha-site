@@ -1,9 +1,9 @@
 /**
  * alumni.js — Eleventy global data file
  *
- * Returns players who appear on the alumni/memorial page:
- * - Players who have graduated (gradYear ≤ current year), OR
- * - Players who have passed away (dateOfDeath is set), regardless of grad year
+ * Returns players who have graduated (gradYear ≤ current year). Players who
+ * passed away before graduating are former players; the Alumni page lists
+ * them in In Memoriam from all players, not from this list.
  *
  * Players on the active season's roster are always excluded (they're
  * "current" in players.js), even once their grad year arrives.
