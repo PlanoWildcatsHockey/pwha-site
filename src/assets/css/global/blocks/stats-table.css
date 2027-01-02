@@ -158,3 +158,12 @@
     display: none;
   }
 }
+
+/* Exception: keep the first column (names, years) in view while a wide
+   table scrolls sideways on phones. */
+.stats-table[data-sticky-first] tr > :first-child {
+  position: sticky;
+  inset-inline-start: 0;
+  z-index: 1;
+  background: var(--color-bg);
+}

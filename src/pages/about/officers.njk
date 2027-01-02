@@ -7,7 +7,7 @@ layout: base
 
 {#
   PWHA officers in the player and coach pages' look: this year's board as
-  cards (alum-card block), then every past board by year. A name links to
+  cards (alum-card block), then past boards as one grid (year x role). A name links to
   the person's coaching or player page when they have one (officers.js via
   src/_config/utils/people.js); role emails show for the current board.
 #}
@@ -64,25 +64,40 @@ layout: base
       </section>
     {% endif %}
 
-    {% if officers.bySeason.length > 1 %}
-      <section class="flow" style="--flow-space: var(--space-l)" aria-labelledby="past-heading">
+    {% set grid = officers.pastGrid %}
+    {% if grid.rows.length %}
+      <section class="flow" style="--flow-space: var(--space-m)" aria-labelledby="past-heading">
         <div class="section-head">
           <h2 id="past-heading">Past boards</h2>
           <span class="section-head__note">Newest first</span>
         </div>
-        {% for entry in officers.bySeason %}
-          {% if not loop.first %}
-            <section class="flow" style="--flow-space: var(--space-xs)" aria-labelledby="board-{{ entry.season }}">
-              <div class="section-subhead">
-                <h3 id="board-{{ entry.season }}">{{ entry.label }}</h3>
-                <span class="section-subhead__note">{{ entry.officers.length }} {{ "officer" if entry.officers.length == 1 else "officers" }}</span>
-              </div>
-              <ul class="grid" role="list" style="--grid-min-item-size: min(100%, 18rem); --gutter: var(--space-s)">
-                {% for o in entry.officers %}<li>{{ officerCard(o, false) }}</li>{% endfor %}
-              </ul>
-            </section>
-          {% endif %}
-        {% endfor %}
+        <div class="stats-table-wrap">
+          <table class="stats-table" data-sticky-first style="--stats-table-min: {{ 8 + grid.roles.length * 8 }}rem" aria-label="Past PWHA boards by year">
+            <thead>
+              <tr>
+                <th scope="col">Year</th>
+                {% for role in grid.roles %}<th scope="col">{{ role }}</th>{% endfor %}
+              </tr>
+            </thead>
+            <tbody>
+              {% for row in grid.rows %}
+                <tr>
+                  <th scope="row" class="stats-table__nowrap">{{ row.label }}</th>
+                  {% for cell in row.cells %}
+                    <td>
+                      {%- for o in cell -%}
+                        {%- if o.coachSlug %}<a href="/coaches/{{ o.coachSlug }}/">{{ o.name }}</a>
+                        {%- elif o.playerSlug %}<a href="/players/{{ o.playerSlug }}/">{{ o.name }}</a>
+                        {%- else %}{{ o.name }}{% endif %}{% if not loop.last %}<br>{% endif %}
+                      {%- else -%}—{%- endfor -%}
+                    </td>
+                  {% endfor %}
+                </tr>
+              {% endfor %}
+            </tbody>
+          </table>
+        </div>
+        <p class="section-subhead__note">Linked names are also on the coaching staff.</p>
       </section>
     {% endif %}
 

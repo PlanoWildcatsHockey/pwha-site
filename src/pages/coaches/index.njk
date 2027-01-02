@@ -7,12 +7,11 @@ layout: base
 
 {#
   Coaches & staff, in the player pages' look: this season's staff as cards
-  by team (partials/coach-card.njk), everyone who coached or managed before
-  as cards (most recent first), then every coach on record in a sortable
-  table. Each coach has a page at /coaches/<slug>/ (coaches/coach-profile.njk).
+  by team (partials/coach-card.njk), then two tables for the history: staff
+  by school year (staffBySeason filter) and every coach on record
+  (sortable). Each coach has a page at /coaches/<slug>/ (coaches/coach-profile.njk).
 #}
 {% set current = coaches | filterStatus("current") %}
-{% set former = coaches | filterStatus("former") | sort(true, false, "lastSortOrder") %}
 {% set teams = [
   { slug: "varsity", staff: coaches | filterCurrentStaff("varsity") | sortStaff },
   { slug: "junior-varsity", staff: coaches | filterCurrentStaff("junior-varsity") | sortStaff }
@@ -30,7 +29,7 @@ layout: base
         <p class="page-hero__meta">The volunteers behind the bench: this season’s staff, and everyone who has coached or managed a Plano team since {{ firstYear }}.</p>
         <ul class="page-hero__pills" role="list">
           <li class="page-hero__pill" data-variant="silver">{{ current.length }} on staff this season</li>
-          <li class="page-hero__pill"><a href="#former-heading">{{ former.length }} former</a></li>
+          <li class="page-hero__pill"><a href="#all-heading">{{ coaches.length }} on record</a></li>
           <li class="page-hero__pill"><a href="/history/seasons/">Every season</a></li>
         </ul>
       </div>
@@ -65,20 +64,38 @@ layout: base
       <p><em>This season’s coaching staff hasn’t been entered yet.</em></p>
     {% endif %}
 
-    {% if former.length %}
-      <section class="flow" style="--flow-space: var(--space-m)" aria-labelledby="former-heading">
+    {% set byYear = coaches | staffBySeason %}
+    {% macro names(list) %}{% for c in list %}<a href="/coaches/{{ c.slug }}/">{{ c.name }}</a>{% if not loop.last %}, {% endif %}{% else %}—{% endfor %}{% endmacro %}
+    {% if byYear.length %}
+      <section class="flow" style="--flow-space: var(--space-m)" aria-labelledby="by-season-heading">
         <div class="section-head">
-          <h2 id="former-heading">Former coaches &amp; staff</h2>
-          <span class="section-head__note">Most recent first</span>
+          <h2 id="by-season-heading">Staff by season</h2>
+          <span class="section-head__note">League season staff · newest first</span>
         </div>
-        <ul class="grid" role="list" style="--grid-min-item-size: min(100%, 18rem); --gutter: var(--space-s)">
-          {% asyncEach c in former %}
-            <li>
-              {% set cardRole = null %}
-              {% include "partials/coach-card.njk" %}
-            </li>
-          {% endeach %}
-        </ul>
+        <div class="stats-table-wrap">
+          <table class="stats-table" data-sticky-first style="--stats-table-min: 48rem" aria-label="Plano Wildcats coaching staff by season">
+            <thead>
+              <tr>
+                <th scope="col">Season</th>
+                <th scope="col">Varsity head coach</th>
+                <th scope="col">JV / Scholastic head coach</th>
+                <th scope="col">Assistants</th>
+                <th scope="col">Managers</th>
+              </tr>
+            </thead>
+            <tbody>
+              {% for y in byYear %}
+                <tr>
+                  <th scope="row" class="stats-table__nowrap">{{ y.label }}</th>
+                  <td>{{ names(y.varsityHead) }}</td>
+                  <td>{{ names(y.jvHead) }}</td>
+                  <td>{{ names(y.assistants) }}</td>
+                  <td>{{ names(y.managers) }}</td>
+                </tr>
+              {% endfor %}
+            </tbody>
+          </table>
+        </div>
       </section>
     {% endif %}
 
@@ -89,7 +106,7 @@ layout: base
       </div>
       <sortable-table>
         <div class="stats-table-wrap">
-          <table class="stats-table" aria-label="Every Plano Wildcats coach and team manager on record">
+          <table class="stats-table" data-sticky-first aria-label="Every Plano Wildcats coach and team manager on record">
             <thead>
               <tr>
                 <th scope="col">Name</th>

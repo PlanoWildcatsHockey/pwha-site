@@ -223,8 +223,10 @@ When the new hockey logo arrives:
 ## Coaches, officers and cross-links (2027-01-01)
 
 - `/coaches/` (`coaches/index.njk`): this season's staff as cards by team
-  (`partials/coach-card.njk`, `alum-card` block), former coaches and staff
-  by most recent season, then a sortable table of everyone. Each coach has
+  (`partials/coach-card.njk`, `alum-card` block), then tables, not cards,
+  for history (user: cards made the page too long): "Staff by season" (one
+  row per school year, `staffBySeason` filter in `filters/staff.js`; league
+  season staff, else that year's events) and a sortable "Every coach" table. Each coach has
   `/coaches/<slug>/` (`coaches/coach-profile.njk`): page-hero, "Behind the
   bench" stat panel (record as head coach, seasons, games, win %, titles),
   titles, coaching history with each team's record (tournament rows behind
@@ -233,7 +235,10 @@ When the new hockey logo arrives:
   seasons.csv `finish` / `jv_finish`. Photos: `src/assets/images/coaches/
   <slug>.jpg` (found by name, like player portraits).
 - `/about/officers/` (`about/officers.njk`): this year's board as cards with
-  role emails, then past boards by year. No separate officer pages.
+  role emails, then past boards as one grid, a row per year and a column
+  per role (`officers.pastGrid`). No separate officer pages. Wide tables
+  keep their first column in view on phones (`data-sticky-first` on
+  `.stats-table`).
 - Cross-links: the same first and last name in players.csv, coaches.csv and
   officers.csv is the same person (`src/_config/utils/people.js`). Player
   and coach pages get an "Around the club" side card

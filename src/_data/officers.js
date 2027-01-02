@@ -59,8 +59,24 @@ export default function () {
     Object.fromEntries(records.map(r => [slugify(`${r.first_name.trim()} ${r.last_name.trim()}`), officer(r)]))
   ).sort((a, b) => b.boardYears - a.boardYears || a.lastName.localeCompare(b.lastName));
 
+  // Past boards as a grid: one row per year, one column per role used in
+  // any past year (club order); a cell can hold two people (Ways & Means 2024-25).
+  const past = bySeason.slice(1);
+  const roles = [...new Set(past.flatMap(b => b.officers.map(o => o.role)))].sort(
+    (a, b) => officerRoleRank(a) - officerRoleRank(b) || a.localeCompare(b)
+  );
+  const pastGrid = {
+    roles,
+    rows: past.map(b => ({
+      season: b.season,
+      label: b.label,
+      cells: roles.map(role => b.officers.filter(o => o.role === role))
+    }))
+  };
+
   return {
     currentSeason,
+    pastGrid,
     currentLabel: currentSeason ? shortSeason(currentSeason) : null,
     current: bySeason[0]?.officers ?? [],
     bySeason,
