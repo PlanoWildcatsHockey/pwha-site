@@ -132,6 +132,12 @@ When the new hockey logo arrives:
 - HockeyShift gives players a new person id most seasons; all of them are in
   `players.csv` `league_player_ids`. Name variants are merged via
   `PLAYER_ALIASES` in the script.
+- The 2006-2007 and 2010-2011 seasons come from Elite Prospects
+  (eliteprospects.com/team/22724/plano-senior-high), roster only: number,
+  position, shoots, EP link, no stats or grad years (so those players are
+  Former). EP has no other pre-2014 seasons. `players.csv` `eliteprospects`
+  links were matched to EP's rosters 2027-01-01; EP's 2022-23 "Aidan
+  Cancelmi" (#3, D) was left out as a likely bad entry for Anthony (#3).
 - Unplayed games are "Not Started" in `games.csv`; `seasons.js` shows them as
   Upcoming or, once the date has passed, Not played.
 - Records on the site come from the league's standings (`standings.csv`);
