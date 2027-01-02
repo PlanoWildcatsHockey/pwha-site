@@ -107,7 +107,6 @@
           <p>
             In memory of <strong>{{ player.name }}</strong>,
             who passed away on {{ player.dateOfDeath | formatDate("MMMM D, YYYY") }}.
-            {% if player.notes %}{{ player.notes }}.{% endif %}
             Forever a Wildcat.
           </p>
           {% if player.sticker %}
