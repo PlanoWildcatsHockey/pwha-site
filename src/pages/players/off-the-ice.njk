@@ -1,0 +1,89 @@
+---
+title: Wildcats off the ice
+permalink: /players/off-the-ice/index.html
+description: What Plano Wildcats hockey players do away from the rink — orchestra, band, football, baseball and more.
+layout: base
+---
+
+{#
+  Every "Off the ice" interest (players.csv `interests`, grouped by
+  src/_data/interests.js), most players first. Shared interests link to
+  their own page (players/interest.njk); single-player ones link to that
+  player until a second player adds the same interest.
+#}
+{% set shared = [] %}
+{% set single = [] %}
+{% for g in interests %}
+  {% if g.shared %}{% set shared = (shared.push(g), shared) %}{% else %}{% set single = (single.push(g), single) %}{% endif %}
+{% endfor %}
+{% set people = [] %}
+{% for g in interests %}{% for p in g.players %}{% if p.slug not in people %}{% set people = (people.push(p.slug), people) %}{% endif %}{% endfor %}{% endfor %}
+
+<section class="page-hero" aria-labelledby="page-title">
+  <div class="wrapper">
+    <div class="page-hero__inner">
+      <div class="page-hero__text">
+        <p class="page-hero__kicker">Plano Wildcats players</p>
+        <div class="page-hero__heading" style="--fit-em: {{ "Off the ice" | heroFit }}">
+          <h1 id="page-title" class="page-hero__title">Off the ice</h1>
+        </div>
+        <p class="page-hero__meta">Wildcats are musicians, athletes, debaters and more. Here's what our players do when they aren't at the rink.</p>
+        <ul class="page-hero__pills" role="list">
+          <li class="page-hero__pill" data-variant="silver">{{ interests.length }} interests</li>
+          <li class="page-hero__pill">{{ people.length }} players</li>
+          <li class="page-hero__pill"><a href="/players/">Player database</a></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="wrapper">
+  <div class="flow region" style="--flow-space: var(--space-xl); --region-space-top: var(--space-m)">
+    {% if shared.length %}
+      <section class="flow" style="--flow-space: var(--space-m)" aria-labelledby="shared-heading">
+        <div class="section-head">
+          <h2 id="shared-heading">Shared interests</h2>
+          <span class="section-head__note">Pick one to see every Wildcat in it</span>
+        </div>
+        <ul class="grid" role="list" style="--grid-min-item-size: min(100%, 16rem); --gutter: var(--space-s)">
+          {% for g in shared %}
+            <li>
+              <a class="interest-card no-indicator" href="{{ g.url }}">
+                <span class="interest-card__name">{{ g.name }}</span>
+                <span class="interest-card__count">{{ g.players.length }} Wildcats</span>
+                <span class="interest-card__names">{% for p in g.players %}{{ p.name }}{% if not loop.last %}, {% endif %}{% endfor %}</span>
+              </a>
+            </li>
+          {% endfor %}
+        </ul>
+      </section>
+    {% endif %}
+
+    {% if single.length %}
+      <section class="flow" style="--flow-space: var(--space-m)" aria-labelledby="single-heading">
+        <div class="section-head">
+          <h2 id="single-heading">More interests</h2>
+          <span class="section-head__note">Each gets its own page once a second Wildcat adds it</span>
+        </div>
+        <ul class="grid" role="list" style="--grid-min-item-size: min(100%, 16rem); --gutter: var(--space-s)">
+          {% for g in single %}
+            {% set p = g.players[0] %}
+            <li>
+              <a class="interest-card no-indicator" href="/players/{{ p.slug }}/">
+                <span class="interest-card__name">{{ g.name }}</span>
+                <span class="interest-card__names">{{ p.name }}</span>
+              </a>
+            </li>
+          {% endfor %}
+        </ul>
+      </section>
+    {% endif %}
+
+    {% if not interests.length %}
+      <p><em>No interests listed yet.</em></p>
+    {% endif %}
+
+    <p>Players and families can add interests with the update link at the bottom of any player page.</p>
+  </div>
+</div>

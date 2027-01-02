@@ -15,6 +15,7 @@ export default {
         {text: 'Varsity', url: '/teams/varsity/'},
         {text: 'Scholastic', url: '/teams/junior-varsity/'},
         {text: 'Player database', url: '/players/'},
+        {text: 'Off the ice', url: '/players/off-the-ice/'},
         {text: 'Coaches & staff', url: '/coaches/'}
       ]
     },
@@ -55,6 +56,7 @@ export default {
         {text: 'Schedule', url: '/schedule/'},
         {text: 'Teams', url: '/teams/'},
         {text: 'Player Database', url: '/players/'},
+        {text: 'Wildcats off the ice', url: '/players/off-the-ice/'},
         {text: 'History', url: '/history/'},
         {text: 'Championships', url: '/history/championships/'},
         {text: 'All-time leaders', url: '/history/leaders/'},

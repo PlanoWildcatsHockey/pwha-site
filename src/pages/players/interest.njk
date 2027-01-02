@@ -1,0 +1,89 @@
+---js
+{
+  layout: "base",
+  pagination: {
+    data: "interests",
+    size: 1,
+    alias: "interest",
+    // Only interests two or more players share get a page (utils/interests.js).
+    before: groups => groups.filter(g => g.shared)
+  },
+  permalink: data => `players/off-the-ice/${data.interest.slug}/index.html`,
+  eleventyComputed: {
+    title: data => `${data.interest.name}: Wildcats off the ice`,
+    description: data => `Plano Wildcats hockey players who are also in ${data.interest.name.toLowerCase()}.`
+  }
+}
+---
+
+{#
+  One shared "Off the ice" interest (players.csv `interests`) and every
+  player who lists it: current roster first, then alumni and former players.
+  Player page tags link here; the overview is players/off-the-ice.njk.
+#}
+
+<section class="page-hero" aria-labelledby="page-title">
+  <div class="wrapper">
+    <div class="page-hero__inner">
+      <div class="page-hero__text">
+        <p class="page-hero__kicker">Wildcats off the ice</p>
+        <div class="page-hero__heading" style="--fit-em: {{ interest.name | heroFit }}">
+          <h1 id="page-title" class="page-hero__title">{{ interest.name }}</h1>
+        </div>
+        <p class="page-hero__meta">Wildcats who also list {{ interest.name | lower }} among their activities away from the rink.</p>
+        <ul class="page-hero__pills" role="list">
+          <li class="page-hero__pill" data-variant="silver">{{ interest.players.length }} Wildcats</li>
+          <li class="page-hero__pill"><a href="/players/off-the-ice/">All interests</a></li>
+          <li class="page-hero__pill"><a href="/players/">Player database</a></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="wrapper">
+  <div class="flow region" style="--flow-space: var(--space-xl); --region-space-top: var(--space-m)">
+    {% for group in [
+      {id: "current", heading: "On the roster", players: interest.current},
+      {id: "alumni", heading: "Alumni & former players", players: interest.alumni}
+    ] %}
+      {% if group.players.length %}
+        <section class="flow" style="--flow-space: var(--space-m)" aria-labelledby="{{ group.id }}-heading">
+          <div class="section-head">
+            <h2 id="{{ group.id }}-heading">{{ group.heading }}</h2>
+            <span class="section-head__note">{{ group.players.length }} {{ "player" if group.players.length == 1 else "players" }}</span>
+          </div>
+          <ul class="grid" role="list" style="--grid-min-item-size: min(100%, 18rem); --gutter: var(--space-s)">
+            {% asyncEach p in group.players %}
+              <li>
+                <a class="alum-card no-indicator" href="/players/{{ p.slug }}/">
+                  <span class="alum-card__avatar" aria-hidden="true">
+                    {% if p.headshot %}
+                      {% imageKeys { "src": p.headshot, "alt": "", "widths": [120, 240], "sizes": "4rem", "imageClass": "alum-card__photo" } %}
+                    {% else %}{{ p.firstName | first }}{{ p.lastName | first }}{% endif %}
+                  </span>
+                  <span class="alum-card__text">
+                    <span class="alum-card__name">{{ p.name }}</span>
+                    <span class="alum-card__meta">
+                      {%- set bits = [] -%}
+                      {%- if p.positionLabel %}{% set bits = (bits.push(p.positionLabel), bits) %}{% endif -%}
+                      {%- if p.number %}{% set bits = (bits.push("#" + p.number), bits) %}{% endif -%}
+                      {%- if p.lastTeamLabel %}{% set bits = (bits.push(p.lastTeamLabel), bits) %}{% endif -%}
+                      {{ bits | join(" · ") }}
+                    </span>
+                    {% if p.gradYear %}<span class="alum-card__meta">Class of {{ p.gradYear }}</span>{% endif %}
+                    {% set others = [] %}
+                    {% for t in p.interestTags %}{% if t.name != interest.name %}{% set others = (others.push(t.name), others) %}{% endif %}{% endfor %}
+                    {% if others.length %}<span class="alum-card__stats">Also: {{ others | join(", ") }}</span>{% endif %}
+                  </span>
+                </a>
+              </li>
+            {% endeach %}
+          </ul>
+        </section>
+      {% endif %}
+    {% endfor %}
+
+    <p><a href="/players/off-the-ice/">See every interest</a>. Players can add theirs with the update link on their own page.</p>
+  </div>
+</div>

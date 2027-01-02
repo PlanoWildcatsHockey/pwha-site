@@ -13,6 +13,7 @@ import {parseCSV, slugify, orNull} from '../_config/utils/parse-csv.js';
 import {leagueUrl, jvLabel} from '../_config/utils/league-links.js';
 import {loadSeasonLinks} from '../_config/utils/season-links.js';
 import {findPhoto, photoPath} from '../_config/utils/photos.js';
+import {normalizeInterest, interestGroups} from '../_config/utils/interests.js';
 
 // "Band; Robotics; Fishing" -> ['Band', 'Robotics', 'Fishing']
 const splitList = v => (orNull(v) ? v.split(';').map(s => s.trim()).filter(Boolean) : []);
@@ -185,7 +186,7 @@ export default function () {
     bucket[r.game_type] = {...prev, ...Object.fromEntries(Object.entries(line).filter(([, v]) => v !== null))};
   }
 
-  return playerRecords.map(p => {
+  const list = playerRecords.map(p => {
     const seasons = rosterRecords
       .filter(r => r.player_id === p.id)
       .map(r => ({
@@ -283,7 +284,8 @@ export default function () {
       bio: orNull(p.bio),
       // More about the player, usually sent in through the profile update
       // form (/players/<slug>/update/). Lists are separated by semicolons.
-      interests: splitList(p.interests),
+      // Spellings merged by the alias list in utils/interests.js.
+      interests: [...new Set(splitList(p.interests).map(normalizeInterest))],
       honors: splitList(p.honors),
       planoMeans: orNull(p.plano_means),
       // Favorite memories show on alumni and former players' pages only.
@@ -323,4 +325,15 @@ export default function () {
         : null
     };
   }).filter(p => p.listed);
+
+  // "Off the ice" tags: each links to its interest page once two or more
+  // players share it (utils/interests.js MIN_SHARED).
+  const shared = new Map(interestGroups(list).map(g => [g.name, g]));
+  for (const p of list) {
+    p.interestTags = p.interests.map(name => {
+      const g = shared.get(name);
+      return {name, url: g?.shared ? g.url : null, count: g?.players.length ?? 1};
+    });
+  }
+  return list;
 }
